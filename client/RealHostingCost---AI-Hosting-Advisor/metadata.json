@@ -1,0 +1,6 @@
+{
+  "name": "RealHostingCost - AI Hosting Advisor",
+  "description": "AI-powered web hosting decision platform to find the right hosting plan based on your needs, performance, and long-term costs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
