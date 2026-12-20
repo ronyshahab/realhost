@@ -1,0 +1,190 @@
+remove unnecessary feature later for optimization
+
+
+
+type: "webhosting" / "wordpress" / windowsvps / linuxvps / dedicatedwindows / dedicatedlinux / cloud /reseller
+
+
+
+commmon parameter : 
+
+ram 
+storage
+cpu_core
+price 
+currency : usd , inr , eur, gbp
+renewal_price
+traffic
+priority: 
+    cost
+    easy to use
+    fast
+    support
+    future growth
+
+include domain: yes / no 
+
+what frustrate you most:
+    slow website
+    high renewal cost
+    poor customer support
+    frequen downtime
+    security concern
+    limited resources
+    difficult to use
+
+do you use cdn:
+    cloudfare
+    cdn
+    no 
+    not sure
+
+experience in website:
+            naive
+            beginer
+            intermediate
+            developer
+
+how will you managed backups:
+manually
+automatic monthly
+automatic weekly 
+autamatic biweekly
+autmatic daily
+
+
+** webhosting **
+
+
+goal: learn 
+        start blog
+        buisness website    
+        researching
+        comparing
+        curious
+
+experience in website:
+            0
+            1
+            few
+            developer
+
+topics:
+    web hosting
+    wordpress
+
+
+
+
+
+websites
+bandwidth
+security
+backups
+control_panel
+cpanel
+free_domain
+free_ssl
+ssl
+
+
+*cloud hosting*
+website
+free_ssl
+storage
+bandwidth
+cpu_core
+ram
+moneyback
+control_panel
+dedicated_ip
+cron_jobs
+free_domain
+ip_addresses
+git
+backup
+
+
+*dedicated linux server*
+cpu_core
+ram
+storage
+bandwidth
+website
+dedicated_ip,
+cpanel
+control_panel
+ssl
+type: managed/ unmanaged
+
+"dedicated window server*
+cpu_core
+ram
+storage
+bandwidth
+dedicated_ip
+
+
+
+*linux vps server*
+cpu_core
+ram
+storage
+dedicated_ip
+bandwidth
+moneyback
+control_panel
+backup  
+type: managed/ unmanaged
+
+*windows vps server*
+cpu_core
+ram
+storage
+bandwidth
+dedicated_ip
+control_panel
+backup
+
+*reseller hosting*
+ram
+storage
+cpu_core
+backup
+bandwidth
+websites
+ssl
+free_ssl
+free_domain
+cpanel_accounts
+
+
+*webhosting*
+ram
+storage
+cpu_core
+website
+bandwidth
+backup
+free_domain
+dedicated_ip
+control_panel
+cdn
+ssl
+
+*wordpress*
+ram
+storage
+cpu_core
+website
+backup
+bandwidth
+control_panel
+cdn
+ssl
+free_domain
+monthly_visit
+
+
+
+priority cost tha but overkill product recommend hua
