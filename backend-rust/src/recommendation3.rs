@@ -130,33 +130,72 @@ pub fn recommend(input: &Value) -> Result<Vec<Value>, Box<dyn Error>> {
     let domain_required = enabled(input, &["include_domain", "free_domain"]);
     let cdn_required = enabled(input, &["cdn", "cdn_required"]);
 
+    // let compare = |a: &Offer, b: &Offer| {
+    //     (b.score + f64::from(b.bonus_points)).max(0.0)
+    //         .total_cmp(&(a.score + f64::from(a.bonus_points)).max(0.0))
+    //         .then_with(|| {
+    //             if priority == "cost" {
+    //                 a.price.unwrap_or(f64::INFINITY).total_cmp(&b.price.unwrap_or(f64::INFINITY))
+    //             } else if priority == "fast" {
+    //                 a.price.map_or(f64::INFINITY, |p| (p - target).abs())
+    //                     .total_cmp(&b.price.map_or(f64::INFINITY, |p| (p - target).abs()))
+    //                     .then_with(|| b.cpu.total_cmp(&a.cpu))
+    //                     .then_with(|| b.ram.total_cmp(&a.ram))
+    //                     .then_with(|| b.nvme.cmp(&a.nvme))
+    //                     .then_with(|| b.storage.total_cmp(&a.storage))
+    //             } else {
+    //                 std::cmp::Ordering::Equal
+    //             }
+    //         })
+    //         .then_with(|| b.websites.total_cmp(&a.websites))
+    //         .then_with(|| a.backup_interval.total_cmp(&b.backup_interval))
+    //         .then_with(|| b.refund_days.total_cmp(&a.refund_days))
+    //         .then_with(|| b.visits.total_cmp(&a.visits))
+    //         .then_with(|| b.unlimited.cmp(&a.unlimited))
+    //         .then_with(|| a.price.unwrap_or(f64::INFINITY).total_cmp(&b.price.unwrap_or(f64::INFINITY)))
+    //         .then_with(|| a.tenure.cmp(&b.tenure))
+    //         .then_with(|| a.provider.cmp(b.provider))
+    //         .then_with(|| a.plan.cmp(b.plan))
+    // };
+
     let compare = |a: &Offer, b: &Offer| {
-        (b.score + f64::from(b.bonus_points)).max(0.0)
-            .total_cmp(&(a.score + f64::from(a.bonus_points)).max(0.0))
-            .then_with(|| {
-                if priority == "cost" {
-                    a.price.unwrap_or(f64::INFINITY).total_cmp(&b.price.unwrap_or(f64::INFINITY))
-                } else if priority == "fast" {
-                    a.price.map_or(f64::INFINITY, |p| (p - target).abs())
-                        .total_cmp(&b.price.map_or(f64::INFINITY, |p| (p - target).abs()))
-                        .then_with(|| b.cpu.total_cmp(&a.cpu))
-                        .then_with(|| b.ram.total_cmp(&a.ram))
-                        .then_with(|| b.nvme.cmp(&a.nvme))
-                        .then_with(|| b.storage.total_cmp(&a.storage))
-                } else {
-                    std::cmp::Ordering::Equal
-                }
-            })
-            .then_with(|| b.websites.total_cmp(&a.websites))
-            .then_with(|| a.backup_interval.total_cmp(&b.backup_interval))
-            .then_with(|| b.refund_days.total_cmp(&a.refund_days))
-            .then_with(|| b.visits.total_cmp(&a.visits))
-            .then_with(|| b.unlimited.cmp(&a.unlimited))
-            .then_with(|| a.price.unwrap_or(f64::INFINITY).total_cmp(&b.price.unwrap_or(f64::INFINITY)))
-            .then_with(|| a.tenure.cmp(&b.tenure))
-            .then_with(|| a.provider.cmp(b.provider))
-            .then_with(|| a.plan.cmp(b.plan))
-    };
+    // Always rank plans with a valid requested-currency price first.
+    b.price.is_some()
+        .cmp(&a.price.is_some())
+
+        // Compare actual scores without clamping negative values.
+        .then_with(|| {
+            (b.score + f64::from(b.bonus_points))
+                .total_cmp(&(a.score + f64::from(a.bonus_points)))
+        })
+        .then_with(|| {
+            if priority == "cost" {
+                a.price.unwrap_or(f64::INFINITY)
+                    .total_cmp(&b.price.unwrap_or(f64::INFINITY))
+            } else if priority == "fast" {
+                a.price.map_or(f64::INFINITY, |p| (p - target).abs())
+                    .total_cmp(&b.price.map_or(f64::INFINITY, |p| (p - target).abs()))
+                    .then_with(|| b.cpu.total_cmp(&a.cpu))
+                    .then_with(|| b.ram.total_cmp(&a.ram))
+                    .then_with(|| b.nvme.cmp(&a.nvme))
+                    .then_with(|| b.storage.total_cmp(&a.storage))
+            } else {
+                std::cmp::Ordering::Equal
+            }
+        })
+        .then_with(|| b.websites.total_cmp(&a.websites))
+        .then_with(|| a.backup_interval.total_cmp(&b.backup_interval))
+        .then_with(|| b.refund_days.total_cmp(&a.refund_days))
+        .then_with(|| b.visits.total_cmp(&a.visits))
+        .then_with(|| b.unlimited.cmp(&a.unlimited))
+        .then_with(|| {
+            a.price.unwrap_or(f64::INFINITY)
+                .total_cmp(&b.price.unwrap_or(f64::INFINITY))
+        })
+        .then_with(|| a.tenure.cmp(&b.tenure))
+        .then_with(|| a.provider.cmp(b.provider))
+        .then_with(|| a.plan.cmp(b.plan))
+};
 
     let mut offers: Vec<Offer<'_>> = Vec::new();
     visit_providers(&data, &mut |provider| {
@@ -247,12 +286,26 @@ pub fn recommend(input: &Value) -> Result<Vec<Value>, Box<dyn Error>> {
             let price = exact_quote(&plan["prices"]);
             let renewal = exact_quote(&plan["renewal_price"]);
             let mut offer_score = score;
+            
+
+            // offer_score -= match price {
+            //     None => 1000.0,
+            //     Some(p) if p > target && target > 0.0 => (p - target) / target,
+            //     Some(p) if p > target => 2.0,
+            //     Some(_) => 0.0,
+            // };
+
             offer_score -= match price {
-                None => 2.0,
-                Some(p) if p > target && target > 0.0 => (p - target) / target,
-                Some(p) if p > target => 2.0,
-                Some(_) => 0.0,
-            };
+    None => 1000.0,
+
+    Some(p) if target > 0.0 => {
+        ((p - target).abs() / target) * 10.0
+    }
+
+    Some(_) => 0.0,
+};
+
+            
             if matches!(frustration, "high renewal close" | "high renewal cost")
                 && !matches!((price, renewal), (Some(p), Some(r)) if r <= p * 1.5)
             {
@@ -281,8 +334,13 @@ pub fn recommend(input: &Value) -> Result<Vec<Value>, Box<dyn Error>> {
         }
     });
 
+
+// offers.retain(|offer| offer.price.is_some());
+
+offers.sort_by(compare);
+
     offers.sort_by(compare);
-    Ok(offers.into_iter().enumerate().map(|(index, o)| json!({
+    Ok(offers.into_iter().take(4).enumerate().map(|(index, o)| json!({
         "rank": index + 1,
         "provider_name": o.provider,
         "plan": o.source_plan,

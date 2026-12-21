@@ -1047,7 +1047,7 @@
             ],
             "git": true,
             "crontab": true,
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
             "dedicated_ip": true,
             "free_ssl": true,
@@ -1125,7 +1125,7 @@
             ],
             "git": true,
             "crontab": true,
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
             "dedicated_ip": true,
             "free_ssl": true,
@@ -1203,7 +1203,7 @@
             ],
             "git": true,
             "crontab": true,
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
             "dedicated_ip": true,
             "free_ssl": true,
@@ -1281,7 +1281,7 @@
             ],
             "git": true,
             "crontab": true,
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
             "dedicated_ip": true,
             "free_ssl": true,
@@ -3924,9 +3924,6 @@
         {
           "plan_name": "V1",
           "type": "vps",
-          "source_url": "https://www.host.co.in/hosting/managed-vps-hosting",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -3974,9 +3971,6 @@
         {
           "plan_name": "V2",
           "type": "vps",
-          "source_url": "https://www.host.co.in/hosting/managed-vps-hosting",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -4024,9 +4018,6 @@
         {
           "plan_name": "V3",
           "type": "vps",
-          "source_url": "https://www.host.co.in/hosting/managed-vps-hosting",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -4074,9 +4065,6 @@
         {
           "plan_name": "V4",
           "type": "vps",
-          "source_url": "https://www.host.co.in/hosting/managed-vps-hosting",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -4124,9 +4112,6 @@
         {
           "plan_name": "V5",
           "type": "vps",
-          "source_url": "https://www.host.co.in/hosting/managed-vps-hosting",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -4174,9 +4159,6 @@
         {
           "plan_name": "V6",
           "type": "vps",
-          "source_url": "https://www.host.co.in/hosting/managed-vps-hosting",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -4229,9 +4211,6 @@
         {
           "plan_name": "VM1",
           "type": "vps",
-          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -4268,15 +4247,11 @@
             "bandwidth": 1000,
             "dedicated_ip": 1,
             "moneyback": 30
-          },
-          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+          }
         },
         {
           "plan_name": "VM2",
           "type": "vps",
-          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -4313,15 +4288,11 @@
             "bandwidth": 2000,
             "dedicated_ip": 1,
             "moneyback": 30
-          },
-          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+          }
         },
         {
           "plan_name": "VM3",
           "type": "vps",
-          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -4358,15 +4329,11 @@
             "bandwidth": 3000,
             "dedicated_ip": 1,
             "moneyback": 30
-          },
-          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+          }
         },
         {
           "plan_name": "VM4",
           "type": "vps",
-          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -4403,15 +4370,11 @@
             "bandwidth": 4000,
             "dedicated_ip": 1,
             "moneyback": 30
-          },
-          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+          }
         },
         {
           "plan_name": "VM5",
           "type": "vps",
-          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -4448,15 +4411,11 @@
             "bandwidth": 5000,
             "dedicated_ip": 1,
             "moneyback": 30
-          },
-          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+          }
         },
         {
           "plan_name": "VM6",
           "type": "vps",
-          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -4493,15 +4452,11 @@
             "bandwidth": 5000,
             "dedicated_ip": 1,
             "moneyback": 30
-          },
-          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+          }
         },
         {
           "plan_name": "VM7",
           "type": "vps",
-          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -4538,15 +4493,11 @@
             "bandwidth": 8000,
             "dedicated_ip": 1,
             "moneyback": 30
-          },
-          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+          }
         },
         {
           "plan_name": "VM8",
           "type": "vps",
-          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -4583,8 +4534,7 @@
             "bandwidth": 12000,
             "dedicated_ip": 1,
             "moneyback": 30
-          },
-          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+          }
         }
       ]
     },
@@ -4594,9 +4544,6 @@
         {
           "plan_name": "MANAGED CPANEL 4GB",
           "type": "vps",
-          "source_url": "https://www.hostingraja.in/server/vps-servers/linux-vps-hosting/",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 3,
@@ -4669,9 +4616,6 @@
         {
           "plan_name": "MANAGED CPANEL 8GB",
           "type": "vps",
-          "source_url": "https://www.hostingraja.in/server/vps-servers/linux-vps-hosting/",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 3,
@@ -4744,9 +4688,6 @@
         {
           "plan_name": "MANAGED CPANEL 16GB",
           "type": "vps",
-          "source_url": "https://www.hostingraja.in/server/vps-servers/linux-vps-hosting/",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 3,
@@ -4819,9 +4760,6 @@
         {
           "plan_name": "MANAGED CPANEL 32GB",
           "type": "vps",
-          "source_url": "https://www.hostingraja.in/server/vps-servers/linux-vps-hosting/",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 3,
@@ -4946,9 +4884,6 @@
         {
           "plan_name": "Managed VPS 8GB",
           "type": "vps",
-          "source_url": "https://cloudexter.com/vps-hosting/",
-          "management_type": "managed",
-          "operating_system_family": "Not explicitly stated",
           "prices": [
             {
               "tenure": 1,
@@ -4989,16 +4924,11 @@
             "bandwidth": 2000,
             "cpanel": "Configurable during setup",
             "backup": true
-          },
-          "checkout_url": "https://my.cloudexter.com/order/product?pid=0381d780-e72d-4d81-189f-7413569926e5&currency=INR&bcm=12",
-          "notes": "Placed in ManagedLinuxVPS per the supplied grouping. The page calls the offering Managed VPS but does not explicitly identify the OS family; verify OS before relying on Linux-only compatibility."
+          }
         },
         {
           "plan_name": "Managed VPS 16GB",
           "type": "vps",
-          "source_url": "https://cloudexter.com/vps-hosting/",
-          "management_type": "managed",
-          "operating_system_family": "Not explicitly stated",
           "prices": [
             {
               "tenure": 1,
@@ -5039,16 +4969,11 @@
             "bandwidth": 4000,
             "cpanel": "Configurable during setup",
             "backup": true
-          },
-          "checkout_url": "https://my.cloudexter.com/order/product?pid=93e8d569-d072-4532-23da-d4e853121607&currency=INR&bcm=12",
-          "notes": "Placed in ManagedLinuxVPS per the supplied grouping. The page calls the offering Managed VPS but does not explicitly identify the OS family; verify OS before relying on Linux-only compatibility."
+          }
         },
         {
           "plan_name": "Managed VPS 32GB",
           "type": "vps",
-          "source_url": "https://cloudexter.com/vps-hosting/",
-          "management_type": "managed",
-          "operating_system_family": "Not explicitly stated",
           "prices": [
             {
               "tenure": 1,
@@ -5089,16 +5014,11 @@
             "bandwidth": 6000,
             "cpanel": "Configurable during setup",
             "backup": true
-          },
-          "checkout_url": "https://my.cloudexter.com/order/product?pid=5983e230-6e75-40ed-de9f-14981d210d76&currency=INR&bcm=12",
-          "notes": "Placed in ManagedLinuxVPS per the supplied grouping. The page calls the offering Managed VPS but does not explicitly identify the OS family; verify OS before relying on Linux-only compatibility."
+          }
         },
         {
           "plan_name": "Managed VPS 48GB",
           "type": "vps",
-          "source_url": "https://cloudexter.com/vps-hosting/",
-          "management_type": "managed",
-          "operating_system_family": "Not explicitly stated",
           "prices": [
             {
               "tenure": 1,
@@ -5149,9 +5069,6 @@
         {
           "plan_name": "SSD 1",
           "type": "vps",
-          "source_url": "https://www.vhosting.com/server-cloud-virtuali-managed-ssd-nvme-italia/",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -5177,9 +5094,6 @@
         {
           "plan_name": "SSD 2",
           "type": "vps",
-          "source_url": "https://www.vhosting.com/server-cloud-virtuali-managed-ssd-nvme-italia/",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -5205,9 +5119,6 @@
         {
           "plan_name": "SSD 3",
           "type": "vps",
-          "source_url": "https://www.vhosting.com/server-cloud-virtuali-managed-ssd-nvme-italia/",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -5233,9 +5144,6 @@
         {
           "plan_name": "SSD 4",
           "type": "vps",
-          "source_url": "https://www.vhosting.com/server-cloud-virtuali-managed-ssd-nvme-italia/",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -5261,9 +5169,6 @@
         {
           "plan_name": "SSD 5",
           "type": "vps",
-          "source_url": "https://www.vhosting.com/server-cloud-virtuali-managed-ssd-nvme-italia/",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,
@@ -5289,9 +5194,6 @@
         {
           "plan_name": "SSD 6",
           "type": "vps",
-          "source_url": "https://www.vhosting.com/server-cloud-virtuali-managed-ssd-nvme-italia/",
-          "management_type": "managed",
-          "operating_system_family": "Linux",
           "prices": [
             {
               "tenure": 1,

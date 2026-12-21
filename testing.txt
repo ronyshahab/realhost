@@ -1,0 +1,307 @@
+
+======================================================================
+INPUT:
+{
+    "type": "managedwindowsvpsserver",
+    "currency": "usd",
+    "priority": "fast",
+    "tenure": 1,
+    "price": 37.94,
+    "ram": 8,
+    "storage": 500,
+    "cpu_core": 8,
+    "bandwidth": 1000,
+    "backup_days": 30,
+    "refund_days": 30,
+    "free_ssl": false,
+    "security": true,
+    "dedicated_ip": true
+}
+
+STATUS: 200
+OUTPUT:
+[
+    {
+        "rank": 1,
+        "provider_name": "Host.co.in",
+        "plan": {
+            "plan_name": "W1",
+            "prices": [
+                {
+                    "tenure": 1,
+                    "price": 34.99,
+                    "price_inr": 4499.0
+                },
+                {
+                    "tenure": 6,
+                    "price": 27.99,
+                    "price_inr": 3599.0
+                },
+                {
+                    "tenure": 12,
+                    "price": 24.49,
+                    "price_inr": 3149.0
+                }
+            ],
+            "renewal_price": [
+                {
+                    "tenure": 1,
+                    "price": 34.99,
+                    "price_inr": 4499.0
+                },
+                {
+                    "tenure": 6,
+                    "price": 34.99,
+                    "price_inr": 4499.0
+                },
+                {
+                    "tenure": 12,
+                    "price": 34.99,
+                    "price_inr": 4499.0
+                }
+            ],
+            "features": {
+                "cpu_core": 2,
+                "ram": 4,
+                "ram_type": "DDR5",
+                "storage": 100,
+                "storage_type": "NVMe SSD",
+                "bandwidth": 1000,
+                "moneyback": 7
+            }
+        },
+        "score": 1.2224565102793896,
+        "bonus_points": 0,
+        "ranking_score": 1.2224565102793896,
+        "tenure": 1,
+        "currency": "usd",
+        "monthly_price": 34.99,
+        "monthly_renewal_price": 34.99
+    },
+    {
+        "rank": 2,
+        "provider_name": "Doteasy",
+        "plan": {
+            "plan_name": "Windows Lite",
+            "type": "vps",
+            "management_type": "managed",
+            "operating_system_family": "Windows",
+            "prices": [
+                {
+                    "tenure": 1,
+                    "price": 43.6,
+                    "price_eur": 39.73,
+                    "price_gbp": 33.16,
+                    "price_inr": 4074.55
+                },
+                {
+                    "tenure": 12,
+                    "price": 37.37,
+                    "price_eur": 34.06,
+                    "price_gbp": 28.42,
+                    "price_inr": 3492.47
+                },
+                {
+                    "tenure": 24,
+                    "price": 37.37,
+                    "price_eur": 34.06,
+                    "price_gbp": 28.42,
+                    "price_inr": 3492.47
+                },
+                {
+                    "tenure": 36,
+                    "price": 43.6,
+                    "price_eur": 39.73,
+                    "price_gbp": 33.16,
+                    "price_inr": 4074.55
+                }
+            ],
+            "renewal_price": [
+                {
+                    "tenure": 1,
+                    "price": 62.28,
+                    "price_eur": 56.76,
+                    "price_gbp": 47.37,
+                    "price_inr": 5820.78
+                },
+                {
+                    "tenure": 12,
+                    "price": 62.28,
+                    "price_eur": 56.76,
+                    "price_gbp": 47.37,
+                    "price_inr": 5820.78
+                },
+                {
+                    "tenure": 24,
+                    "price": 62.28,
+                    "price_eur": 56.76,
+                    "price_gbp": 47.37,
+                    "price_inr": 5820.78
+                },
+                {
+                    "tenure": 36,
+                    "price": 43.6,
+                    "price_eur": 39.73,
+                    "price_gbp": 33.16,
+                    "price_inr": 5820.78
+                }
+            ],
+            "features": {
+                "cpanel": "Plesk",
+                "cpu_core": 2,
+                "ram": 4,
+                "storage": 80,
+                "storage_type": "NVMe"
+            }
+        },
+        "score": 0.0,
+        "bonus_points": 0,
+        "ranking_score": 0.0,
+        "tenure": 1,
+        "currency": "usd",
+        "monthly_price": 43.6,
+        "monthly_renewal_price": 62.28
+    },
+    {
+        "rank": 3,
+        "provider_name": "Host.co.in",
+        "plan": {
+            "plan_name": "W2",
+            "prices": [
+                {
+                    "tenure": 1,
+                    "price": 65.79,
+                    "price_inr": 7399.0
+                },
+                {
+                    "tenure": 6,
+                    "price": 52.63,
+                    "price_inr": 5919.0
+                },
+                {
+                    "tenure": 12,
+                    "price": 46.05,
+                    "price_inr": 5179.0
+                }
+            ],
+            "renewal_price": [
+                {
+                    "tenure": 1,
+                    "price": 65.79,
+                    "price_inr": 7399.0
+                },
+                {
+                    "tenure": 6,
+                    "price": 65.79,
+                    "price_inr": 7399.0
+                },
+                {
+                    "tenure": 12,
+                    "price": 65.79,
+                    "price_inr": 7399.0
+                }
+            ],
+            "features": {
+                "cpu_core": 3,
+                "ram": 8,
+                "ram_type": "DDR5",
+                "storage": 200,
+                "storage_type": "NVMe SSD",
+                "bandwidth": 2000,
+                "moneyback": 7
+            }
+        },
+        "score": 0.0,
+        "bonus_points": 0,
+        "ranking_score": 0.0,
+        "tenure": 1,
+        "currency": "usd",
+        "monthly_price": 65.79,
+        "monthly_renewal_price": 65.79
+    },
+    {
+        "rank": 4,
+        "provider_name": "Doteasy",
+        "plan": {
+            "plan_name": "Windows Standard",
+            "type": "vps",
+            "management_type": "managed",
+            "operating_system_family": "Windows",
+            "prices": [
+                {
+                    "tenure": 1,
+                    "price": 82.7,
+                    "price_eur": 75.38,
+                    "price_gbp": 62.91,
+                    "price_inr": 7729.65
+                },
+                {
+                    "tenure": 12,
+                    "price": 70.89,
+                    "price_eur": 64.61,
+                    "price_gbp": 53.92,
+                    "price_inr": 6625.42
+                },
+                {
+                    "tenure": 24,
+                    "price": 70.88,
+                    "price_eur": 64.61,
+                    "price_gbp": 53.92,
+                    "price_inr": 6625.42
+                },
+                {
+                    "tenure": 36,
+                    "price": 82.7,
+                    "price_eur": 75.38,
+                    "price_gbp": 62.91,
+                    "price_inr": 7729.65
+                }
+            ],
+            "renewal_price": [
+                {
+                    "tenure": 1,
+                    "price": 118.14,
+                    "price_eur": 107.68,
+                    "price_gbp": 89.87,
+                    "price_inr": 11042.36
+                },
+                {
+                    "tenure": 12,
+                    "price": 118.14,
+                    "price_eur": 107.68,
+                    "price_gbp": 89.87,
+                    "price_inr": 11042.36
+                },
+                {
+                    "tenure": 24,
+                    "price": 118.14,
+                    "price_eur": 107.68,
+                    "price_gbp": 89.87,
+                    "price_inr": 11042.36
+                },
+                {
+                    "tenure": 36,
+                    "price": 118.14,
+                    "price_eur": 107.68,
+                    "price_gbp": 89.87,
+                    "price_inr": 11042.36
+                }
+            ],
+            "features": {
+                "cpanel": "Plesk",
+                "cpu_core": 4,
+                "ram": 8,
+                "storage": 160,
+                "storage_type": "NVMe"
+            }
+        },
+        "score": 0.0,
+        "bonus_points": 0,
+        "ranking_score": 0.0,
+        "tenure": 1,
+        "currency": "usd",
+        "monthly_price": 82.7,
+        "monthly_renewal_price": 118.14
+    }
+]
+======================================================================

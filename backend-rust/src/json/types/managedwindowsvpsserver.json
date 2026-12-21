@@ -466,10 +466,6 @@
       "plans": [
         {
           "plan_name": "W1",
-          "type": "vps",
-          "source_url": "https://www.host.co.in/hosting/windows-vps-hosting",
-          "management_type": "managed",
-          "operating_system_family": "Windows",
           "prices": [
             {
               "tenure": 1,
@@ -516,10 +512,6 @@
         },
         {
           "plan_name": "W2",
-          "type": "vps",
-          "source_url": "https://www.host.co.in/hosting/windows-vps-hosting",
-          "management_type": "managed",
-          "operating_system_family": "Windows",
           "prices": [
             {
               "tenure": 1,
@@ -566,10 +558,6 @@
         },
         {
           "plan_name": "W3",
-          "type": "vps",
-          "source_url": "https://www.host.co.in/hosting/windows-vps-hosting",
-          "management_type": "managed",
-          "operating_system_family": "Windows",
           "prices": [
             {
               "tenure": 1,
@@ -616,10 +604,6 @@
         },
         {
           "plan_name": "W4",
-          "type": "vps",
-          "source_url": "https://www.host.co.in/hosting/windows-vps-hosting",
-          "management_type": "managed",
-          "operating_system_family": "Windows",
           "prices": [
             {
               "tenure": 1,
@@ -666,10 +650,6 @@
         },
         {
           "plan_name": "W5",
-          "type": "vps",
-          "source_url": "https://www.host.co.in/hosting/windows-vps-hosting",
-          "management_type": "managed",
-          "operating_system_family": "Windows",
           "prices": [
             {
               "tenure": 1,
@@ -716,10 +696,6 @@
         },
         {
           "plan_name": "W6",
-          "type": "vps",
-          "source_url": "https://www.host.co.in/hosting/windows-vps-hosting",
-          "management_type": "managed",
-          "operating_system_family": "Windows",
           "prices": [
             {
               "tenure": 1,
@@ -771,10 +747,6 @@
       "plans": [
         {
           "plan_name": "VMW1",
-          "type": "vps",
-          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
-          "management_type": "managed",
-          "operating_system_family": "Windows",
           "prices": [
             {
               "tenure": 1,
@@ -812,15 +784,10 @@
             "dedicated_ip": 1,
             "ssl": true,
             "moneyback": 30
-          },
-          "notes": "Published monthly promotional price and monthly renewal price. The captured plan section does not state the first billing term."
+          }
         },
         {
           "plan_name": "VMW2",
-          "type": "vps",
-          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
-          "management_type": "managed",
-          "operating_system_family": "Windows",
           "prices": [
             {
               "tenure": 1,
@@ -858,15 +825,10 @@
             "dedicated_ip": 1,
             "ssl": true,
             "moneyback": 30
-          },
-          "notes": "Published monthly promotional price and monthly renewal price. The captured plan section does not state the first billing term."
+          }
         },
         {
           "plan_name": "VMW3",
-          "type": "vps",
-          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
-          "management_type": "managed",
-          "operating_system_family": "Windows",
           "prices": [
             {
               "tenure": 1,
@@ -904,15 +866,10 @@
             "dedicated_ip": 1,
             "ssl": true,
             "moneyback": 30
-          },
-          "notes": "Published monthly promotional price and monthly renewal price. The captured plan section does not state the first billing term."
+          }
         },
         {
           "plan_name": "VMW4",
-          "type": "vps",
-          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
-          "management_type": "managed",
-          "operating_system_family": "Windows",
           "prices": [
             {
               "tenure": 1,
@@ -950,15 +907,10 @@
             "dedicated_ip": 1,
             "ssl": true,
             "moneyback": 30
-          },
-          "notes": "Published monthly promotional price and monthly renewal price. The captured plan section does not state the first billing term."
+          }
         },
         {
           "plan_name": "VMW5",
-          "type": "vps",
-          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
-          "management_type": "managed",
-          "operating_system_family": "Windows",
           "prices": [
             {
               "tenure": 1,
@@ -996,15 +948,10 @@
             "dedicated_ip": 1,
             "ssl": true,
             "moneyback": 30
-          },
-          "notes": "Published monthly promotional price and monthly renewal price. The captured plan section does not state the first billing term."
+          }
         },
         {
           "plan_name": "VMW6",
-          "type": "vps",
-          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
-          "management_type": "managed",
-          "operating_system_family": "Windows",
           "prices": [
             {
               "tenure": 1,
@@ -1042,8 +989,7 @@
             "dedicated_ip": 1,
             "ssl": true,
             "moneyback": 30
-          },
-          "notes": "Published monthly promotional price and monthly renewal price. The captured plan section does not state the first billing term."
+          }
         }
       ]
     },

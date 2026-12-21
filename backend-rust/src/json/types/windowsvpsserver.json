@@ -1820,7 +1820,7 @@
       "rdp_port": true,
       "dedicated_resources": true,
       "dedicated_ipv4": true,
-      "ipv4_addresses": 1,
+      "dedicated_ip": 1,
       "bandwidth": true,
       "unmetered_bandwidth": true,
       "network_port_gbps": 1,
@@ -2959,10 +2959,6 @@
     "plans": [
       {
         "plan_name": "SM-W1",
-        "type": "vps",
-        "source_url": "https://www.milesweb.in/hosting/vps-hosting/",
-        "management_type": "unmanaged",
-        "operating_system_family": "Windows",
         "prices": [
           {
             "tenure": 1,
@@ -3001,15 +2997,10 @@
           "dedicated_ips": 1,
           "remote_desktop_access": true,
           "moneyback": 30
-        },
-        "notes": "Displayed promotional monthly price and monthly renewal rate. Billing term was not specified in captured text."
+        }
       },
       {
         "plan_name": "SM-W2",
-        "type": "vps",
-        "source_url": "https://www.milesweb.in/hosting/vps-hosting/",
-        "management_type": "unmanaged",
-        "operating_system_family": "Windows",
         "prices": [
           {
             "tenure": 1,
@@ -3048,15 +3039,10 @@
           "dedicated_ips": 1,
           "remote_desktop_access": true,
           "moneyback": 30
-        },
-        "notes": "Displayed promotional monthly price and monthly renewal rate. Billing term was not specified in captured text."
+        }
       },
       {
         "plan_name": "SM-W3",
-        "type": "vps",
-        "source_url": "https://www.milesweb.in/hosting/vps-hosting/",
-        "management_type": "unmanaged",
-        "operating_system_family": "Windows",
         "prices": [
           {
             "tenure": 1,
@@ -3095,15 +3081,10 @@
           "dedicated_ips": 1,
           "remote_desktop_access": true,
           "moneyback": 30
-        },
-        "notes": "Displayed promotional monthly price and monthly renewal rate. Billing term was not specified in captured text."
+        }
       },
       {
         "plan_name": "SM-W4",
-        "type": "vps",
-        "source_url": "https://www.milesweb.in/hosting/vps-hosting/",
-        "management_type": "unmanaged",
-        "operating_system_family": "Windows",
         "prices": [
           {
             "tenure": 1,
@@ -3142,8 +3123,7 @@
           "dedicated_ips": 1,
           "remote_desktop_access": true,
           "moneyback": 30
-        },
-        "notes": "Displayed promotional monthly price and monthly renewal rate. Billing term was not specified in captured text."
+        }
       }
     ]
   },

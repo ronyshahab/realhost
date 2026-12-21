@@ -61,7 +61,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel & WHM",
+            "cpanel": "cPanel & WHM",
             "website": true,
             "free_ssl": true,
             "storage": 80,
@@ -96,7 +96,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel & WHM",
+            "cpanel": "cPanel & WHM",
             "website": true,
             "free_ssl": true,
             "storage": 160,
@@ -132,7 +132,7 @@
           ],
           "features": {
             "website": true,
-            "control_panel": "cPanel & WHM",
+            "cpanel": "cPanel & WHM",
             "free_ssl": true,
             "storage": 320,
             "bandwidth": 8000,
@@ -186,7 +186,7 @@
             "cpu_core": 2,
             "ram": 4,
             "dedicated_ip": true,
-            "control_panel": true,
+            "cpanel": true,
             "moneyback": 7
           }
         },
@@ -229,7 +229,7 @@
             "cpu_core": 4,
             "ram": 8,
             "dedicated_ip": true,
-            "control_panel": true,
+            "cpanel": true,
             "moneyback": 7
           }
         },
@@ -273,7 +273,7 @@
             "cpu_core": 6,
             "ram": 16,
             "dedicated_ip": true,
-            "control_panel": true,
+            "cpanel": true,
             "reseller_panel": true,
             "free_ssl": true,
             "white_label": true,
@@ -329,7 +329,7 @@
             "cpu_core": 8,
             "ram": 32,
             "dedicated_ip": true,
-            "control_panel": true,
+            "cpanel": true,
             "reseller_panel": true,
             "free_ssl": true,
             "white_label": true,
@@ -398,7 +398,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 4000,
             "bandwidth_type": "GB",
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "dedicated_resources": true,
             "web_application_firewall": true,
             "backup": true,
@@ -457,7 +457,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 5000,
             "bandwidth_type": "GB",
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "dedicated_resources": true,
             "web_application_firewall": true,
             "backup": true,
@@ -516,7 +516,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 8000,
             "bandwidth_type": "GB",
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "dedicated_resources": true,
             "web_application_firewall": true,
             "backup": true,
@@ -592,7 +592,7 @@
             "free_domain": true,
             "free_domain_monthly_billing": false,
             "moneyback": 30,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "backuply": true,
             "ram": 1,
             "cpu_limit": "1 cpu_core",
@@ -661,7 +661,7 @@
             "free_domain": true,
             "free_domain_monthly_billing": false,
             "moneyback": 30,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "backuply": true,
             "ram": 2,
             "cpu_limit": "2 cpu_core",
@@ -730,7 +730,7 @@
             "free_domain": true,
             "free_domain_monthly_billing": false,
             "moneyback": 30,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "backuply": true,
             "ram": 2,
             "cpu_limit": "2 cpu_core",
@@ -811,7 +811,7 @@
             "bandwidth": 1024,
             "ip_addresses": 1,
             "web_server": "Apache",
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "free_ssl": true,
             "web_application_firewall": true,
             "antivirus": true,
@@ -892,7 +892,7 @@
             "bandwidth": 2048,
             "ip_addresses": 1,
             "web_server": "Apache",
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "free_ssl": true,
             "web_application_firewall": true,
             "antivirus": true,
@@ -973,7 +973,7 @@
             "bandwidth": 3072,
             "ip_addresses": 1,
             "web_server": "LiteSpeed",
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "free_ssl": true,
             "web_application_firewall": true,
             "antivirus": true,
@@ -1054,7 +1054,7 @@
             "bandwidth": 4096,
             "ip_addresses": 1,
             "web_server": "LiteSpeed",
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "free_ssl": true,
             "web_application_firewall": true,
             "antivirus": true,
@@ -1099,7 +1099,7 @@
             "bandwidth": true,
             "dedicated_ip": true,
             "web_app_hosting": true,
-            "control_panel": "hPanel",
+            "cpanel": "hPanel",
             "free_domain": true,
             "free_domain_duration_months": 12,
             "free_ssl": true,
@@ -1141,7 +1141,7 @@
             "bandwidth": true,
             "dedicated_ip": true,
             "web_app_hosting": true,
-            "control_panel": "hPanel",
+            "cpanel": "hPanel",
             "free_domain": true,
             "free_domain_duration_months": 12,
             "free_ssl": true,
@@ -1183,7 +1183,7 @@
             "bandwidth": true,
             "dedicated_ip": true,
             "web_app_hosting": true,
-            "control_panel": "hPanel",
+            "cpanel": "hPanel",
             "free_domain": true,
             "free_domain_duration_months": 12,
             "free_ssl": true,
@@ -1561,7 +1561,7 @@
             "website": true,
             "bandwidth": true,
             "dedicated_ip": true,
-            "control_panel": "Hosting.com Panel",
+            "cpanel": "Hosting.com Panel",
             "cpanel_available": true,
             "free_ssl": true,
             "backup": true,
@@ -1642,7 +1642,7 @@
             "website": true,
             "bandwidth": true,
             "dedicated_ip": true,
-            "control_panel": "Hosting.com Panel",
+            "cpanel": "Hosting.com Panel",
             "cpanel_available": true,
             "free_ssl": true,
             "backup": true,
@@ -1722,7 +1722,7 @@
             "bandwidth": true,
             "website": true,
             "cpu_type": "AMD EPYC",
-            "control_panel": "Hosting Panel",
+            "cpanel": "Hosting Panel",
             "cdn": true,
             "unlimited_database_size": true,
             "dedicated_ip": true,
@@ -1801,7 +1801,7 @@
             "bandwidth": true,
             "website": true,
             "cpu_type": "AMD EPYC",
-            "control_panel": "Hosting Panel",
+            "cpanel": "Hosting Panel",
             "cdn": true,
             "unlimited_database_size": true,
             "dedicated_ip": true,
@@ -1862,7 +1862,7 @@
             "bandwidth": 2048,
             "dedicated_ipv4": 2,
             "ipv6_subnet": "/64",
-            "control_panel": false,
+            "cpanel": false,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel/WHM"
@@ -1920,7 +1920,7 @@
             "bandwidth": 2048,
             "dedicated_ipv4": 2,
             "ipv6_subnet": "/64",
-            "control_panel": false,
+            "cpanel": false,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel/WHM"
@@ -1978,7 +1978,7 @@
             "bandwidth": 4096,
             "dedicated_ipv4": 2,
             "ipv6_subnet": "/64",
-            "control_panel": false,
+            "cpanel": false,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel/WHM"
@@ -2036,7 +2036,7 @@
             "bandwidth": 6144,
             "dedicated_ipv4": 2,
             "ipv6_subnet": "/64",
-            "control_panel": false,
+            "cpanel": false,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel/WHM"
@@ -2094,7 +2094,7 @@
             "bandwidth": 8192,
             "dedicated_ipv4": 2,
             "ipv6_subnet": "/64",
-            "control_panel": false,
+            "cpanel": false,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel/WHM"
@@ -2152,7 +2152,7 @@
             "bandwidth": 10240,
             "dedicated_ipv4": 2,
             "ipv6_subnet": "/64",
-            "control_panel": false,
+            "cpanel": false,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel/WHM"
@@ -2210,7 +2210,7 @@
             "bandwidth": 12288,
             "dedicated_ipv4": 2,
             "ipv6_subnet": "/64",
-            "control_panel": false,
+            "cpanel": false,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel/WHM"
@@ -2692,7 +2692,7 @@
             "bandwidth": 1024,
             "bandwidth_type": "TB",
             "website": true,
-            "control_panel": "My20i",
+            "cpanel": "My20i",
             "cdn": true,
             "backup": true,
             "free_ssl": true,
@@ -2735,7 +2735,7 @@
             "bandwidth": 2000,
             "bandwidth_type": "TB",
             "website": true,
-            "control_panel": "My20i",
+            "cpanel": "My20i",
             "cdn": true,
             "backup": true,
             "free_ssl": true,
@@ -2778,7 +2778,7 @@
             "bandwidth": 4000,
             "bandwidth_type": "TB",
             "website": true,
-            "control_panel": "My20i",
+            "cpanel": "My20i",
             "cdn": true,
             "backup": true,
             "free_ssl": true,
@@ -2821,7 +2821,7 @@
             "bandwidth": 5000,
             "bandwidth_type": "TB",
             "website": true,
-            "control_panel": "My20i",
+            "cpanel": "My20i",
             "cdn": true,
             "backup": true,
             "free_ssl": true,
@@ -2864,7 +2864,7 @@
             "bandwidth": 10000,
             "bandwidth_type": "TB",
             "website": true,
-            "control_panel": "My20i",
+            "cpanel": "My20i",
             "cdn": true,
             "backup": true,
             "free_ssl": true,
@@ -2907,7 +2907,7 @@
             "bandwidth": 20000,
             "bandwidth_type": "TB",
             "website": true,
-            "control_panel": "My20i",
+            "cpanel": "My20i",
             "cdn": true,
             "backup": true,
             "free_ssl": true,
@@ -2950,7 +2950,7 @@
             "bandwidth": 30000,
             "bandwidth_type": "TB",
             "website": true,
-            "control_panel": "My20i",
+            "cpanel": "My20i",
             "cdn": true,
             "backup": true,
             "free_ssl": true,
@@ -2993,7 +2993,7 @@
             "bandwidth": 40000,
             "bandwidth_type": "TB",
             "website": true,
-            "control_panel": "My20i",
+            "cpanel": "My20i",
             "cdn": true,
             "backup": true,
             "free_ssl": true,
@@ -3036,7 +3036,7 @@
             "bandwidth": 40000,
             "bandwidth_type": "TB",
             "website": true,
-            "control_panel": "My20i",
+            "cpanel": "My20i",
             "cdn": true,
             "backup": true,
             "free_ssl": true,
@@ -3079,7 +3079,7 @@
             "bandwidth": 40000,
             "bandwidth_type": "TB",
             "website": true,
-            "control_panel": "My20i",
+            "cpanel": "My20i",
             "cdn": true,
             "backup": true,
             "free_ssl": true,
@@ -4466,7 +4466,7 @@
             "storage": 50,
             "storage_type": "Disk",
             "bandwidth": 250,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_capability": true,
             "unlimited_domains": true,
             "unlimited_subdomains": true,
@@ -4546,7 +4546,7 @@
             "storage": 100,
             "storage_type": "Disk",
             "bandwidth": 500,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_capability": true,
             "unlimited_domains": true,
             "unlimited_subdomains": true,
@@ -4624,7 +4624,7 @@
             "storage": 200,
             "storage_type": "Disk",
             "bandwidth": 1000,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_capability": true,
             "unlimited_domains": true,
             "unlimited_subdomains": true,
@@ -4963,7 +4963,7 @@
             "storage_type": "SSD",
             "bandwidth": 100000,
             "bandwidth_type": "TB/month",
-            "ipv4": 1,
+            "dedicated_ip": 1,
             "dedicated_resources": true,
             "security": true,
             "monitoring": true,
@@ -5016,7 +5016,7 @@
             "storage_type": "SSD SATA",
             "bandwidth": 100000,
             "bandwidth_type": "TB/month",
-            "ipv4": 1,
+            "dedicated_ip": 1,
             "dedicated_resources": true,
             "security": true,
             "monitoring": true,
@@ -5071,7 +5071,7 @@
             "storage_storage": 2,
             "bandwidth": 100000,
             "bandwidth_type": "TB/month",
-            "ipv4": 2,
+            "dedicated_ip": 2,
             "dedicated_resources": true,
             "security": true,
             "monitoring": true,
@@ -5125,7 +5125,7 @@
             "storage_storage": 2,
             "bandwidth": 100000,
             "bandwidth_type": "TB/month",
-            "ipv4": 2,
+            "dedicated_ip": 2,
             "dedicated_resources": true,
             "security": true,
             "monitoring": true,
@@ -5180,7 +5180,7 @@
             "storage_type": "NVMe SSD",
             "storage_storage": 2,
             "bandwidth": true,
-            "ipv4": 2,
+            "dedicated_ip": 2,
             "dedicated_resources": true,
             "security": true,
             "monitoring": true,
@@ -5239,7 +5239,7 @@
             "storage_type": "NVMe SSD",
             "storage_storage": 2,
             "bandwidth": true,
-            "ipv4": 2,
+            "dedicated_ip": 2,
             "dedicated_resources": true,
             "security": true,
             "monitoring": true,
@@ -5299,7 +5299,7 @@
             "storage_storage": 4,
             "storage_per_drive_gb": 1000,
             "bandwidth": true,
-            "ipv4": 2,
+            "dedicated_ip": 2,
             "dedicated_resources": true,
             "security": true,
             "monitoring": true,
@@ -5359,7 +5359,7 @@
             "storage_storage": 4,
             "storage_per_drive_gb": 1920,
             "bandwidth": true,
-            "ipv4": 2,
+            "dedicated_ip": 2,
             "dedicated_resources": true,
             "security": true,
             "monitoring": true,
@@ -5607,7 +5607,7 @@
             "storage": 1000,
             "storage_type": "SSD",
             "bandwidth": 40000,
-            "ipv4_addresses": 1,
+            "dedicated_ip": 1,
             "moneyback": 30
           }
         },
@@ -5684,7 +5684,7 @@
             "storage": 1000,
             "storage_type": "SSD",
             "bandwidth": 40000,
-            "ipv4_addresses": 1,
+            "dedicated_ip": 1,
             "moneyback": 30
           }
         },
@@ -5761,7 +5761,7 @@
             "storage": 1000,
             "storage_type": "NVMe",
             "bandwidth": 40000,
-            "ipv4_addresses": 1,
+            "dedicated_ip": 1,
             "moneyback": 30
           }
         },
@@ -5839,7 +5839,7 @@
             "storage_type": "NVMe",
             "storage_storage": 2,
             "bandwidth": 40000,
-            "ipv4_addresses": 1,
+            "dedicated_ip": 1,
             "moneyback": 30
           }
         },
@@ -5916,7 +5916,7 @@
             "storage": 1920,
             "storage_type": "NVMe",
             "bandwidth": 40000,
-            "ipv4_addresses": 1,
+            "dedicated_ip": 1,
             "moneyback": 30
           }
         },
@@ -5993,8 +5993,8 @@
             "storage": 1000,
             "storage_type": "SSD",
             "bandwidth": 40000,
-            "ipv4_addresses": 1,
-            "control_panel": "cPanel",
+            "dedicated_ip": 1,
+            "cpanel": "cPanel",
             "ssl": "GlobalSign Wildcard SSL",
             "backup_storage_gb": 1000,
             "moneyback": 30
@@ -6073,8 +6073,8 @@
             "storage": 1000,
             "storage_type": "SSD",
             "bandwidth": 40000,
-            "ipv4_addresses": 1,
-            "control_panel": "cPanel",
+            "dedicated_ip": 1,
+            "cpanel": "cPanel",
             "ssl": "GlobalSign Wildcard SSL",
             "backup_storage_gb": 1000,
             "moneyback": 30
@@ -6153,8 +6153,8 @@
             "storage": 1000,
             "storage_type": "NVMe",
             "bandwidth": 40000,
-            "ipv4_addresses": 1,
-            "control_panel": "cPanel",
+            "dedicated_ip": 1,
+            "cpanel": "cPanel",
             "ssl": "GlobalSign Wildcard SSL",
             "backup_storage_gb": 1000,
             "moneyback": 30
@@ -6234,8 +6234,8 @@
             "storage_type": "NVMe",
             "storage_storage": 2,
             "bandwidth": 40000,
-            "ipv4_addresses": 1,
-            "control_panel": "cPanel",
+            "dedicated_ip": 1,
+            "cpanel": "cPanel",
             "ssl": "GlobalSign Wildcard SSL",
             "backup_storage_gb": 1000,
             "moneyback": 30
@@ -6314,8 +6314,8 @@
             "storage": 1920,
             "storage_type": "NVMe",
             "bandwidth": 40000,
-            "ipv4_addresses": 1,
-            "control_panel": "cPanel",
+            "dedicated_ip": 1,
+            "cpanel": "cPanel",
             "ssl": "GlobalSign Wildcard SSL",
             "backup_storage_gb": 1000,
             "moneyback": 30
@@ -6366,9 +6366,9 @@
             "database": "MySQL",
             "bandwidth": true,
             "bandwidth_type": "uncapped",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": true,
+            "cpanel": true,
             "unlimited_domains": true,
             "unlimited_subaccounts": true
           }
@@ -6413,9 +6413,9 @@
             "database": "MySQL",
             "bandwidth": true,
             "bandwidth_type": "uncapped",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": true,
+            "cpanel": true,
             "unlimited_domains": true,
             "unlimited_subaccounts": true
           }
@@ -6460,9 +6460,9 @@
             "database": "MySQL",
             "bandwidth": true,
             "bandwidth_type": "uncapped",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": true,
+            "cpanel": true,
             "unlimited_domains": true,
             "unlimited_subaccounts": true
           }
@@ -6507,9 +6507,9 @@
             "database": "MySQL",
             "bandwidth": true,
             "bandwidth_type": "uncapped",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": true,
+            "cpanel": true,
             "unlimited_domains": true,
             "unlimited_subaccounts": true
           }
@@ -6554,9 +6554,9 @@
             "database": "MySQL",
             "bandwidth": true,
             "bandwidth_type": "uncapped",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": true,
+            "cpanel": true,
             "unlimited_domains": true,
             "unlimited_subaccounts": true
           }
@@ -6601,9 +6601,9 @@
             "database": "MySQL",
             "bandwidth": true,
             "bandwidth_type": "uncapped",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": true,
+            "cpanel": true,
             "unlimited_domains": true,
             "unlimited_subaccounts": true
           }
@@ -6648,9 +6648,9 @@
             "database": "MySQL",
             "bandwidth": true,
             "bandwidth_type": "uncapped",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": true,
+            "cpanel": true,
             "unlimited_domains": true,
             "unlimited_subaccounts": true
           }
@@ -6695,9 +6695,9 @@
             "database": "MySQL",
             "bandwidth": true,
             "bandwidth_type": "uncapped",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": true,
+            "cpanel": true,
             "unlimited_domains": true,
             "unlimited_subaccounts": true
           }
@@ -6742,9 +6742,9 @@
             "database": "MySQL",
             "bandwidth": true,
             "bandwidth_type": "uncapped",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": true,
+            "cpanel": true,
             "unlimited_domains": true,
             "unlimited_subaccounts": true
           }
@@ -6789,9 +6789,9 @@
             "database": "MySQL",
             "bandwidth": true,
             "bandwidth_type": "uncapped",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": true,
+            "cpanel": true,
             "unlimited_domains": true,
             "unlimited_subaccounts": true
           }
@@ -6836,9 +6836,9 @@
             "database": "MySQL",
             "bandwidth": true,
             "bandwidth_type": "uncapped",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": true,
+            "cpanel": true,
             "unlimited_domains": true,
             "unlimited_subaccounts": true
           }
@@ -6883,9 +6883,9 @@
             "database": "MySQL",
             "bandwidth": true,
             "bandwidth_type": "uncapped",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": true,
+            "cpanel": true,
             "unlimited_domains": true,
             "unlimited_subaccounts": true
           }
@@ -6930,9 +6930,9 @@
             "database": "MySQL",
             "bandwidth": true,
             "bandwidth_type": "uncapped",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": true,
+            "cpanel": true,
             "unlimited_domains": true,
             "unlimited_subaccounts": true
           }
@@ -7013,7 +7013,7 @@
             "storage_type": "SSD",
             "bandwidth": true,
             "dedicated_ip": true,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "control_panel_license": "cPanel Admin",
             "free_domain": true,
             "free_domain_transfer": true,
@@ -7093,7 +7093,7 @@
             "storage_type": "SSD",
             "bandwidth": true,
             "dedicated_ip": true,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "control_panel_license": "cPanel Admin",
             "free_domain": true,
             "free_domain_transfer": true,
@@ -7173,7 +7173,7 @@
             "storage_type": "SSD",
             "bandwidth": true,
             "dedicated_ip": true,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "control_panel_license": "cPanel Admin",
             "free_domain": true,
             "free_domain_transfer": true,
@@ -7253,7 +7253,7 @@
             "storage_type": "SSD",
             "bandwidth": true,
             "dedicated_ip": true,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "control_panel_license": "cPanel Admin",
             "free_domain": true,
             "free_domain_transfer": true,
@@ -7318,7 +7318,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 240GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -7377,7 +7377,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 960GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -7436,7 +7436,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 960GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -7495,7 +7495,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 960GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -7554,7 +7554,7 @@
             "storage_type": "NVMe",
             "storage_configuration": "2 x 1.92TB NVMe RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -7613,7 +7613,7 @@
             "storage_type": "NVMe",
             "storage_configuration": "2 x 1.92TB NVMe RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -7677,7 +7677,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 240GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -7736,7 +7736,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 960GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -7795,7 +7795,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 960GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -7854,7 +7854,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 960GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -7913,7 +7913,7 @@
             "storage_type": "NVMe",
             "storage_configuration": "2 x 1.92TB NVMe RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -7972,7 +7972,7 @@
             "storage_type": "NVMe",
             "storage_configuration": "2 x 1.92TB NVMe RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -10820,7 +10820,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 240GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -10879,7 +10879,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 960GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -10938,7 +10938,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 960GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -10997,7 +10997,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 960GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -11056,7 +11056,7 @@
             "storage_type": "NVMe",
             "storage_configuration": "2 x 1.92TB NVMe RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -11115,7 +11115,7 @@
             "storage_type": "NVMe",
             "storage_configuration": "2 x 1.92TB NVMe RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -11179,7 +11179,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 240GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -11238,7 +11238,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 960GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -11297,7 +11297,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 960GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -11356,7 +11356,7 @@
             "storage_type": "SSD",
             "storage_configuration": "2 x 960GB SSD RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -11415,7 +11415,7 @@
             "storage_type": "NVMe",
             "storage_configuration": "2 x 1.92TB NVMe RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -11474,7 +11474,7 @@
             "storage_type": "NVMe",
             "storage_configuration": "2 x 1.92TB NVMe RAID 1",
             "bandwidth": 10240,
-            "ipv4": true,
+            "dedicated_ip": true,
             "control_panel_options": [
               "cPanel",
               "Plesk",
@@ -12917,7 +12917,7 @@
             "bandwidth": 1000,
             "bandwidth_type": "GB/month",
             "dedicated_ip": 1,
-            "ipv4": true,
+            "dedicated_ip": true,
             "access_level": "root",
             "money_back": 30,
             "backups": null,
@@ -12986,7 +12986,7 @@
             "bandwidth": 1000,
             "bandwidth_type": "GB/month",
             "dedicated_ip": 1,
-            "ipv4": true,
+            "dedicated_ip": true,
             "access_level": "root",
             "money_back": 30,
             "backups": null,
@@ -13059,7 +13059,7 @@
             "bandwidth": 3000,
             "bandwidth_type": "GB/month",
             "dedicated_ip": 2,
-            "ipv4": true,
+            "dedicated_ip": true,
             "access_level": "root_or_reseller",
             "money_back": 30,
             "backups": null,
@@ -13131,7 +13131,7 @@
             "bandwidth": 6000,
             "bandwidth_type": "GB/month",
             "dedicated_ip": 2,
-            "ipv4": true,
+            "dedicated_ip": true,
             "access_level": "root_or_reseller",
             "money_back": 30,
             "control_panels": [
@@ -13202,7 +13202,7 @@
             "bandwidth": 10000,
             "bandwidth_type": "GB/month",
             "dedicated_ip": 2,
-            "ipv4": true,
+            "dedicated_ip": true,
             "access_level": "root_or_reseller",
             "money_back": 30,
             "backups": null,
@@ -13682,7 +13682,7 @@
             "storage": 50,
             "storage_type": "NVMe SSD",
             "bandwidth": 4000,
-            "ipv4_addresses": 1,
+            "dedicated_ip": 1,
             "ipv6_addresses": 1,
             "dedicated_ip": true,
             "free_domain_years": 1,
@@ -13744,7 +13744,7 @@
             "storage": 100,
             "storage_type": "NVMe SSD",
             "bandwidth": 8000,
-            "ipv4_addresses": 1,
+            "dedicated_ip": 1,
             "ipv6_addresses": 1,
             "dedicated_ip": true,
             "free_domain_years": 1,
@@ -13806,7 +13806,7 @@
             "storage": 200,
             "storage_type": "NVMe SSD",
             "bandwidth": 16000,
-            "ipv4_addresses": 1,
+            "dedicated_ip": 1,
             "ipv6_addresses": 1,
             "dedicated_ip": true,
             "free_domain_years": 1,
@@ -13868,7 +13868,7 @@
             "storage": 400,
             "storage_type": "NVMe SSD",
             "bandwidth": 32000,
-            "ipv4_addresses": 1,
+            "dedicated_ip": 1,
             "ipv6_addresses": 1,
             "dedicated_ip": true,
             "free_domain_years": 1,
@@ -13950,7 +13950,7 @@
             "bandwidth_tb": 4,
             "ip_addresses": 1,
             "unlimited_domains": true,
-            "control_panel": "VHI VPS Panel",
+            "cpanel": "VHI VPS Panel",
             "ssl": "Standard SSL",
             "moneyback": 30
           }
@@ -14025,7 +14025,7 @@
             "bandwidth_tb": 4,
             "ip_addresses": 1,
             "unlimited_domains": true,
-            "control_panel": "VHI VPS Panel",
+            "cpanel": "VHI VPS Panel",
             "ssl": "Standard SSL",
             "moneyback": 30
           }
@@ -14100,7 +14100,7 @@
             "bandwidth_tb": 8,
             "ip_addresses": 1,
             "unlimited_domains": true,
-            "control_panel": "VHI VPS Panel",
+            "cpanel": "VHI VPS Panel",
             "ssl": "Standard SSL",
             "moneyback": 30
           }
@@ -14175,7 +14175,7 @@
             "bandwidth_tb": 8,
             "ip_addresses": 1,
             "unlimited_domains": true,
-            "control_panel": "VHI VPS Panel",
+            "cpanel": "VHI VPS Panel",
             "ssl": "Standard SSL",
             "moneyback": 30
           }
@@ -14251,7 +14251,7 @@
             "bandwidth": true,
             "ip_addresses": 1,
             "unlimited_domains": true,
-            "control_panel": "VHI VPS Panel",
+            "cpanel": "VHI VPS Panel",
             "ssl": "Standard SSL",
             "moneyback": 30
           }
@@ -14327,7 +14327,7 @@
             "bandwidth": true,
             "ip_addresses": 1,
             "unlimited_domains": true,
-            "control_panel": "VHI VPS Panel",
+            "cpanel": "VHI VPS Panel",
             "ssl": "Standard SSL",
             "moneyback": 30
           }
@@ -14391,13 +14391,13 @@
             "bandwidth": true,
             "bandwidth_type": true,
             "traffic_limit": null,
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
             "security_updates": "Customer-managed",
             "unlimited_websites": false,
             "free_domain": false,
             "free_ssl": null,
-            "control_panel": "DreamHost panel"
+            "cpanel": "DreamHost panel"
           }
         },
         {
@@ -14454,13 +14454,13 @@
             "bandwidth": true,
             "bandwidth_type": true,
             "traffic_limit": null,
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
             "security_updates": "Customer-managed",
             "unlimited_websites": false,
             "free_domain": false,
             "free_ssl": null,
-            "control_panel": "DreamHost panel"
+            "cpanel": "DreamHost panel"
           }
         },
         {
@@ -14517,13 +14517,13 @@
             "bandwidth": true,
             "bandwidth_type": true,
             "traffic_limit": null,
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
             "security_updates": "Customer-managed",
             "unlimited_websites": false,
             "free_domain": false,
             "free_ssl": null,
-            "control_panel": "DreamHost panel"
+            "cpanel": "DreamHost panel"
           }
         },
         {
@@ -14580,13 +14580,13 @@
             "bandwidth": true,
             "bandwidth_type": true,
             "traffic_limit": null,
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
             "security_updates": "Customer-managed",
             "unlimited_websites": false,
             "free_domain": false,
             "free_ssl": null,
-            "control_panel": "DreamHost panel"
+            "cpanel": "DreamHost panel"
           }
         }
       ]
@@ -14884,9 +14884,9 @@
             "storage_type": "NVMe SSD",
             "bandwidth": true,
             "bandwidth_speed": "1 Gbps",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": "IONOS Cloud Panel",
+            "cpanel": "IONOS Cloud Panel",
             "moneyback": 30
           }
         },
@@ -14931,9 +14931,9 @@
             "storage_type": "NVMe SSD",
             "bandwidth": true,
             "bandwidth_speed": "1 Gbps",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": "IONOS Cloud Panel",
+            "cpanel": "IONOS Cloud Panel",
             "moneyback": 30
           }
         },
@@ -14978,9 +14978,9 @@
             "storage_type": "NVMe SSD",
             "bandwidth": true,
             "bandwidth_speed": "1 Gbps",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": "IONOS Cloud Panel",
+            "cpanel": "IONOS Cloud Panel",
             "moneyback": 30
           }
         },
@@ -15025,9 +15025,9 @@
             "storage_type": "NVMe SSD",
             "bandwidth": true,
             "bandwidth_speed": "1 Gbps",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": "IONOS Cloud Panel",
+            "cpanel": "IONOS Cloud Panel",
             "moneyback": 30
           }
         },
@@ -15072,9 +15072,9 @@
             "storage_type": "NVMe SSD",
             "bandwidth": true,
             "bandwidth_speed": "1 Gbps",
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
-            "control_panel": "IONOS Cloud Panel",
+            "cpanel": "IONOS Cloud Panel",
             "moneyback": 30
           }
         }
@@ -15343,7 +15343,7 @@
             "bandwidth": 5120,
             "bandwidth_type": "GB",
             "dedicated_ips": 2,
-            "control_panel": false,
+            "cpanel": false,
             "moneyback": 90
           }
         },
@@ -15401,7 +15401,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": true,
             "dedicated_ips": 3,
-            "control_panel": false,
+            "cpanel": false,
             "moneyback": 90
           }
         },
@@ -15459,7 +15459,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": true,
             "dedicated_ips": 5,
-            "control_panel": false,
+            "cpanel": false,
             "moneyback": 90
           }
         },
@@ -15517,7 +15517,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": true,
             "dedicated_ips": 10,
-            "control_panel": false,
+            "cpanel": false,
             "moneyback": 90
           }
         }
@@ -15572,7 +15572,7 @@
             "storage_type": "NVMe",
             "bandwidth": 4096,
             "dedicated_ip": 1,
-            "control_panel": false,
+            "cpanel": false,
             "backup": "Nightly backups available as an add-on",
             "moneyback": 30
           }
@@ -15623,7 +15623,7 @@
             "storage_type": "NVMe",
             "bandwidth": 8192,
             "dedicated_ip": 1,
-            "control_panel": false,
+            "cpanel": false,
             "backup": "Nightly backups available as an add-on",
             "moneyback": 30
           }
@@ -15674,7 +15674,7 @@
             "storage_type": "NVMe",
             "bandwidth": 16384,
             "dedicated_ip": 1,
-            "control_panel": false,
+            "cpanel": false,
             "backup": "Nightly backups available as an add-on",
             "moneyback": 30
           }
@@ -15725,7 +15725,7 @@
             "storage_type": "NVMe",
             "bandwidth": 32768,
             "dedicated_ip": 1,
-            "control_panel": false,
+            "cpanel": false,
             "backup": "Nightly backups available as an add-on",
             "moneyback": 30
           }
@@ -15782,7 +15782,7 @@
             "storage_type": "NVMe",
             "bandwidth": 3072,
             "dedicated_ipv4": 2,
-            "control_panel": false,
+            "cpanel": false,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel/WHM"
@@ -15838,7 +15838,7 @@
             "storage_type": "NVMe",
             "bandwidth": 3072,
             "dedicated_ipv4": 2,
-            "control_panel": false,
+            "cpanel": false,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel/WHM"
@@ -15894,7 +15894,7 @@
             "storage_type": "NVMe",
             "bandwidth": 5120,
             "dedicated_ipv4": 2,
-            "control_panel": false,
+            "cpanel": false,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel/WHM"
@@ -15950,7 +15950,7 @@
             "storage_type": "NVMe",
             "bandwidth": 6144,
             "dedicated_ipv4": 2,
-            "control_panel": false,
+            "cpanel": false,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel/WHM"
@@ -16006,7 +16006,7 @@
             "storage_type": "NVMe",
             "bandwidth": 8192,
             "dedicated_ipv4": 2,
-            "control_panel": false,
+            "cpanel": false,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel/WHM"
@@ -16062,7 +16062,7 @@
             "storage_type": "NVMe",
             "bandwidth": 10240,
             "dedicated_ipv4": 2,
-            "control_panel": false,
+            "cpanel": false,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel/WHM"
@@ -17316,7 +17316,7 @@
             "storage_type": "SSD",
             "cpu_core": 1,
             "bandwidth": true,
-            "ipv4": 1
+            "dedicated_ip": 1
           }
         },
         {
@@ -17388,7 +17388,7 @@
             "storage_type": "SSD",
             "cpu_core": 2,
             "bandwidth": true,
-            "ipv4": 1
+            "dedicated_ip": 1
           }
         },
         {
@@ -17460,7 +17460,7 @@
             "storage_type": "SSD",
             "cpu_core": 4,
             "bandwidth": true,
-            "ipv4": 1
+            "dedicated_ip": 1
           }
         },
         {
@@ -17532,7 +17532,7 @@
             "storage_type": "SSD",
             "cpu_core": 8,
             "bandwidth": true,
-            "ipv4": 1
+            "dedicated_ip": 1
           }
         },
         {
@@ -17604,7 +17604,7 @@
             "storage_type": "SSD",
             "cpu_core": 16,
             "bandwidth": true,
-            "ipv4": 1
+            "dedicated_ip": 1
           }
         }
       ]
@@ -19410,7 +19410,7 @@
             "storage_type": "Storage type as displayed (NVMe mentioned elsewhere on page)",
             "bandwidth": true,
             "weekly_backups": true,
-            "control_panel": "cPanel optional"
+            "cpanel": "cPanel optional"
           }
         },
         {
@@ -19476,7 +19476,7 @@
             "storage": 160,
             "bandwidth": true,
             "weekly_backups": true,
-            "control_panel": "cPanel optional"
+            "cpanel": "cPanel optional"
           }
         },
         {
@@ -19542,7 +19542,7 @@
             "storage": 320,
             "bandwidth": true,
             "weekly_backups": true,
-            "control_panel": "cPanel optional"
+            "cpanel": "cPanel optional"
           }
         }
       ]
@@ -21684,7 +21684,7 @@
             "cpu_core": 2,
             "ram": 4,
             "storage": 100,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "backup": true,
             "ssl": "Free Let's Encrypt",
             "bandwidth": true
@@ -21731,7 +21731,7 @@
             "cpu_core": 4,
             "ram": 8,
             "storage": 150,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "backup": true,
             "ssl": "Free Let's Encrypt",
             "bandwidth": true
@@ -21778,7 +21778,7 @@
             "cpu_core": 8,
             "ram": 16,
             "storage": 300,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "backup": true,
             "ssl": "Free Let's Encrypt",
             "bandwidth": true
@@ -21825,7 +21825,7 @@
             "cpu_core": 16,
             "ram": 32,
             "storage": 400,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "backup": true,
             "ssl": "Free Let's Encrypt",
             "bandwidth": true
@@ -21872,7 +21872,7 @@
             "cpu_core": 24,
             "ram": 64,
             "storage": 800,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "backup": true,
             "ssl": "Free Let's Encrypt",
             "bandwidth": true
@@ -21919,7 +21919,7 @@
             "cpu_core": 32,
             "ram": 128,
             "storage": 1200,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "backup": true,
             "ssl": "Free Let's Encrypt",
             "bandwidth": true
@@ -21966,7 +21966,7 @@
             "cpu_core": 48,
             "ram": 160,
             "storage": 1400,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "backup": true,
             "ssl": "Free Let's Encrypt",
             "bandwidth": true
@@ -22013,7 +22013,7 @@
             "cpu_core": 64,
             "ram": 256,
             "storage": 2000,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "backup": true,
             "ssl": "Free Let's Encrypt",
             "bandwidth": true
@@ -22052,7 +22052,7 @@
             "traffic": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
-            "control_panel": "Plesk included or optional"
+            "cpanel": "Plesk included or optional"
           }
         },
         {
@@ -22082,7 +22082,7 @@
             "traffic": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
-            "control_panel": "Plesk included or optional"
+            "cpanel": "Plesk included or optional"
           }
         },
         {
@@ -22113,7 +22113,7 @@
             "traffic": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
-            "control_panel": "Plesk included or optional"
+            "cpanel": "Plesk included or optional"
           }
         },
         {
@@ -22143,7 +22143,7 @@
             "traffic": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
-            "control_panel": "Plesk included or optional"
+            "cpanel": "Plesk included or optional"
           }
         },
         {
@@ -22173,7 +22173,7 @@
             "traffic": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
-            "control_panel": "Plesk included or optional"
+            "cpanel": "Plesk included or optional"
           }
         },
         {
@@ -22203,7 +22203,7 @@
             "traffic": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
-            "control_panel": "Plesk included or optional"
+            "cpanel": "Plesk included or optional"
           }
         },
         {
@@ -22233,7 +22233,7 @@
             "traffic": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
-            "control_panel": "Plesk included or optional"
+            "cpanel": "Plesk included or optional"
           }
         }
       ]
@@ -22471,7 +22471,7 @@
             "storage": 100,
             "cpu_core": 2,
             "ram": 4,
-            "control_panel": true,
+            "cpanel": true,
             "ssl": true,
             "security": true,
             "backups": true,
@@ -22517,7 +22517,7 @@
             "storage": 150,
             "cpu_core": 4,
             "ram": 8,
-            "control_panel": true,
+            "cpanel": true,
             "ssl": true,
             "security": true,
             "backups": true,
@@ -22563,7 +22563,7 @@
             "storage": 300,
             "cpu_core": 8,
             "ram": 16,
-            "control_panel": true,
+            "cpanel": true,
             "ssl": true,
             "security": true,
             "backups": true,
@@ -22609,7 +22609,7 @@
             "storage": 400,
             "cpu_core": 16,
             "ram": 32,
-            "control_panel": true,
+            "cpanel": true,
             "ssl": true,
             "security": true,
             "backups": true,
@@ -22655,7 +22655,7 @@
             "storage": 800,
             "cpu_core": 24,
             "ram": 64,
-            "control_panel": true,
+            "cpanel": true,
             "ssl": true,
             "security": true,
             "backups": true,
@@ -22701,7 +22701,7 @@
             "storage": 1228,
             "cpu_core": 32,
             "ram": 128,
-            "control_panel": true,
+            "cpanel": true,
             "ssl": true,
             "security": true,
             "backups": true,
@@ -22747,7 +22747,7 @@
             "storage": 1433,
             "cpu_core": 48,
             "ram": 160,
-            "control_panel": true,
+            "cpanel": true,
             "ssl": true,
             "security": true,
             "backups": true,
@@ -22793,7 +22793,7 @@
             "storage": 2048,
             "cpu_core": 64,
             "ram": 256,
-            "control_panel": true,
+            "cpanel": true,
             "ssl": true,
             "security": true,
             "backups": true,
@@ -22834,7 +22834,7 @@
             "storage": 100,
             "bandwidth": 1000,
             "ip_addresses": 1,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "webserver": "Apache",
             "ssl_certificates": true,
             "backup": true,
@@ -22871,7 +22871,7 @@
             "storage": 150,
             "bandwidth": 2000,
             "ip_addresses": 1,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "webserver": "Apache",
             "ssl_certificates": true,
             "backup": true,
@@ -22908,7 +22908,7 @@
             "storage": 300,
             "bandwidth": 3000,
             "ip_addresses": 1,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "webserver": "LiteSpeed",
             "ssl_certificates": true,
             "backup": true,
@@ -22945,7 +22945,7 @@
             "storage": 400,
             "bandwidth": 4000,
             "ip_addresses": 1,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "webserver": "LiteSpeed",
             "ssl_certificates": true,
             "backup": true,
@@ -22983,7 +22983,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": true,
             "ip_addresses": 1,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "ssl_certificates": true,
             "backup": true,
             "weekly_backups": true,
@@ -23020,7 +23020,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": true,
             "ip_addresses": 1,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "ssl_certificates": true,
             "backup": true,
             "weekly_backups": true,
@@ -23057,7 +23057,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": true,
             "ip_addresses": 1,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "ssl_certificates": true,
             "backup": true,
             "weekly_backups": true,
@@ -23094,7 +23094,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": true,
             "ip_addresses": 1,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "ssl_certificates": true,
             "backup": true,
             "weekly_backups": true,
@@ -23176,7 +23176,7 @@
             "bandwidth_tb": 8,
             "ip_addresses": 2,
             "unlimited_domains": true,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "ssl": "Standard SSL",
             "security_monitoring": true,
             "moneyback": 30
@@ -23252,7 +23252,7 @@
             "bandwidth_tb": 8,
             "ip_addresses": 2,
             "unlimited_domains": true,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "ssl": "Standard SSL",
             "security_monitoring": true,
             "moneyback": 30
@@ -23329,7 +23329,7 @@
             "bandwidth": true,
             "ip_addresses": 2,
             "unlimited_domains": true,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "ssl": "Standard SSL",
             "security_monitoring": true,
             "moneyback": 30
@@ -23406,7 +23406,7 @@
             "bandwidth": true,
             "ip_addresses": 2,
             "unlimited_domains": true,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "ssl": "Standard SSL",
             "security_monitoring": true,
             "moneyback": 30
@@ -23478,7 +23478,7 @@
             ],
             "git": true,
             "crontab": true,
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
             "dedicated_ip": true,
             "free_ssl": true,
@@ -23486,7 +23486,7 @@
             "unlimited_email": true,
             "webmail": true,
             "backup": true,
-            "control_panel": true,
+            "cpanel": true,
             "website_management_panel": true,
             "traffic_analytics": true,
             "cpu_usage_monitoring": true,
@@ -23557,7 +23557,7 @@
             ],
             "git": true,
             "crontab": true,
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
             "dedicated_ip": true,
             "free_ssl": true,
@@ -23565,7 +23565,7 @@
             "unlimited_email": true,
             "webmail": true,
             "backup": true,
-            "control_panel": true,
+            "cpanel": true,
             "website_management_panel": true,
             "traffic_analytics": true,
             "cpu_usage_monitoring": true,
@@ -23636,7 +23636,7 @@
             ],
             "git": true,
             "crontab": true,
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
             "dedicated_ip": true,
             "free_ssl": true,
@@ -23644,7 +23644,7 @@
             "unlimited_email": true,
             "webmail": true,
             "backup": true,
-            "control_panel": true,
+            "cpanel": true,
             "website_management_panel": true,
             "traffic_analytics": true,
             "cpu_usage_monitoring": true,
@@ -23715,7 +23715,7 @@
             ],
             "git": true,
             "crontab": true,
-            "ipv4": true,
+            "dedicated_ip": true,
             "ipv6": true,
             "dedicated_ip": true,
             "free_ssl": true,
@@ -23723,7 +23723,7 @@
             "unlimited_email": true,
             "webmail": true,
             "backup": true,
-            "control_panel": true,
+            "cpanel": true,
             "website_management_panel": true,
             "traffic_analytics": true,
             "cpu_usage_monitoring": true,
@@ -23781,7 +23781,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 1000,
             "dedicated_ip": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "control_panel_management": "cPanel/WHM",
             "ssl": true,
             "free_ssl": true,
@@ -23835,7 +23835,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 2000,
             "dedicated_ip": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "control_panel_management": "cPanel/WHM",
             "ssl": true,
             "free_ssl": true,
@@ -23889,7 +23889,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 3000,
             "dedicated_ip": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "control_panel_management": "cPanel/WHM",
             "ssl": true,
             "free_ssl": true,
@@ -23943,7 +23943,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 4000,
             "dedicated_ip": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "control_panel_management": "cPanel/WHM",
             "ssl": true,
             "free_ssl": true,
@@ -23997,7 +23997,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 5000,
             "dedicated_ip": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "control_panel_management": "cPanel/WHM",
             "ssl": true,
             "free_ssl": true,
@@ -24051,7 +24051,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 6000,
             "dedicated_ip": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "control_panel_management": "cPanel/WHM",
             "ssl": true,
             "free_ssl": true,
@@ -24105,7 +24105,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 7000,
             "dedicated_ip": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "control_panel_management": "cPanel/WHM",
             "ssl": true,
             "free_ssl": true,
@@ -24159,7 +24159,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 8000,
             "dedicated_ip": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "control_panel_management": "cPanel/WHM",
             "ssl": true,
             "free_ssl": true,
@@ -24205,7 +24205,7 @@
             "storage_type": "SSD",
             "bandwidth": 10240,
             "bandwidth_type": "GB",
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "whm": true,
             "cpanel_license": "Solo",
             "dedicated_ip": true,
@@ -24245,7 +24245,7 @@
             "storage_type": "SSD",
             "bandwidth": 10240,
             "bandwidth_type": "GB",
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "whm": true,
             "cpanel_license": "Solo",
             "dedicated_ip": true,
@@ -24285,7 +24285,7 @@
             "storage_type": "SSD",
             "bandwidth": 10240,
             "bandwidth_type": "GB",
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "whm": true,
             "cpanel_license": "Solo",
             "dedicated_ip": true,
@@ -24355,7 +24355,7 @@
             "bandwidth": 5120,
             "bandwidth_type": "GB",
             "dedicated_ips": 2,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "whm": true,
             "security_patching": true,
             "backup": true,
@@ -24416,7 +24416,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": true,
             "dedicated_ips": 3,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "whm": true,
             "security_patching": true,
             "backup": true,
@@ -24477,7 +24477,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": true,
             "dedicated_ips": 5,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "whm": true,
             "security_patching": true,
             "backup": true,
@@ -24538,7 +24538,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": true,
             "dedicated_ips": 10,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "whm": true,
             "security_patching": true,
             "backup": true,
@@ -24613,7 +24613,7 @@
             "storage_type": "NVMe",
             "bandwidth": 2048,
             "dedicated_ips": 1,
-            "control_panel": "cPanel and WHM",
+            "cpanel": "cPanel and WHM",
             "free_ssl": true,
             "unlimited_domains": true,
             "reseller_control_panel": true,
@@ -24684,7 +24684,7 @@
             "storage_type": "NVMe",
             "bandwidth": 2048,
             "dedicated_ips": 1,
-            "control_panel": "cPanel and WHM",
+            "cpanel": "cPanel and WHM",
             "free_ssl": true,
             "unlimited_domains": true,
             "reseller_control_panel": true,
@@ -24755,7 +24755,7 @@
             "storage_type": "NVMe",
             "bandwidth": 2048,
             "dedicated_ips": 1,
-            "control_panel": "cPanel and WHM",
+            "cpanel": "cPanel and WHM",
             "free_ssl": true,
             "unlimited_domains": true,
             "reseller_control_panel": true,
@@ -24826,7 +24826,7 @@
             "storage_type": "NVMe",
             "bandwidth": 2048,
             "dedicated_ips": 1,
-            "control_panel": "cPanel and WHM",
+            "cpanel": "cPanel and WHM",
             "free_ssl": true,
             "unlimited_domains": true,
             "reseller_control_panel": true,
@@ -24886,7 +24886,7 @@
             "storage_type": "NVMe",
             "bandwidth": 3072,
             "dedicated_ipv4": 2,
-            "control_panel": true,
+            "cpanel": true,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel",
@@ -24947,7 +24947,7 @@
             "storage_type": "NVMe",
             "bandwidth": 5120,
             "dedicated_ipv4": 2,
-            "control_panel": true,
+            "cpanel": true,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel",
@@ -25008,7 +25008,7 @@
             "storage_type": "NVMe",
             "bandwidth": 6144,
             "dedicated_ipv4": 2,
-            "control_panel": true,
+            "cpanel": true,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel",
@@ -25069,7 +25069,7 @@
             "storage_type": "NVMe",
             "bandwidth": 6144,
             "dedicated_ipv4": 2,
-            "control_panel": true,
+            "cpanel": true,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel",
@@ -25130,7 +25130,7 @@
             "storage_type": "NVMe",
             "bandwidth": 10240,
             "dedicated_ipv4": 2,
-            "control_panel": true,
+            "cpanel": true,
             "control_panel_options": [
               "DirectAdmin",
               "cPanel",
@@ -26041,7 +26041,7 @@
             "storage": 100,
             "storage_type": "NVMe SSD",
             "dedicated_ips": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "ssl": true,
             "backup": true
           }
@@ -26085,7 +26085,7 @@
             "storage": 150,
             "storage_type": "NVMe SSD",
             "dedicated_ips": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "ssl": true,
             "backup": true
           }
@@ -26129,7 +26129,7 @@
             "storage": 300,
             "storage_type": "NVMe SSD",
             "dedicated_ips": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "ssl": true,
             "backup": true
           }
@@ -26173,7 +26173,7 @@
             "storage": 400,
             "storage_type": "NVMe SSD",
             "dedicated_ips": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "ssl": true,
             "backup": true
           }
@@ -26217,7 +26217,7 @@
             "storage": 800,
             "storage_type": "NVMe SSD",
             "dedicated_ips": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "backup": true
           }
         },
@@ -26260,7 +26260,7 @@
             "storage": 1200,
             "storage_type": "NVMe SSD",
             "dedicated_ips": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "backup": true
           }
         },
@@ -26303,7 +26303,7 @@
             "storage": 1400,
             "storage_type": "NVMe SSD",
             "dedicated_ips": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "backup": true
           }
         },
@@ -26346,7 +26346,7 @@
             "storage": 2000,
             "storage_type": "NVMe SSD",
             "dedicated_ips": 1,
-            "control_panel": "cPanel Solo",
+            "cpanel": "cPanel Solo",
             "backup": true
           }
         }
@@ -27092,7 +27092,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "cpu_core": 2,
             "ram": 4,
             "storage": 100,
@@ -27167,7 +27167,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "cpu_core": 4,
             "ram": 8,
             "storage": 150,
@@ -27242,7 +27242,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "cpu_core": 8,
             "ram": 16,
             "storage": 300,
@@ -27317,7 +27317,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "cpu_core": 16,
             "ram": 32,
             "storage": 400,
@@ -27373,7 +27373,7 @@
             "storage": 80,
             "storage_type": "NVMe SSD",
             "bandwidth_tb": 1,
-            "control_panel": "Configurable during setup",
+            "cpanel": "Configurable during setup",
             "backup": true
           }
         },
@@ -27421,7 +27421,7 @@
             "storage": 160,
             "storage_type": "NVMe SSD",
             "bandwidth_tb": 2,
-            "control_panel": "Configurable during setup",
+            "cpanel": "Configurable during setup",
             "backup": true
           },
           "checkout_url": "https://my.cloudexter.com/order/product?pid=0381d780-e72d-4d81-189f-7413569926e5&currency=INR&bcm=12",
@@ -27471,7 +27471,7 @@
             "storage": 320,
             "storage_type": "NVMe SSD",
             "bandwidth_tb": 4,
-            "control_panel": "Configurable during setup",
+            "cpanel": "Configurable during setup",
             "backup": true
           },
           "checkout_url": "https://my.cloudexter.com/order/product?pid=93e8d569-d072-4532-23da-d4e853121607&currency=INR&bcm=12",
@@ -27521,7 +27521,7 @@
             "storage": 500,
             "storage_type": "NVMe SSD",
             "bandwidth_tb": 6,
-            "control_panel": "Configurable during setup",
+            "cpanel": "Configurable during setup",
             "backup": true
           },
           "checkout_url": "https://my.cloudexter.com/order/product?pid=5983e230-6e75-40ed-de9f-14981d210d76&currency=INR&bcm=12",
@@ -27571,7 +27571,7 @@
             "storage": 750,
             "storage_type": "NVMe SSD",
             "bandwidth_tb": 8,
-            "control_panel": "Configurable during setup",
+            "cpanel": "Configurable during setup",
             "backup": true
           }
         }
@@ -27805,7 +27805,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "cpu_core": 2,
             "ram": 4,
             "ram_type": "DDR4",
@@ -27879,7 +27879,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "cpu_core": 4,
             "ram": 8,
             "storage": 160,
@@ -27952,7 +27952,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "cpu_core": 8,
             "ram": 16,
             "storage": 320,
@@ -28025,7 +28025,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "cpu_core": 16,
             "ram": 32,
             "storage": 640,
@@ -28098,7 +28098,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "cpu_core": 32,
             "ram": 64,
             "storage": 960,
@@ -28171,7 +28171,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "cpu_core": 64,
             "ram": 128,
             "storage": 960,
@@ -29524,7 +29524,7 @@
             }
           ],
           "features": {
-            "control_panel": "Plesk",
+            "cpanel": "Plesk",
             "cpu_core": 2,
             "ram": 4,
             "storage": 80,
@@ -29597,7 +29597,7 @@
             }
           ],
           "features": {
-            "control_panel": "Plesk",
+            "cpanel": "Plesk",
             "cpu_core": 4,
             "ram": 8,
             "storage": 160,
@@ -29670,7 +29670,7 @@
             }
           ],
           "features": {
-            "control_panel": "Plesk",
+            "cpanel": "Plesk",
             "cpu_core": 8,
             "ram": 16,
             "storage": 320,
@@ -29743,7 +29743,7 @@
             }
           ],
           "features": {
-            "control_panel": "Plesk",
+            "cpanel": "Plesk",
             "cpu_core": 16,
             "ram": 32,
             "storage": 640,
@@ -29816,7 +29816,7 @@
             }
           ],
           "features": {
-            "control_panel": "Plesk",
+            "cpanel": "Plesk",
             "cpu_core": 32,
             "ram": 64,
             "storage": 960,
@@ -29889,7 +29889,7 @@
             }
           ],
           "features": {
-            "control_panel": "Plesk",
+            "cpanel": "Plesk",
             "cpu_core": 64,
             "ram": 128,
             "storage": 960,
@@ -30145,7 +30145,7 @@
             "cpu_core": 1,
             "cpu_unit": "core",
             "cpu_allocation": "100%",
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_control_panel": "WHM",
             "unlimited_mysql_databases": true,
             "unlimited_ftp_accounts": true,
@@ -30225,7 +30225,7 @@
             "cpu_core": 1,
             "cpu_unit": "core",
             "cpu_allocation": "100%",
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_control_panel": "WHM",
             "unlimited_mysql_databases": true,
             "unlimited_ftp_accounts": true,
@@ -30305,7 +30305,7 @@
             "cpu_core": 1,
             "cpu_unit": "core",
             "cpu_allocation": "100%",
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_control_panel": "WHM",
             "unlimited_mysql_databases": true,
             "unlimited_ftp_accounts": true,
@@ -30394,7 +30394,7 @@
             "free_ssl": true,
             "ssl_provider": "Sectigo",
             "whm_access": true,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "control_panel_version": "Latest Stable",
             "web_server": "LiteSpeed Enterprise",
             "web_server_cache": "Static and dynamic",
@@ -30457,7 +30457,7 @@
             "free_ssl": true,
             "ssl_provider": "Sectigo",
             "whm_access": true,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "control_panel_version": "Latest Stable",
             "web_server": "LiteSpeed Enterprise",
             "web_server_cache": "Static and dynamic",
@@ -30520,7 +30520,7 @@
             "free_ssl": true,
             "ssl_provider": "Sectigo",
             "whm_access": true,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "control_panel_version": "Latest Stable",
             "web_server": "LiteSpeed Enterprise",
             "web_server_cache": "Static and dynamic",
@@ -30583,7 +30583,7 @@
             "free_ssl": true,
             "ssl_provider": "Sectigo",
             "whm_access": true,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "control_panel_version": "Latest Stable",
             "web_server": "LiteSpeed Enterprise",
             "web_server_cache": "Static and dynamic",
@@ -30648,7 +30648,7 @@
             "storage_type": "NVMe",
             "bandwidth": 3000,
             "cpanel_accounts": 40,
-            "control_panel": true,
+            "cpanel": true,
             "reseller_panel": true,
             "white_label": true,
             "ssl": true,
@@ -30715,7 +30715,7 @@
             "storage_type": "NVMe",
             "bandwidth": 3000,
             "cpanel_accounts": 60,
-            "control_panel": true,
+            "cpanel": true,
             "reseller_panel": true,
             "white_label": true,
             "ssl": true,
@@ -30782,7 +30782,7 @@
             "storage_type": "NVMe",
             "bandwidth": 6000,
             "cpanel_accounts": 60,
-            "control_panel": true,
+            "cpanel": true,
             "reseller_panel": true,
             "white_label": true,
             "ssl": true,
@@ -30849,7 +30849,7 @@
             "storage_type": "NVMe",
             "bandwidth": 6000,
             "cpanel_accounts": 90,
-            "control_panel": true,
+            "cpanel": true,
             "reseller_panel": true,
             "white_label": true,
             "ssl": true,
@@ -30916,7 +30916,7 @@
             "storage_type": "NVMe",
             "bandwidth": 9000,
             "cpanel_accounts": 90,
-            "control_panel": true,
+            "cpanel": true,
             "reseller_panel": true,
             "white_label": true,
             "ssl": true,
@@ -30983,7 +30983,7 @@
             "storage_type": "NVMe",
             "bandwidth": 9000,
             "cpanel_accounts": 140,
-            "control_panel": true,
+            "cpanel": true,
             "reseller_panel": true,
             "white_label": true,
             "ssl": true,
@@ -31050,7 +31050,7 @@
             "storage_type": "NVMe",
             "bandwidth": 12000,
             "cpanel_accounts": 130,
-            "control_panel": true,
+            "cpanel": true,
             "reseller_panel": true,
             "white_label": true,
             "ssl": true,
@@ -31117,7 +31117,7 @@
             "storage_type": "NVMe",
             "bandwidth": 12000,
             "cpanel_accounts": 200,
-            "control_panel": true,
+            "cpanel": true,
             "reseller_panel": true,
             "white_label": true,
             "ssl": true,
@@ -31167,7 +31167,7 @@
             "websites_per_account": true,
             "cpu_per_account": 1,
             "ram": 2,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_panel": "WHM",
             "white_label": true,
             "client_control_panel": "cPanel",
@@ -31208,7 +31208,7 @@
             "websites_per_account": true,
             "cpu_per_account": 1,
             "ram": 2,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_panel": "WHM",
             "white_label": true,
             "client_control_panel": "cPanel",
@@ -31249,7 +31249,7 @@
             "websites_per_account": true,
             "cpu_per_account": 1,
             "ram": 2,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_panel": "WHM",
             "white_label": true,
             "client_control_panel": "cPanel",
@@ -31290,7 +31290,7 @@
             "websites_per_account": true,
             "cpu_per_account": null,
             "ram": 2,
-            "control_panel": "Enhance",
+            "cpanel": "Enhance",
             "reseller_panel": "Enhance",
             "white_label": true,
             "client_control_panel": "Enhance",
@@ -31331,7 +31331,7 @@
             "websites_per_account": true,
             "cpu_per_account": null,
             "ram": 2,
-            "control_panel": "Enhance",
+            "cpanel": "Enhance",
             "reseller_panel": "Enhance",
             "white_label": true,
             "client_control_panel": "Enhance",
@@ -31372,7 +31372,7 @@
             "websites_per_account": true,
             "cpu_per_account": null,
             "ram": 2,
-            "control_panel": "Enhance",
+            "cpanel": "Enhance",
             "reseller_panel": "Enhance",
             "white_label": true,
             "client_control_panel": "Enhance",
@@ -31451,7 +31451,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "websites": true,
             "cpanel_accounts": 20,
             "storage": 50,
@@ -31459,7 +31459,7 @@
             "cpu_core": 4,
             "ram": 2,
             "bandwidth": 500,
-            "ipv4_addresses": 2,
+            "dedicated_ip": 2,
             "white_label": true,
             "unlimited_email_accounts": true,
             "unlimited_domains": true,
@@ -31533,7 +31533,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "websites": true,
             "cpanel_accounts": 40,
             "storage": 100,
@@ -31541,7 +31541,7 @@
             "cpu_core": 4,
             "ram": 4,
             "bandwidth": 1000,
-            "ipv4_addresses": 2,
+            "dedicated_ip": 2,
             "white_label": true,
             "unlimited_email_accounts": true,
             "unlimited_domains": true,
@@ -31615,7 +31615,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "websites": true,
             "cpanel_accounts": 60,
             "storage": 150,
@@ -31623,7 +31623,7 @@
             "cpu_core": 8,
             "ram": 8,
             "bandwidth": 1500,
-            "ipv4_addresses": 2,
+            "dedicated_ip": 2,
             "white_label": true,
             "unlimited_email_accounts": true,
             "unlimited_domains": true,
@@ -31697,7 +31697,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "websites": true,
             "cpanel_accounts": 100,
             "storage": 200,
@@ -31705,7 +31705,7 @@
             "cpu_core": 8,
             "ram": 16,
             "bandwidth": 2000,
-            "ipv4_addresses": 2,
+            "dedicated_ip": 2,
             "white_label": true,
             "unlimited_email_accounts": true,
             "unlimited_domains": true,
@@ -31779,7 +31779,7 @@
             }
           ],
           "features": {
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "websites": true,
             "cpanel_accounts": 150,
             "storage": 250,
@@ -31787,7 +31787,7 @@
             "cpu_core": 12,
             "ram": 32,
             "bandwidth": 2500,
-            "ipv4_addresses": 2,
+            "dedicated_ip": 2,
             "white_label": true,
             "unlimited_email_accounts": true,
             "unlimited_domains": true,
@@ -31858,7 +31858,7 @@
             "ram": 2,
             "cpu_core_per_account": 2,
             "bandwidth": true,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_management": "WHM",
             "white_label_hosting": true,
             "white_label_nameservers": true,
@@ -31925,7 +31925,7 @@
             "ram": 2,
             "cpu_core_per_account": 2,
             "bandwidth": true,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_management": "WHM",
             "white_label_hosting": true,
             "white_label_nameservers": true,
@@ -31992,7 +31992,7 @@
             "ram": 2,
             "cpu_core_per_account": 2,
             "bandwidth": true,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_management": "WHM",
             "white_label_hosting": true,
             "white_label_nameservers": true,
@@ -32059,7 +32059,7 @@
             "ram": 2,
             "cpu_core_per_account": 2,
             "bandwidth": true,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_management": "WHM",
             "white_label_hosting": true,
             "white_label_nameservers": true,
@@ -32096,7 +32096,7 @@
             "bandwidth": 500,
             "websites": true,
             "client_accounts": true,
-            "control_panel": "DirectAdmin",
+            "cpanel": "DirectAdmin",
             "weekly_backups": true,
             "ssl": true
           }
@@ -32122,7 +32122,7 @@
             "bandwidth": 700,
             "websites": true,
             "client_accounts": true,
-            "control_panel": "DirectAdmin",
+            "cpanel": "DirectAdmin",
             "weekly_backups": true,
             "ssl": true
           }
@@ -32148,7 +32148,7 @@
             "bandwidth": 1000,
             "websites": true,
             "client_accounts": true,
-            "control_panel": "DirectAdmin",
+            "cpanel": "DirectAdmin",
             "weekly_backups": true,
             "ssl": true
           }
@@ -32174,7 +32174,7 @@
             "bandwidth": 1300,
             "websites": true,
             "client_accounts": true,
-            "control_panel": "DirectAdmin",
+            "cpanel": "DirectAdmin",
             "weekly_backups": true,
             "ssl": true
           }
@@ -32200,7 +32200,7 @@
             "bandwidth": 2000,
             "websites": true,
             "client_accounts": true,
-            "control_panel": "DirectAdmin",
+            "cpanel": "DirectAdmin",
             "weekly_backups": true,
             "ssl": true
           }
@@ -32226,7 +32226,7 @@
             "bandwidth": 500,
             "websites": true,
             "client_accounts": 20,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "weekly_backups": true,
             "ssl": true
           }
@@ -32252,7 +32252,7 @@
             "bandwidth": 700,
             "websites": true,
             "client_accounts": 30,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "weekly_backups": true,
             "ssl": true
           }
@@ -32278,7 +32278,7 @@
             "bandwidth": 1000,
             "websites": true,
             "client_accounts": 40,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "weekly_backups": true,
             "ssl": true
           }
@@ -32304,7 +32304,7 @@
             "bandwidth": 1300,
             "websites": true,
             "client_accounts": 50,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "weekly_backups": true,
             "ssl": true
           }
@@ -32330,7 +32330,7 @@
             "bandwidth": 2000,
             "websites": true,
             "client_accounts": 60,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "weekly_backups": true,
             "ssl": true
           }
@@ -32512,7 +32512,7 @@
             "ssl": true,
             "ssl_type": "Let's Encrypt",
             "cpu_core": 2,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "whm": true,
             "white_label": true,
             "free_cpanel_migrations": 30,
@@ -32569,7 +32569,7 @@
             "ssl": true,
             "ssl_type": "Let's Encrypt",
             "cpu_core": 2,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "whm": true,
             "white_label": true,
             "free_cpanel_migrations": 30,
@@ -32626,7 +32626,7 @@
             "ssl": true,
             "ssl_type": "Let's Encrypt",
             "cpu_core": 2,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "whm": true,
             "white_label": true,
             "free_cpanel_migrations": 30,
@@ -32685,7 +32685,7 @@
             "storage": 60,
             "storage_type": "NVMe RAID 1",
             "bandwidth": 600,
-            "control_panel": "WHM",
+            "cpanel": "WHM",
             "white_label_hosting": true,
             "free_ssl": true,
             "moneyback": 30
@@ -32735,7 +32735,7 @@
             "storage": 100,
             "storage_type": "NVMe RAID 1",
             "bandwidth": 1000,
-            "control_panel": "WHM",
+            "cpanel": "WHM",
             "white_label_hosting": true,
             "free_ssl": true,
             "moneyback": 30
@@ -32785,7 +32785,7 @@
             "storage": 170,
             "storage_type": "NVMe RAID 1",
             "bandwidth": 1700,
-            "control_panel": "WHM",
+            "cpanel": "WHM",
             "white_label_hosting": true,
             "free_ssl": true,
             "moneyback": 30
@@ -32835,7 +32835,7 @@
             "storage": 270,
             "storage_type": "NVMe RAID 1",
             "bandwidth": 2700,
-            "control_panel": "WHM",
+            "cpanel": "WHM",
             "white_label_hosting": true,
             "free_ssl": true,
             "moneyback": 30
@@ -32892,7 +32892,7 @@
             "cpanel_accounts": 25,
             "cpu_core_per_account": 2,
             "ram": 2,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "free_ssl": true,
             "white_label": true,
             "moneyback": 30
@@ -32944,7 +32944,7 @@
             "cpanel_accounts": 50,
             "cpu_core_per_account": 2,
             "ram": 2,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "free_ssl": true,
             "white_label": true,
             "moneyback": 30
@@ -32996,7 +32996,7 @@
             "cpanel_accounts": 75,
             "cpu_core_per_account": 2,
             "ram": 2,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "free_ssl": true,
             "white_label": true,
             "moneyback": 30
@@ -33048,7 +33048,7 @@
             "cpanel_accounts": 100,
             "cpu_core_per_account": 2,
             "ram": 2,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "free_ssl": true,
             "white_label": true,
             "moneyback": 30
@@ -33374,7 +33374,7 @@
             "backup": true,
             "free_domain": false,
             "white_label": true,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_control_panel": "WHM",
             "whm_license": true,
             "free_ssl": true
@@ -33422,7 +33422,7 @@
             "backup": true,
             "free_domain": true,
             "white_label": true,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_control_panel": "WHM",
             "whm_license": true,
             "free_ssl": true
@@ -33470,7 +33470,7 @@
             "backup": true,
             "free_domain": true,
             "white_label": true,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_control_panel": "WHM",
             "whm_license": true,
             "free_ssl": true
@@ -33510,7 +33510,7 @@
             "storage_type": "SSD",
             "bandwidth": true,
             "ssl_certificates": true,
-            "control_panel": "StackCP",
+            "cpanel": "StackCP",
             "reseller_control_panel": "My20i",
             "white_label": true,
             "moneyback": 30
@@ -33545,7 +33545,7 @@
             "storage_type": "SSD",
             "bandwidth": true,
             "ssl_certificates": true,
-            "control_panel": "StackCP",
+            "cpanel": "StackCP",
             "reseller_control_panel": "My20i",
             "white_label": true,
             "moneyback": 30
@@ -33580,7 +33580,7 @@
             "storage_type": "SSD",
             "bandwidth": true,
             "ssl_certificates": true,
-            "control_panel": "StackCP",
+            "cpanel": "StackCP",
             "reseller_control_panel": "My20i",
             "white_label": true,
             "moneyback": 30
@@ -33644,7 +33644,7 @@
             "storage_location": "UK",
             "cpanel_accounts": 25,
             "bandwidth": true,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_control_panel": "WHM",
             "white_label": true,
             "free_backup": true,
@@ -33705,7 +33705,7 @@
             "storage_location": "UK",
             "cpanel_accounts": 50,
             "bandwidth": true,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_control_panel": "WHM",
             "white_label": true,
             "free_backup": true,
@@ -33766,7 +33766,7 @@
             "storage_location": "UK",
             "cpanel_accounts": 100,
             "bandwidth": true,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_control_panel": "WHM",
             "white_label": true,
             "free_backup": true,
@@ -33830,7 +33830,7 @@
             "storage": 30,
             "bandwidth": true,
             "cpanel_accounts": 25,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_control_panel": "WHM",
             "free_enom_account": true,
             "white_label": true,
@@ -33888,7 +33888,7 @@
             "storage": 60,
             "bandwidth": true,
             "cpanel_accounts": 50,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_control_panel": "WHM",
             "free_enom_account": true,
             "white_label": true,
@@ -33946,7 +33946,7 @@
             "storage": 100,
             "bandwidth": true,
             "cpanel_accounts": 100,
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_control_panel": "WHM",
             "free_enom_account": true,
             "white_label": true,
@@ -34024,7 +34024,7 @@
           ],
           "features": {
             "reseller_type": "Linux",
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_control_panel": "WHM",
             "whm": true,
             "cpanel": true,
@@ -34116,7 +34116,7 @@
           ],
           "features": {
             "reseller_type": "Linux",
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_control_panel": "WHM",
             "whm": true,
             "cpanel": true,
@@ -34208,7 +34208,7 @@
           ],
           "features": {
             "reseller_type": "Linux",
-            "control_panel": "cPanel",
+            "cpanel": "cPanel",
             "reseller_control_panel": "WHM",
             "whm": true,
             "cpanel": true,
@@ -35308,7 +35308,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 300,
             "ssl": true,
-            "control_panel": "DirectAdmin"
+            "cpanel": "DirectAdmin"
           }
         },
         {
@@ -35371,7 +35371,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 600,
             "ssl": true,
-            "control_panel": "DirectAdmin"
+            "cpanel": "DirectAdmin"
           }
         },
         {
@@ -35434,7 +35434,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 1200,
             "ssl": true,
-            "control_panel": "DirectAdmin"
+            "cpanel": "DirectAdmin"
           }
         },
         {
@@ -35497,7 +35497,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 2400,
             "ssl": true,
-            "control_panel": "DirectAdmin"
+            "cpanel": "DirectAdmin"
           }
         },
         {
@@ -35560,7 +35560,7 @@
             "storage_type": "NVMe SSD",
             "bandwidth": 4000,
             "ssl": true,
-            "control_panel": "DirectAdmin"
+            "cpanel": "DirectAdmin"
           }
         }
       ]
@@ -35599,7 +35599,7 @@
             "storage": 15,
             "storage_type": "SSD",
             "bandwidth": true,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "ssl": true,
             "ram": 1,
             "cpu_core": 1,
@@ -35638,7 +35638,7 @@
             "storage": 30,
             "storage_type": "SSD",
             "bandwidth": true,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "ssl": true,
             "ram": 1,
             "cpu_core": 1,
@@ -35677,7 +35677,7 @@
             "storage": 60,
             "storage_type": "SSD",
             "bandwidth": true,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "ssl": true,
             "ram": 1,
             "cpu_core": 1,
@@ -35726,7 +35726,7 @@
             }
           ],
           "features": {
-            "control_panel": "Enhance",
+            "cpanel": "Enhance",
             "control_panel_accounts": 20,
             "storage": 50,
             "storage_type": "SSD",
@@ -35772,7 +35772,7 @@
             }
           ],
           "features": {
-            "control_panel": "Enhance",
+            "cpanel": "Enhance",
             "control_panel_accounts": 60,
             "storage": 150,
             "storage_type": "SSD",
@@ -35818,7 +35818,7 @@
             }
           ],
           "features": {
-            "control_panel": "Enhance",
+            "cpanel": "Enhance",
             "control_panel_accounts": 150,
             "storage": 320,
             "storage_type": "SSD",
@@ -35862,7 +35862,7 @@
             }
           ],
           "features": {
-            "control_panel": "Enhance",
+            "cpanel": "Enhance",
             "control_panel_accounts": 300,
             "storage": 500,
             "storage_type": "SSD",
@@ -35897,7 +35897,7 @@
             "storage_type": "NVMe SSD",
             "cpu_core_per_website": 2,
             "ram": 1,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "ssl": true,
             "backup": true,
             "moneyback": 30
@@ -35923,7 +35923,7 @@
             "storage_type": "NVMe SSD",
             "cpu_core_per_website": 2,
             "ram": 1,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "ssl": true,
             "backup": true,
             "moneyback": 30
@@ -35949,7 +35949,7 @@
             "storage_type": "NVMe SSD",
             "cpu_core_per_website": 2,
             "ram": 1,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "ssl": true,
             "backup": true,
             "moneyback": 30
@@ -35975,7 +35975,7 @@
             "storage_type": "NVMe SSD",
             "cpu_core_per_website": 2,
             "ram": 1,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "ssl": true,
             "backup": true,
             "moneyback": 30
@@ -36027,7 +36027,7 @@
             "storage_type": "NVMe",
             "cpu_core": 1,
             "ram": 2,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "bandwidth": true,
             "free_ssl_certificates": true
           }
@@ -36073,7 +36073,7 @@
             "storage_type": "NVMe",
             "cpu_core": 1,
             "ram": 2,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "bandwidth": true,
             "free_ssl_certificates": true
           }
@@ -36119,7 +36119,7 @@
             "storage_type": "NVMe",
             "cpu_core": 2,
             "ram": 2,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "bandwidth": true,
             "free_ssl_certificates": true
           }
@@ -36165,7 +36165,7 @@
             "storage_type": "NVMe",
             "cpu_core": 2,
             "ram": 2,
-            "control_panel": "cPanel/WHM",
+            "cpanel": "cPanel/WHM",
             "bandwidth": true,
             "free_ssl_certificates": true
           }
@@ -36248,7 +36248,7 @@
               "web_server": "LiteSpeed",
               "ram": 1,
               "security": true,
-              "control_panel": true,
+              "cpanel": true,
               "ssl": true,
               "backups": 7
             },
@@ -36333,7 +36333,7 @@
               "web_server": "LiteSpeed",
               "ram": 1,
               "security": true,
-              "control_panel": true,
+              "cpanel": true,
               "ssl": true,
               "backups": 7
             },
@@ -36418,7 +36418,7 @@
               "web_server": "LiteSpeed",
               "ram": 4,
               "security": true,
-              "control_panel": true,
+              "cpanel": true,
               "ssl": true,
               "backups": 7
             },
@@ -36503,7 +36503,7 @@
               "web_server": "LiteSpeed",
               "ram": 5,
               "security": true,
-              "control_panel": true,
+              "cpanel": true,
               "ssl": true,
               "backup": true
             }
@@ -36721,7 +36721,7 @@
               "cpu_unit": "core",
               "cpu_allocation": "100%",
               "monthly_visitors_estimate": 170000,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "webalizer": true,
               "backup": true,
               "ssl": true,
@@ -36781,7 +36781,7 @@
               "cpu_unit": "core",
               "cpu_allocation": "100%",
               "monthly_visitors_estimate": 300000,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "webalizer": true,
               "backup": true,
               "ssl": true,
@@ -36841,7 +36841,7 @@
               "cpu_unit": "core",
               "cpu_allocation": "100%",
               "monthly_visitors_estimate": 300000,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "webalizer": true,
               "backup": true,
               "ssl": true,
@@ -36901,7 +36901,7 @@
               "cpu_unit": "cores",
               "cpu_allocation": "100%",
               "monthly_visitors_estimate": 300000,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "webalizer": true,
               "backup": true,
               "ssl": true,
@@ -36972,7 +36972,7 @@
               "money_back_days": 45,
               "web_server_cache": "static files",
               "web_application_firewall": true,
-              "control_panel": "cPanel"
+              "cpanel": "cPanel"
             }
           },
           {
@@ -37030,7 +37030,7 @@
               "money_back_days": 45,
               "web_server_cache": "static files",
               "web_application_firewall": true,
-              "control_panel": "cPanel"
+              "cpanel": "cPanel"
             }
           },
           {
@@ -37088,7 +37088,7 @@
               "money_back_days": 45,
               "web_server_cache": "static and dynamic files",
               "web_application_firewall": true,
-              "control_panel": "cPanel"
+              "cpanel": "cPanel"
             }
           }
         ]
@@ -37454,7 +37454,7 @@
               "backup": true,
               "ssl": true,
               "ssl_type": "Let's Encrypt",
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "web_server": "LiteSpeed",
               "cdn": true,
               "free_website_builder": true,
@@ -37512,7 +37512,7 @@
               "backup": true,
               "ssl": true,
               "ssl_type": "Let's Encrypt",
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "web_server": "LiteSpeed",
               "cdn": true,
               "free_website_builder": true,
@@ -37570,7 +37570,7 @@
               "backup": true,
               "ssl": true,
               "ssl_type": "Let's Encrypt",
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "web_server": "LiteSpeed",
               "cdn": true,
               "free_website_builder": true,
@@ -37642,7 +37642,7 @@
               "web_application_firewall": true,
               "backup": true,
               "free_ssl_installation": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_applications": true,
               "cron_jobs": true,
               "webmail": true,
@@ -37705,7 +37705,7 @@
               "web_application_firewall": true,
               "backup": true,
               "free_ssl_installation": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_applications": true,
               "cron_jobs": true,
               "webmail": true,
@@ -37768,7 +37768,7 @@
               "web_application_firewall": true,
               "backup": true,
               "free_ssl_installation": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_applications": true,
               "cron_jobs": true,
               "webmail": true,
@@ -37831,7 +37831,7 @@
               "web_application_firewall": true,
               "backup": true,
               "free_ssl_installation": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_applications": true,
               "cron_jobs": true,
               "webmail": true,
@@ -37915,7 +37915,7 @@
               "storage_type": "NVMe SSD",
               "cpu_core": 1,
               "website_staging": false,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "cdn": true,
               "free_domain_first_year": true,
               "ssl": "Standard SSL",
@@ -37992,7 +37992,7 @@
               "storage_type": "NVMe SSD",
               "cpu_core": 2,
               "website_staging": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "cdn": true,
               "free_domain_first_year": true,
               "ssl": "Standard SSL",
@@ -38069,7 +38069,7 @@
               "storage_type": "NVMe SSD",
               "cpu_core": 4,
               "website_staging": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "cdn": true,
               "free_domain_first_year": true,
               "ssl": "Premium Single SSL",
@@ -38146,7 +38146,7 @@
               "storage_type": "NVMe SSD",
               "cpu_core": 8,
               "website_staging": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "cdn": true,
               "free_domain_first_year": true,
               "ssl": "Premium Wildcard SSL",
@@ -38486,7 +38486,7 @@
               "storage_type": "SSD",
               "backups": false,
               "ssl": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_domain": true,
               "free_domain_transfer": true,
               "web_firewall": true,
@@ -38562,7 +38562,7 @@
               "storage_type": "SSD",
               "backup": true,
               "ssl": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_domain": true,
               "free_domain_transfer": true,
               "web_firewall": true,
@@ -38638,7 +38638,7 @@
               "storage_type": "SSD",
               "backup": true,
               "ssl": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_domain": true,
               "free_domain_transfer": true,
               "web_firewall": true,
@@ -38712,7 +38712,7 @@
               "websites": 1,
               "storage": 50,
               "storage_type": "SSD",
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "ssl": true,
               "free_domain": true,
               "free_domain_transfer": true,
@@ -38790,7 +38790,7 @@
               "websites": true,
               "storage": 100,
               "storage_type": "SSD",
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "ssl": true,
               "free_domain": true,
               "free_domain_transfer": true,
@@ -38868,7 +38868,7 @@
               "websites": true,
               "storage": true,
               "storage_type": "SSD",
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "ssl": true,
               "free_domain": true,
               "free_domain_transfer": true,
@@ -38945,7 +38945,7 @@
               "free_domain": true,
               "free_domain_billing_restriction": "Not included with monthly billing; premium domains excluded",
               "moneyback": 30,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "web_server": "LiteSpeed"
             }
           },
@@ -39010,7 +39010,7 @@
               "free_domain": true,
               "free_domain_billing_restriction": "Not included with monthly billing; premium domains excluded",
               "moneyback": 30,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "web_server": "LiteSpeed"
             }
           },
@@ -39075,7 +39075,7 @@
               "free_domain": true,
               "free_domain_billing_restriction": "Not included with monthly billing; premium domains excluded",
               "moneyback": 30,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "web_server": "LiteSpeed"
             }
           }
@@ -39122,7 +39122,7 @@
               "storage_type": "NVMe SSD",
               "bandwidth": true,
               "websites": 1,
-              "control_panel": [
+              "cpanel": [
                 "SPanel",
                 "cPanel"
               ],
@@ -39173,7 +39173,7 @@
               "storage_type": "NVMe SSD",
               "bandwidth": true,
               "websites": true,
-              "control_panel": [
+              "cpanel": [
                 "SPanel",
                 "cPanel"
               ],
@@ -39225,7 +39225,7 @@
               "storage_type": "NVMe SSD",
               "bandwidth": true,
               "websites": true,
-              "control_panel": [
+              "cpanel": [
                 "SPanel",
                 "cPanel"
               ],
@@ -39287,7 +39287,7 @@
               "storage": true,
               "bandwidth": true,
               "websites": true,
-              "control_panel": "DirectAdmin",
+              "cpanel": "DirectAdmin",
               "web_server": "LiteSpeed",
               "storage_type": "RAID-10",
               "ram_caching": true,
@@ -39793,7 +39793,7 @@
               "website_builder": true,
               "free_ai_tokens": true,
               "unlimited_mysql_databases": true,
-              "control_panel": "Site Tools",
+              "cpanel": "Site Tools",
               "backup": true,
               "anti_hack_protection": true,
               "git": true,
@@ -39859,7 +39859,7 @@
               "website_builder": true,
               "free_ai_tokens": true,
               "unlimited_mysql_databases": true,
-              "control_panel": "Site Tools",
+              "cpanel": "Site Tools",
               "backup": true,
               "anti_hack_protection": true,
               "git": true,
@@ -39925,7 +39925,7 @@
               "website_builder": true,
               "free_ai_tokens": true,
               "unlimited_mysql_databases": true,
-              "control_panel": "Site Tools",
+              "cpanel": "Site Tools",
               "backup": true,
               "anti_hack_protection": true,
               "git": true,
@@ -39987,7 +39987,7 @@
               "free_domain_duration": 12,
               "cdn": true,
               "backup": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "git": true,
               "app_installer": true,
               "web_server": "LiteSpeed"
@@ -40042,7 +40042,7 @@
               "free_domain_duration": 12,
               "cdn": true,
               "backup": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "git": true,
               "app_installer": true,
               "web_server": "LiteSpeed"
@@ -40097,7 +40097,7 @@
               "free_domain_duration": 12,
               "cdn": true,
               "backup": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "git": true,
               "app_installer": true,
               "web_server": "LiteSpeed"
@@ -40412,7 +40412,7 @@
               "cpu_core": 1,
               "ram": 1,
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_domain": false,
               "free_ssl": true,
               "security_shield": true,
@@ -40459,7 +40459,7 @@
               "cpu_core": 2,
               "ram": 2,
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_domain": false,
               "free_ssl": true,
               "security_shield": true,
@@ -40514,7 +40514,7 @@
               "cpu_core": 3,
               "ram": 3,
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_domain": true,
               "free_ssl": true,
               "security_suite": true,
@@ -40570,7 +40570,7 @@
               "cpu_core": 4,
               "ram": 4,
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_domain": true,
               "free_ssl": true,
               "security_suite": true,
@@ -40630,7 +40630,7 @@
               "storage": 10,
               "storage_type": "NVMe",
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_ssl": true,
               "backup": true,
               "dedicated_ipv4": false,
@@ -40683,7 +40683,7 @@
               "storage": 25,
               "storage_type": "NVMe",
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_ssl": true,
               "backup": true,
               "dedicated_ipv4": false,
@@ -40736,7 +40736,7 @@
               "storage": true,
               "storage_type": "NVMe",
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_ssl": true,
               "backup": true,
               "dedicated_ipv4": false,
@@ -40789,7 +40789,7 @@
               "storage": true,
               "storage_type": "NVMe",
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_ssl": true,
               "backup": true,
               "dedicated_ipv4": true,
@@ -41870,7 +41870,7 @@
               "storage_type": "SSD",
               "bandwidth": true,
               "websites": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "backup": true,
               "free_ssl": true
             }
@@ -41927,7 +41927,7 @@
               "storage_type": "SSD",
               "bandwidth": true,
               "websites": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "backup": true,
               "free_ssl": true
             }
@@ -41984,7 +41984,7 @@
               "storage_type": "SSD",
               "bandwidth": true,
               "websites": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "backup": true,
               "free_ssl": true
             }
@@ -42203,7 +42203,7 @@
               "bandwidth": true,
               "free_domains": 1,
               "free_domain_registration_years": 1,
-              "control_panel": "Fasthosts Control Panel",
+              "cpanel": "Fasthosts Control Panel",
               "free_test_domain": true,
               "moneyback": 30
             }
@@ -42240,7 +42240,7 @@
               "free_domain_registration_years": 1,
               "free_ssl_certificates": 2,
               "ssl_validity": "1_year",
-              "control_panel": "Fasthosts Control Panel",
+              "cpanel": "Fasthosts Control Panel",
               "free_test_domain": true,
               "moneyback": 30
             }
@@ -42277,7 +42277,7 @@
               "free_domain_registration_years": 1,
               "free_ssl_certificates": 3,
               "ssl_validity": "lifetime",
-              "control_panel": "Fasthosts Control Panel",
+              "cpanel": "Fasthosts Control Panel",
               "free_test_domain": true,
               "moneyback": 30
             }
@@ -42314,7 +42314,7 @@
               "free_domain_registration_years": 1,
               "free_ssl_certificates": 5,
               "ssl_validity": "lifetime",
-              "control_panel": "Fasthosts Control Panel",
+              "cpanel": "Fasthosts Control Panel",
               "free_test_domain": true,
               "moneyback": 30
             }
@@ -42509,7 +42509,7 @@
               "bandwidth": true,
               "cpu_core": 2,
               "ram": 2,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_ssl": true,
               "ssl_type": "Wildcard SSL",
               "backup": true,
@@ -42578,7 +42578,7 @@
               "cpu_core": 2,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_ssl": true,
               "ssl_type": "Wildcard SSL",
               "backup": true,
@@ -42648,7 +42648,7 @@
               "cpu_core": 2,
               "storage_fair_usage_review_gb": 300,
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_ssl": true,
               "ssl_type": "Wildcard SSL",
               "backup": true,
@@ -44772,7 +44772,7 @@
               }
             ],
             "features": {
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "storage_type": "NVMe SSD",
               "ssl": true,
               "free_domain": true,
@@ -44853,7 +44853,7 @@
               }
             ],
             "features": {
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "storage_type": "NVMe SSD",
               "ssl": true,
               "free_domain": true,
@@ -44934,7 +44934,7 @@
               }
             ],
             "features": {
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "storage_type": "NVMe SSD",
               "ssl": true,
               "free_domain": true,
@@ -45014,7 +45014,7 @@
               }
             ],
             "features": {
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "storage_type": "NVMe SSD",
               "ssl": true,
               "free_domain": true,
@@ -45096,7 +45096,7 @@
               "ssl": "Free SSL Certificates",
               "app_installer": "Softaculous 1-Click App Installer",
               "web_server": "LiteSpeed + LSCache",
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "backups": [
                 "Hourly",
                 "Daily"
@@ -45164,7 +45164,7 @@
               "ssl": "Free SSL Certificates",
               "app_installer": "Softaculous 1-Click App Installer",
               "web_server": "LiteSpeed + LSCache",
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "backups": [
                 "Hourly",
                 "Daily"
@@ -45232,7 +45232,7 @@
               "ssl": "Free SSL Certificates",
               "app_installer": "Softaculous 1-Click App Installer",
               "web_server": "LiteSpeed + LSCache",
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "backups": [
                 "Hourly",
                 "Daily"
@@ -45286,7 +45286,7 @@
               "storage": 2,
               "bandwidth": true,
               "ssl": "Free Let's Encrypt SSL",
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "backup": true,
               "moneyback": 30,
               "cpu_core": 1,
@@ -45346,7 +45346,7 @@
               "storage": 10,
               "bandwidth": true,
               "ssl": "Free Let's Encrypt SSL",
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "backup": true,
               "moneyback": 30,
               "cpu_core": 2,
@@ -45406,7 +45406,7 @@
               "storage": 20,
               "bandwidth": true,
               "ssl": "Free Let's Encrypt SSL",
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "backup": true,
               "moneyback": 30,
               "cpu_core": 2,
@@ -46715,7 +46715,7 @@
               "cpu_core": 2,
               "ram": 4,
               "security": true,
-              "control_panel": true,
+              "cpanel": true,
               "ssl": true
             }
           },
@@ -46788,7 +46788,7 @@
               "cpu_core": 4,
               "ram": 8,
               "security": true,
-              "control_panel": true,
+              "cpanel": true,
               "ssl": true
             }
           },
@@ -46861,7 +46861,7 @@
               "cpu_core": 8,
               "ram": 16,
               "security": true,
-              "control_panel": true,
+              "cpanel": true,
               "ssl": true
             }
           },
@@ -46934,7 +46934,7 @@
               "cpu_core": 16,
               "ram": 32,
               "security": true,
-              "control_panel": true,
+              "cpanel": true,
               "ssl": true
             }
           },
@@ -47007,7 +47007,7 @@
               "cpu_core": 32,
               "ram": 64,
               "security": true,
-              "control_panel": true,
+              "cpanel": true,
               "ssl": true
             }
           },
@@ -47080,7 +47080,7 @@
               "cpu_core": 64,
               "ram": 128,
               "security": true,
-              "control_panel": true,
+              "cpanel": true,
               "ssl": true
             }
           }
@@ -47145,7 +47145,7 @@
               "storage_type": "NVMe",
               "bandwidth": true,
               "remote_desktop_access": true,
-              "control_panel": [
+              "cpanel": [
                 "Plesk",
                 "cPanel",
                 "DirectAdmin"
@@ -47212,7 +47212,7 @@
               "storage_type": "NVMe",
               "bandwidth": true,
               "remote_desktop_access": true,
-              "control_panel": [
+              "cpanel": [
                 "Plesk",
                 "cPanel",
                 "DirectAdmin"
@@ -47279,7 +47279,7 @@
               "storage_type": "NVMe",
               "bandwidth": true,
               "remote_desktop_access": true,
-              "control_panel": [
+              "cpanel": [
                 "Plesk",
                 "cPanel",
                 "DirectAdmin"
@@ -47345,7 +47345,7 @@
               "storage": 80,
               "storage_type": "NVMe",
               "bandwidth": true,
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "security_updates": true,
               "unlimited_websites": true,
               "unlimited_email_accounts": true,
@@ -47408,7 +47408,7 @@
               "storage": 160,
               "storage_type": "NVMe",
               "bandwidth": true,
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "security_updates": true,
               "unlimited_websites": true,
               "unlimited_email_accounts": true,
@@ -47471,7 +47471,7 @@
               "storage": 320,
               "storage_type": "NVMe",
               "bandwidth": true,
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "security_updates": true,
               "unlimited_websites": true,
               "unlimited_email_accounts": true,
@@ -47531,7 +47531,7 @@
               "backup": true,
               "backup_type": "Daily snapshots",
               "remote_access": "RDP",
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "moneyback": 30
             }
           },
@@ -47582,7 +47582,7 @@
               "backup": true,
               "backup_type": "Daily snapshots",
               "remote_access": "RDP",
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "moneyback": 30
             }
           },
@@ -47633,7 +47633,7 @@
               "backup": true,
               "backup_type": "Daily snapshots",
               "remote_access": "RDP",
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "moneyback": 30
             }
           },
@@ -47684,7 +47684,7 @@
               "backup": true,
               "backup_type": "Daily snapshots",
               "remote_access": "RDP",
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "moneyback": 30
             }
           },
@@ -47735,7 +47735,7 @@
               "backup": true,
               "backup_type": "Daily snapshots",
               "remote_access": "RDP",
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "moneyback": 30
             }
           },
@@ -47786,7 +47786,7 @@
               "backup": true,
               "backup_type": "Daily snapshots",
               "remote_access": "RDP",
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "moneyback": 30
             }
           }
@@ -47842,7 +47842,7 @@
               "backup": true,
               "backup_type": "Daily snapshots",
               "remote_access": "RDP",
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "moneyback": 30
             }
           },
@@ -47893,7 +47893,7 @@
               "backup": true,
               "backup_type": "Daily snapshots",
               "remote_access": "RDP",
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "moneyback": 30
             }
           },
@@ -47944,7 +47944,7 @@
               "backup": true,
               "backup_type": "Daily snapshots",
               "remote_access": "RDP",
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "moneyback": 30
             }
           },
@@ -47995,7 +47995,7 @@
               "backup": true,
               "backup_type": "Daily snapshots",
               "remote_access": "RDP",
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "moneyback": 30
             }
           },
@@ -48046,7 +48046,7 @@
               "backup": true,
               "backup_type": "Daily snapshots",
               "remote_access": "RDP",
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "moneyback": 30
             }
           },
@@ -48097,7 +48097,7 @@
               "backup": true,
               "backup_type": "Daily snapshots",
               "remote_access": "RDP",
-              "control_panel": "Plesk",
+              "cpanel": "Plesk",
               "moneyback": 30
             }
           }
@@ -48572,7 +48572,7 @@
               "remote_desktop": true,
               "dedicated_resources": true,
               "dedicated_ipv4": true,
-              "ipv4_addresses": 1,
+              "dedicated_ip": 1,
               "bandwidth": true,
               "security_updates": true,
               "security_audits": true,
@@ -50806,7 +50806,7 @@
               "cpu_core": null,
               "ram": null,
               "security": true,
-              "control_panel": true,
+              "cpanel": true,
               "cdn": true,
               "ssl": true,
               "backup": true
@@ -50883,7 +50883,7 @@
               "cpu_core": null,
               "ram": null,
               "security": true,
-              "control_panel": true,
+              "cpanel": true,
               "cdn": true,
               "ssl": true,
               "backup": true
@@ -50960,7 +50960,7 @@
               "cpu_core": null,
               "ram": null,
               "security": true,
-              "control_panel": true,
+              "cpanel": true,
               "cdn": true,
               "ssl": true,
               "backup": true
@@ -51037,7 +51037,7 @@
               "cpu_core": null,
               "ram": null,
               "security": true,
-              "control_panel": true,
+              "cpanel": true,
               "cdn": true,
               "ssl": true,
               "backup": true
@@ -51291,7 +51291,7 @@
               "backup": true,
               "free_ssl": true,
               "money_back_days": 45,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_cpanel": true,
               "free_cloudflare": true,
               "web_application_firewall": true,
@@ -51351,7 +51351,7 @@
               "backup": true,
               "free_ssl": true,
               "money_back_days": 45,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_cpanel": true,
               "free_cloudflare": true,
               "web_application_firewall": true,
@@ -51411,7 +51411,7 @@
               "backup": true,
               "free_ssl": true,
               "money_back_days": 45,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_cpanel": true,
               "free_cloudflare": true,
               "web_application_firewall": true,
@@ -51803,7 +51803,7 @@
               "ram": 2,
               "free_domain": true,
               "free_ssl": true,
-              "control_panel": true,
+              "cpanel": true,
               "web_server": "LiteSpeed",
               "moneyback": 45
             }
@@ -51850,7 +51850,7 @@
               "ram": 4,
               "free_domain": true,
               "free_ssl": true,
-              "control_panel": true,
+              "cpanel": true,
               "web_server": "LiteSpeed",
               "moneyback": 45
             }
@@ -51897,7 +51897,7 @@
               "ram": 6,
               "free_domain": true,
               "free_ssl": true,
-              "control_panel": true,
+              "cpanel": true,
               "web_server": "LiteSpeed",
               "moneyback": 45
             }
@@ -51956,7 +51956,7 @@
               "ram": 1,
               "backup": 7,
               "free_ssl": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "money_back_days": 30
             }
           },
@@ -52009,7 +52009,7 @@
               "ram": 2,
               "backup": 7,
               "free_ssl": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "money_back_days": 30
             }
           },
@@ -52062,7 +52062,7 @@
               "ram": 3,
               "backup": 7,
               "free_ssl": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "money_back_days": 30
             }
           },
@@ -52115,7 +52115,7 @@
               "ram": 4,
               "backup": 30,
               "free_ssl": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "money_back_days": 30
             }
           }
@@ -53339,7 +53339,7 @@
               "websites": 1,
               "storage": 50,
               "storage_type": "SSD",
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "ssl": true,
               "free_domain": true,
               "free_domain_transfer": true,
@@ -53420,7 +53420,7 @@
               "websites": true,
               "storage": 100,
               "storage_type": "SSD",
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "ssl": true,
               "free_domain": true,
               "free_domain_transfer": true,
@@ -53501,7 +53501,7 @@
               "websites": true,
               "storage": true,
               "storage_type": "SSD",
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "ssl": true,
               "free_domain": true,
               "free_domain_transfer": true,
@@ -53581,7 +53581,7 @@
               "free_domain": true,
               "free_domain_monthly_billing": false,
               "moneyback": 30,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "web_server": "LiteSpeed",
               "backuply": true,
               "remote_mysql_access": true,
@@ -53651,7 +53651,7 @@
               "free_domain": true,
               "free_domain_monthly_billing": false,
               "moneyback": 30,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "web_server": "LiteSpeed",
               "backuply": true,
               "remote_mysql_access": true,
@@ -53721,7 +53721,7 @@
               "free_domain": true,
               "free_domain_monthly_billing": false,
               "moneyback": 30,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "web_server": "LiteSpeed",
               "backuply": true,
               "remote_mysql_access": true,
@@ -53786,7 +53786,7 @@
               "storage": 80,
               "storage_type": "NVMe",
               "bandwidth": true,
-              "control_panel": "Custom WordPress control panel",
+              "cpanel": "Custom WordPress control panel",
               "white_label_control_panel": true,
               "web_application_firewall": "Monarx",
               "backup": true,
@@ -53851,7 +53851,7 @@
               "storage": 160,
               "storage_type": "NVMe",
               "bandwidth": true,
-              "control_panel": "Custom WordPress control panel",
+              "cpanel": "Custom WordPress control panel",
               "white_label_control_panel": true,
               "web_application_firewall": "Monarx",
               "backup": true,
@@ -53916,7 +53916,7 @@
               "storage": 320,
               "storage_type": "NVMe",
               "bandwidth": true,
-              "control_panel": "Custom WordPress control panel",
+              "cpanel": "Custom WordPress control panel",
               "white_label_control_panel": true,
               "web_application_firewall": "Monarx",
               "backup": true,
@@ -53967,7 +53967,7 @@
               "storage": 10,
               "storage_type": "NVMe SSD",
               "websites": 1,
-              "control_panel": [
+              "cpanel": [
                 "SPanel",
                 "cPanel"
               ],
@@ -54016,7 +54016,7 @@
               "storage": 50,
               "storage_type": "NVMe SSD",
               "websites": true,
-              "control_panel": [
+              "cpanel": [
                 "SPanel",
                 "cPanel"
               ],
@@ -54066,7 +54066,7 @@
               "storage": 100,
               "storage_type": "NVMe SSD",
               "websites": true,
-              "control_panel": [
+              "cpanel": [
                 "SPanel",
                 "cPanel"
               ],
@@ -54514,7 +54514,7 @@
               "cdn": true,
               "backup": true,
               "security_monitoring": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "git": true,
               "moneyback": 30
             }
@@ -54569,7 +54569,7 @@
               "cdn": true,
               "backup": true,
               "security_monitoring": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "git": true,
               "moneyback": 30
             }
@@ -54624,7 +54624,7 @@
               "cdn": true,
               "backup": true,
               "security_monitoring": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "git": true,
               "moneyback": 30
             }
@@ -54983,7 +54983,7 @@
               "storage_type": "NVMe",
               "free_ssl": true,
               "backup": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "moneyback": 30
             }
           },
@@ -55027,7 +55027,7 @@
               "storage_type": "NVMe",
               "free_ssl": true,
               "backup": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "moneyback": 30
             }
           },
@@ -55081,7 +55081,7 @@
               "backup": true,
               "security_suite": true,
               "free_domain": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "moneyback": 30
             }
           },
@@ -55135,7 +55135,7 @@
               "backup": true,
               "security_suite": true,
               "free_domain": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "moneyback": 30
             }
           }
@@ -55192,7 +55192,7 @@
               "bandwidth": true,
               "monthly_visits": 100000,
               "dedicated_ipv4": false,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_ssl": true,
               "backup": true,
               "cloning": true,
@@ -55250,7 +55250,7 @@
               "bandwidth": true,
               "monthly_visits": 200000,
               "dedicated_ipv4": false,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_ssl": true,
               "backup": true,
               "cloning": true,
@@ -55308,7 +55308,7 @@
               "bandwidth": true,
               "monthly_visits": 500000,
               "dedicated_ipv4": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "free_ssl": true,
               "backup": true,
               "cloning": true,
@@ -56610,7 +56610,7 @@
               "websites": 1,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "web_server": "LiteSpeed",
               "database": "MariaDB",
               "free_ssl": true,
@@ -56678,7 +56678,7 @@
               "websites": null,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "web_server": "LiteSpeed",
               "database": "MariaDB",
               "free_ssl": true,
@@ -56746,7 +56746,7 @@
               "websites": null,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "web_server": "LiteSpeed",
               "database": "MariaDB",
               "free_ssl": true,
@@ -59373,7 +59373,7 @@
               "storage": 1,
               "ram": 1,
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "ssl": true,
               "backup": true,
               "moneyback": 30
@@ -59447,7 +59447,7 @@
               "storage": 100,
               "ram": 1,
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "ssl": true,
               "backup": true,
               "moneyback": 30
@@ -59521,7 +59521,7 @@
               "storage": 200,
               "ram": 2,
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "ssl": true,
               "backup": true,
               "moneyback": 30
@@ -59595,7 +59595,7 @@
               "storage": true,
               "ram": 4,
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "ssl": true,
               "backup": true,
               "moneyback": 30
@@ -59648,7 +59648,7 @@
               "storage": 10,
               "storage_type": "NVMe",
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "cloning": true,
               "backup": true,
               "ssl": true
@@ -59696,7 +59696,7 @@
               "storage": 20,
               "storage_type": "NVMe",
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "cloning": true,
               "backup": true,
               "ssl": true
@@ -59744,7 +59744,7 @@
               "storage": 40,
               "storage_type": "NVMe",
               "bandwidth": true,
-              "control_panel": "cPanel",
+              "cpanel": "cPanel",
               "cloning": true,
               "backup": true,
               "free_domain_on_annual_and_biennial_plans": true,
@@ -60475,7 +60475,7 @@
                 ".it",
                 ".eu"
               ],
-              "control_panel": "cPanel"
+              "cpanel": "cPanel"
             }
           },
           {
@@ -60507,7 +60507,7 @@
                 ".it",
                 ".eu"
               ],
-              "control_panel": "cPanel"
+              "cpanel": "cPanel"
             }
           },
           {
@@ -60540,7 +60540,7 @@
                 ".it",
                 ".eu"
               ],
-              "control_panel": "cPanel"
+              "cpanel": "cPanel"
             }
           },
           {
@@ -60573,7 +60573,7 @@
                 ".it",
                 ".eu"
               ],
-              "control_panel": "cPanel"
+              "cpanel": "cPanel"
             }
           }
         ]
