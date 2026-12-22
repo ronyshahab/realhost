@@ -7170,7 +7170,7 @@
               "free_ssl": true,
               "website_builder": true,
               "backup": true,
-              "daily_malware_scan": true,
+              "security": true,
               "cpanel": true,
               "git": true
             }
@@ -7234,7 +7234,7 @@
               "free_ssl": true,
               "website_builder": true,
               "backup": true,
-              "daily_malware_scan": true,
+              "security": true,
               "cpanel": true,
               "git": true
             }
@@ -7304,7 +7304,7 @@
               "free_ssl": true,
               "website_builder": true,
               "backup": true,
-              "daily_malware_scan": true,
+              "security": true,
               "cpanel": true,
               "git": true
             }
@@ -7368,7 +7368,7 @@
               "free_ssl": true,
               "website_builder": true,
               "backup": true,
-              "daily_malware_scan": true,
+              "security": true,
               "cpanel": true,
               "git": true
             }
@@ -8401,7 +8401,7 @@
               "free_ssl": true,
               "unlimited_ssl": true,
               "backup": true,
-              "daily_malware_scan": true,
+              "security": true,
               "git": true,
               "moneyback": 30
             }
@@ -8463,7 +8463,7 @@
               "free_ssl": true,
               "unlimited_ssl": true,
               "backup": true,
-              "daily_malware_scan": true,
+              "security": true,
               "git": true,
               "moneyback": 30
             }
@@ -8525,7 +8525,7 @@
               "free_ssl": true,
               "unlimited_ssl": true,
               "backup": true,
-              "daily_malware_scan": true,
+              "security": true,
               "git": true,
               "moneyback": 30
             }
@@ -8599,7 +8599,7 @@
               "free_ssl": true,
               "unlimited_ssl": true,
               "backup": true,
-              "daily_malware_scan": true,
+              "security": true,
               "git": true,
               "moneyback": 30
             }

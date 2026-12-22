@@ -247,12 +247,37 @@ pub fn recommend(input: &Value) -> Result<Vec<Value>, Box<dyn Error>> {
                 }
             }
             // Emit one result per source plan, even if no exact quote exists.
+            // let exact_quote = |rows: &Value| {
+            //     rows.as_array()?.iter()
+            //         .filter(|row| row["tenure"].as_u64() == Some(tenure_required))
+            //         .filter_map(|row| number(&row[price_key]))
+            //         .min_by(f64::total_cmp)
+            // };
+
             let exact_quote = |rows: &Value| {
-                rows.as_array()?.iter()
-                    .filter(|row| row["tenure"].as_u64() == Some(tenure_required))
-                    .filter_map(|row| number(&row[price_key]))
-                    .min_by(f64::total_cmp)
-            };
+    let rows = rows.as_array()?;
+
+    // First, look for the exact tenure.
+    let exact = rows.iter()
+        .filter(|row| row["tenure"].as_u64() == Some(tenure_required))
+        .filter_map(|row| number(&row[price_key]))
+        .min_by(f64::total_cmp);
+
+    if exact.is_some() {
+        return exact;
+    }
+
+    // Otherwise, use the highest available tenure below the requested tenure.
+    rows.iter()
+        .filter(|row| {
+            row["tenure"]
+                .as_u64()
+                .is_some_and(|t| t < tenure_required)
+        })
+        .max_by_key(|row| row["tenure"].as_u64().unwrap_or(0))
+        .and_then(|row| number(&row[price_key]))
+};
+
             let price = exact_quote(&plan["prices"]);
             let renewal = exact_quote(&plan["renewal_price"]);
             let mut offer_score = score;

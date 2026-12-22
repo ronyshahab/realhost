@@ -2,24 +2,20 @@
 ======================================================================
 INPUT:
 {
-    "type": "wordpress",
-    "currency": "inr",
+    "type": "managedvpsserver",
+    "currency": "gbp",
     "priority": "fast",
     "tenure": 48,
-    "price": 1099.0,
-    "ram": 16,
-    "storage": 40,
-    "cpu_core": 4,
-    "website": 5,
-    "monthly_visit": 50000,
-    "bandwidth": 500,
-    "backup": 0,
+    "price": 140.73,
+    "ram": 64,
+    "storage": 2000,
+    "cpu_core": 6,
+    "bandwidth": 10000,
+    "backup": 30,
     "moneyback": 30,
-    "free_ssl": true,
+    "free_ssl": false,
     "security": true,
-    "cpanel": false,
-    "include_domain": false,
-    "cdn": true
+    "dedicated_ip": true
 }
 
 STATUS: 200
@@ -27,369 +23,267 @@ OUTPUT:
 [
     {
         "rank": 1,
-        "provider_name": "Hostinger",
+        "provider_name": "DreamHost",
         "plan": {
-            "plan_name": "Cloud Startup",
-            "type": "wordpress",
+            "plan_name": "Managed VPS Premier",
+            "type": "vps",
             "prices": [
                 {
                     "tenure": 1,
-                    "price": 27.99,
-                    "price_inr": 1699,
-                    "price_eur": 25.99,
-                    "price_gbp": 22.99
+                    "price": null,
+                    "price_eur": null,
+                    "price_gbp": null
                 },
                 {
                     "tenure": 12,
-                    "price": 9.99,
-                    "price_inr": 799,
-                    "price_eur": 9.99,
-                    "price_gbp": 9.99
+                    "price": null,
+                    "price_eur": null,
+                    "price_gbp": null
                 },
                 {
-                    "tenure": 24,
-                    "price": 8.99,
-                    "price_inr": 699,
-                    "price_eur": 8.99,
-                    "price_gbp": 8.99
-                },
-                {
-                    "tenure": 48,
-                    "price": 7.99,
-                    "price_inr": 599,
-                    "price_eur": 7.99,
-                    "price_gbp": 7.99
+                    "tenure": 36,
+                    "price": 60.0,
+                    "price_eur": 60.0,
+                    "price_gbp": 60.0
                 }
             ],
             "renewal_price": [
                 {
                     "tenure": 1,
-                    "price": 27.99,
-                    "price_inr": 1699,
-                    "price_eur": 25.99,
-                    "price_gbp": 22.99
+                    "price": 114.99,
+                    "price_eur": 114.99,
+                    "price_gbp": 114.99
                 },
                 {
                     "tenure": 12,
-                    "price": 25.99,
-                    "price_inr": 1599,
-                    "price_eur": 23.99,
-                    "price_gbp": 20.99
+                    "price": 114.99,
+                    "price_eur": 114.99,
+                    "price_gbp": 114.99
                 },
                 {
-                    "tenure": 24,
-                    "price": 25.99,
-                    "price_inr": 1599,
-                    "price_eur": 23.99,
-                    "price_gbp": 20.99
-                },
-                {
-                    "tenure": 48,
-                    "price": 25.99,
-                    "price_inr": 1599,
-                    "price_eur": 23.99,
-                    "price_gbp": 20.99
+                    "tenure": 36,
+                    "price": 114.99,
+                    "price_eur": 114.99,
+                    "price_gbp": 114.99
                 }
             ],
             "features": {
-                "website": true,
-                "storage": 100,
-                "storage_type": "NVMe",
-                "ram": 4,
-                "cpu_core": 4,
+                "security": true,
+                "cpu_core": 6,
+                "ram": true,
+                "storage": 360,
+                "storage_type": "NVMe SSD",
+                "dedicated_storage": true,
                 "bandwidth": true,
+                "bandwidth_type": true,
+                "website": true,
+                "unlimited_website": true,
+                "web_server_options": [
+                    "Apache",
+                    "Nginx"
+                ],
+                "git": true,
+                "crontab": true,
                 "dedicated_ip": true,
-                "cron_jobs": true,
-                "free_domain": true,
-                "free_domain_duration_months": 12,
+                "ipv6": true,
                 "free_ssl": true,
-                "unlimited_ssl": true,
-                "cdn": true,
+                "unlimited_free_ssl": true,
+                "unlimited_email": true,
+                "webmail": true,
                 "backup": true,
-                "web_application_firewall": true,
-                "security_management": true,
-                "monitoring_24_7": true,
+                "cpanel": true,
+                "website_management_panel": true,
+                "monthly_visit_analytics": true,
+                "cpu_usage_monitoring": true,
+                "free_domain": true,
+                "free_domain_years": 1,
+                "free_domain_on_monthly_plan": false,
                 "moneyback": 30
             }
         },
-        "score": 5.545040946314832,
-        "bonus_points": 2,
-        "ranking_score": 7.545040946314832,
+        "score": 7.4263483265828185,
+        "bonus_points": 0,
+        "ranking_score": 7.4263483265828185,
         "tenure": 48,
-        "currency": "inr",
-        "monthly_price": 599.0,
-        "monthly_renewal_price": 1599.0
+        "currency": "gbp",
+        "monthly_price": 60.0,
+        "monthly_renewal_price": 114.99
     },
     {
         "rank": 2,
-        "provider_name": "GoDaddy",
+        "provider_name": "Webcentral",
         "plan": {
-            "plan_name": "Hosting for WordPress Ultimate",
-            "type": "wordpress",
+            "plan_name": "Managed cPanel 64GB",
+            "type": "vps",
+            "management_type": "managed",
+            "operating_system_family": "Linux",
             "prices": [
                 {
                     "tenure": 1,
-                    "price_inr": 1899,
-                    "price": 36.99,
-                    "price_eur": 32.99,
-                    "price_gbp": 27.99
+                    "price": 249.5,
+                    "price_eur": 224.5,
+                    "price_gbp": 194.5
                 },
                 {
                     "tenure": 12,
-                    "price_inr": 849,
-                    "price": 14.99,
-                    "price_eur": 12.99,
-                    "price_gbp": 6.99
-                },
-                {
-                    "tenure": 24,
-                    "price_inr": 749,
-                    "price": 13.99,
-                    "price_eur": 15.19,
-                    "price_gbp": 10.59
-                },
-                {
-                    "tenure": 36,
-                    "price_inr": 649,
-                    "price": 12.99,
-                    "price_eur": 15.99,
-                    "price_gbp": 11.99
-                },
-                {
-                    "tenure": 48,
-                    "price_inr": 649,
-                    "price": 12.99,
-                    "price_eur": 16.39,
-                    "price_gbp": 12.49
-                },
-                {
-                    "tenure": 60,
-                    "price_inr": 649,
-                    "price": 12.99,
-                    "price_eur": 16.59,
-                    "price_gbp": 12.99
-                },
-                {
-                    "tenure": 120,
-                    "price_inr": 649,
-                    "price": 12.99,
-                    "price_eur": 17.19,
-                    "price_gbp": 13.59
+                    "price": 207.92,
+                    "price_eur": 187.08,
+                    "price_gbp": 162.08
                 }
             ],
             "renewal_price": [
                 {
                     "tenure": 1,
-                    "price_inr": 1899,
-                    "price": 36.99,
-                    "price_eur": 32.99,
-                    "price_gbp": 27.99
+                    "price": 499.0,
+                    "price_eur": 449.0,
+                    "price_gbp": 389.0
                 },
                 {
                     "tenure": 12,
-                    "price_inr": 1399,
-                    "price": 26.99,
-                    "price_eur": 24.99,
-                    "price_gbp": 19.99
-                },
-                {
-                    "tenure": 24,
-                    "price_inr": 1399,
-                    "price": 26.99,
-                    "price_eur": 24.99,
-                    "price_gbp": 19.99
-                },
-                {
-                    "tenure": 36,
-                    "price_inr": 1399,
-                    "price": 26.99,
-                    "price_eur": 24.99,
-                    "price_gbp": 19.99
-                },
-                {
-                    "tenure": 48,
-                    "price_inr": 1399,
-                    "price": 26.99,
-                    "price_eur": 24.99,
-                    "price_gbp": 19.99
-                },
-                {
-                    "tenure": 60,
-                    "price_inr": 1399,
-                    "price": 26.99,
-                    "price_eur": 24.99,
-                    "price_gbp": 19.99
-                },
-                {
-                    "tenure": 120,
-                    "price_inr": 1399,
-                    "price": 26.99,
-                    "price_eur": 24.99,
-                    "price_gbp": 19.99
+                    "price": 415.83,
+                    "price_eur": 374.17,
+                    "price_gbp": 324.17
                 }
             ],
             "features": {
-                "website": 3,
-                "storage": 30,
-                "storage_type": "NVMe",
-                "storage_upgrades": true,
-                "free_domain": true,
-                "ssl": true,
-                "waf": true,
-                "backup": true,
-                "cdn": true,
-                "git": true,
-                "free_trial_days": 7
+                "cpu_core": 24,
+                "ram": 64,
+                "storage": 800,
+                "storage_type": "NVMe SSD",
+                "dedicated_ip": 1,
+                "cpanel": "cPanel Solo",
+                "backup": true
             }
         },
-        "score": 0.0,
-        "bonus_points": 1,
-        "ranking_score": 0.0,
+        "score": 4.848291053790947,
+        "bonus_points": 0,
+        "ranking_score": 4.848291053790947,
         "tenure": 48,
-        "currency": "inr",
-        "monthly_price": 649.0,
-        "monthly_renewal_price": 1399.0
+        "currency": "gbp",
+        "monthly_price": 162.08,
+        "monthly_renewal_price": 324.17
     },
     {
         "rank": 3,
-        "provider_name": "KnownHost",
+        "provider_name": "TMDHosting",
         "plan": {
-            "plan_name": "Corporate",
-            "type": "wordpress",
+            "plan_name": "Managed cPanel 64GB",
+            "type": "vps",
             "prices": [
                 {
                     "tenure": 1,
-                    "price": 19.98
-                },
-                {
-                    "tenure": 6,
-                    "price": 19.98
+                    "price": 499.0,
+                    "price_inr": 49866.76,
+                    "price_eur": 449.0,
+                    "price_gbp": 389.0
                 },
                 {
                     "tenure": 12,
-                    "price": 19.98
-                },
-                {
-                    "tenure": 36,
-                    "price": 19.98
+                    "price": 415.83,
+                    "price_inr": 41555.63,
+                    "price_eur": 374.17,
+                    "price_gbp": 324.17
                 }
             ],
             "renewal_price": [
                 {
                     "tenure": 1,
-                    "price": 39.95
-                },
-                {
-                    "tenure": 6,
-                    "price": 39.95
+                    "price": 499.0,
+                    "price_inr": 49866.76,
+                    "price_eur": 449.0,
+                    "price_gbp": 389.0
                 },
                 {
                     "tenure": 12,
-                    "price": 39.95
-                },
-                {
-                    "tenure": 36,
-                    "price": 39.95
+                    "price": 415.83,
+                    "price_inr": 41555.63,
+                    "price_eur": 374.17,
+                    "price_gbp": 324.17
                 }
             ],
             "features": {
-                "website": 5,
-                "cpu_core": 6,
-                "ram": 6,
-                "storage": 150,
-                "storage_type": "NVMe",
-                "bandwidth": true,
-                "monthly_visit": 500000,
-                "dedicated_ip": true,
-                "cpanel": "cPanel",
+                "cpu_core": 24,
+                "cpu_model": "AMD EPYC",
+                "ram": 64,
+                "storage": 800,
+                "storage_type": "NVMe SSD",
+                "bandwidth": 5000,
+                "dedicated_ip": 1,
+                "cpanel": "cPanel Solo",
+                "cpanel_management": "cPanel/WHM",
+                "ssl": true,
                 "free_ssl": true,
-                "backup": true,
-                "cloning": true,
-                "security_hardening": true,
                 "web_application_firewall": true,
-                "ipv6": true,
+                "antivirus": true,
+                "backup": true,
+                "monitoring": "24/7/365",
                 "moneyback": 30
             }
         },
-        "score": 0.0,
-        "bonus_points": 1,
-        "ranking_score": 0.0,
+        "score": 4.696511049527464,
+        "bonus_points": 0,
+        "ranking_score": 4.696511049527464,
         "tenure": 48,
-        "currency": "inr",
-        "monthly_price": null,
-        "monthly_renewal_price": null
+        "currency": "gbp",
+        "monthly_price": 324.17,
+        "monthly_renewal_price": 324.17
     },
     {
         "rank": 4,
-        "provider_name": "NameCheap",
+        "provider_name": "MochaHost",
         "plan": {
-            "plan_name": "EasyWp Supersonic",
+            "plan_name": "Managed cPanel 64gb",
             "prices": [
                 {
                     "tenure": 1,
-                    "price": 20.88,
-                    "price_inr": 1982.14,
-                    "price_eur": 18.6,
-                    "price_gbp": 15.66
+                    "price": 499,
+                    "price_inr": 49852.52,
+                    "price_eur": 449,
+                    "price_gbp": 389
                 },
                 {
                     "tenure": 12,
-                    "price": 6.57,
-                    "price_inr": 624.01,
-                    "price_eur": 5.86,
-                    "price_gbp": 4.93
-                },
-                {
-                    "tenure": 24,
-                    "price": 5.85,
-                    "price_inr": 555.74,
-                    "price_eur": 5.22,
-                    "price_gbp": 4.39
+                    "price": 415.83,
+                    "price_inr": 41543.77,
+                    "price_eur": 374.17,
+                    "price_gbp": 324.17
                 }
             ],
-            "type": "wordpress",
+            "type": "linuxvpsserver",
             "renewal_price": [
                 {
                     "tenure": 1,
-                    "price": 26.88,
-                    "price_inr": 2551.72,
-                    "price_eur": 23.95,
-                    "price_gbp": 20.16
+                    "price": 499,
+                    "price_inr": 49852.52,
+                    "price_eur": 449,
+                    "price_gbp": 389
                 },
                 {
                     "tenure": 12,
-                    "price": 11.57,
-                    "price_inr": 1098.66,
-                    "price_eur": 10.31,
-                    "price_gbp": 8.68
-                },
-                {
-                    "tenure": 24,
-                    "price": 10.23,
-                    "price_inr": 971.06,
-                    "price_eur": 9.11,
-                    "price_gbp": 7.67
+                    "price": 415.83,
+                    "price_inr": 41543.77,
+                    "price_eur": 374.17,
+                    "price_gbp": 324.17
                 }
             ],
             "features": {
-                "cpu_core": 4,
-                "ram": 1.1,
-                "storage": 100,
-                "bandwidth": true,
-                "money_back": 30,
+                "storage": 800,
+                "cpu_core": 24,
+                "ram": 64,
+                "cpanel": true,
+                "ssl": true,
                 "security": true,
-                "cdn": true,
-                "free_ssl": true,
-                "free_domain": true
+                "backups": true,
+                "bandwidth": true
             }
         },
-        "score": 0.0,
-        "bonus_points": 2,
-        "ranking_score": 0.0,
+        "score": 4.696511049527464,
+        "bonus_points": 0,
+        "ranking_score": 4.696511049527464,
         "tenure": 48,
-        "currency": "inr",
-        "monthly_price": null,
-        "monthly_renewal_price": null
+        "currency": "gbp",
+        "monthly_price": 324.17,
+        "monthly_renewal_price": 324.17
     }
 ]
 ======================================================================

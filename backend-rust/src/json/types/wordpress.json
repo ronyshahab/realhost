@@ -3400,7 +3400,7 @@
               "ram": 9,
               "ram_unit": "GB",
               "ram_type": "Shared",
-              "vulnerability_scanning": true,
+              "security": true,
               "backup": true,
               "cdn": false,
               "ssl": true,
@@ -3463,7 +3463,7 @@
               "ram": 15,
               "ram_unit": "GB",
               "ram_type": "Shared",
-              "vulnerability_scanning": true,
+              "security": true,
               "backup": true,
               "cdn": false,
               "ssl": true,
@@ -3526,7 +3526,7 @@
               "ram": 20,
               "ram_unit": "GB",
               "ram_type": "Shared",
-              "vulnerability_scanning": true,
+              "security": true,
               "backup": true,
               "cdn": true,
               "ssl": true,
@@ -5639,7 +5639,7 @@
               "free_domain": true,
               "free_domain_registration_years": 1,
               "free_ssl": true,
-              "ssl_validity": "lifetime",
+              "ssl": true,
               "backup": true,
               "moneyback": 30
             }
@@ -5675,9 +5675,9 @@
               "free_domain": true,
               "free_domain_registration_years": 1,
               "free_ssl": true,
-              "ssl_validity": "lifetime",
+              "ssl": true,
               "backup": true,
-              "vulnerability_scanning": true,
+              "security": true,
               "moneyback": 30
             }
           },
@@ -5712,9 +5712,9 @@
               "free_domain": true,
               "free_domain_registration_years": 1,
               "free_ssl_certificates": 5,
-              "ssl_validity": "lifetime",
+              "ssl": true,
               "backup": true,
-              "vulnerability_scanning": true,
+              "security": true,
               "moneyback": 30
             }
           }
@@ -8100,7 +8100,7 @@
               "website_builder": true,
               "ssl": true,
               "backup": true,
-              "daily_malware_scan": true,
+              "security": true,
               "git": true,
               "moneyback": 30
             }
@@ -8162,7 +8162,7 @@
               "website_builder": true,
               "ssl": true,
               "backup": true,
-              "daily_malware_scan": true,
+              "security": true,
               "git": true,
               "moneyback": 30
             }
@@ -8224,7 +8224,7 @@
               "website_builder": true,
               "ssl": true,
               "backup": true,
-              "daily_malware_scan": true,
+              "security": true,
               "git": true,
               "moneyback": 30
             }
@@ -8298,7 +8298,7 @@
               "website_builder": true,
               "ssl": true,
               "backup": true,
-              "daily_malware_scan": true,
+              "security": true,
               "git": true,
               "moneyback": 30
             }

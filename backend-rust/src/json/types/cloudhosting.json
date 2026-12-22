@@ -2635,7 +2635,7 @@
             "free_ssl": true,
             "website_builder": true,
             "backup": true,
-            "daily_malware_scan": true,
+            "security": true,
             "web_application_firewall": true,
             "cpanel": true,
             "git": false,
@@ -2701,7 +2701,7 @@
             "free_ssl": true,
             "website_builder": true,
             "backup": true,
-            "daily_malware_scan": true,
+            "security": true,
             "web_application_firewall": true,
             "cpanel": true,
             "git": true,
@@ -2767,7 +2767,7 @@
             "free_ssl": true,
             "website_builder": true,
             "backup": true,
-            "daily_malware_scan": true,
+            "security": true,
             "web_application_firewall": true,
             "cpanel": true,
             "git": true,
@@ -3090,7 +3090,7 @@
             "free_ssl": true,
             "unlimited_ssl": true,
             "backup": true,
-            "daily_malware_scan": true,
+            "security": true,
             "git": true,
             "moneyback": 7
           }
@@ -3151,7 +3151,7 @@
             "free_ssl": true,
             "unlimited_ssl": true,
             "backup": true,
-            "daily_malware_scan": true,
+            "security": true,
             "git": true,
             "moneyback": 7
           }
@@ -3212,7 +3212,7 @@
             "free_ssl": true,
             "unlimited_ssl": true,
             "backup": true,
-            "daily_malware_scan": true,
+            "security": true,
             "git": true,
             "moneyback": 7
           }

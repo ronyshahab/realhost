@@ -201,8 +201,25 @@ class RealHostUser(HttpUser):
 #     "dedicated_ip": True
 # }
 
+        payload = {
+        "type": "managedvpsserver",
+        "currency": "gbp",
+        "priority": "fast",
+        "tenure": 48,
+        "price": 140.73,
+        "ram": 64,
+        "storage": 2000,
+        "cpu_core": 6,
+        "bandwidth": 10000,
+        "backup": 30,
+        "moneyback": 30,
+        "free_ssl": False,
+        "security": True,
+        "dedicated_ip": True
+    }
+
         
-        payload = generate_payload()
+        # payload = generate_payload()
 
         with self.client.post(
             "/api/get_recommendation3",
