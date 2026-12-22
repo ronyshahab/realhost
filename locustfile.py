@@ -124,10 +124,10 @@ def generate_payload():
 
     if category in ["shared", "reseller"]:
         payload.update({
-            "websites": random.choice(
+            "website": random.choice(
                 [1, 2, 5, 10, 20, 50, 100, 200]
             ),
-            "visits": random.choice(
+            "monthly_visit": random.choice(
                 [1000, 5000, 10000, 25000, 50000,
                  100000, 250000, 500000]
             ),
@@ -149,13 +149,13 @@ def generate_payload():
 
 
     if category == "reseller":
-        payload["websites"] = random.choice(
+        payload["website"] = random.choice(
             [10, 20, 30, 50, 100, 200]
         )
 
     payload.update({
-        "backup_days": random.choice([0, 1, 7, 14, 30]),
-        "refund_days": random.choice([0, 7, 15, 30, 45, 60]),
+        "backup": random.choice([0, 1, 7, 14, 30]),
+        "moneyback": random.choice([0, 7, 15, 30, 45, 60]),
         "free_ssl": random_bool(0.65),
         "security": random_bool(0.40),
     })
@@ -184,25 +184,25 @@ class RealHostUser(HttpUser):
     def test_recommendation(self):
         
 
-        payload = {
-    "type": "managedwindowsvpsserver",
-    "currency": "usd",
-    "priority": "fast",
-    "tenure": 1,
-    "price": 37.94,
-    "ram": 8,
-    "storage": 500,
-    "cpu_core": 8,
-    "bandwidth": 1000,
-    "backup_days": 30,
-    "refund_days": 30,
-    "free_ssl": False,
-    "security": True,
-    "dedicated_ip": True
-}
+#         payload = {
+#     "type": "managedwindowsvpsserver",
+#     "currency": "usd",
+#     "priority": "fast",
+#     "tenure": 1,
+#     "price": 37.94,
+#     "ram": 8,
+#     "storage": 500,
+#     "cpu_core": 8,
+#     "bandwidth": 1000,
+#     "backup_days": 30,
+#     "refund_days": 30,
+#     "free_ssl": False,
+#     "security": True,
+#     "dedicated_ip": True
+# }
 
         
-        # payload = generate_payload()
+        payload = generate_payload()
 
         with self.client.post(
             "/api/get_recommendation3",

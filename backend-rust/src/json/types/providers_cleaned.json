@@ -1562,7 +1562,7 @@
             "bandwidth": true,
             "dedicated_ip": true,
             "cpanel": "Hosting.com Panel",
-            "cpanel_available": true,
+            "cpanel": true,
             "free_ssl": true,
             "backup": true,
             "cdn": true,
@@ -1643,7 +1643,7 @@
             "bandwidth": true,
             "dedicated_ip": true,
             "cpanel": "Hosting.com Panel",
-            "cpanel_available": true,
+            "cpanel": true,
             "free_ssl": true,
             "backup": true,
             "cdn": true,
@@ -8439,8 +8439,8 @@
             "storage": 383,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -8484,8 +8484,8 @@
             "storage": 792,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -8530,8 +8530,8 @@
             "storage": 1700,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -8576,8 +8576,8 @@
             "storage": 3200,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -9549,7 +9549,7 @@
             "ram": 128,
             "ram_type": "DDR3",
             "storage": 960,
-            "monthly_traffic": 25000
+            "monthly_monthly_visit": 25000
           }
         },
         {
@@ -9613,7 +9613,7 @@
             "ram": 32,
             "ram_type": "DDR4",
             "storage": 960,
-            "monthly_traffic": 25000
+            "monthly_monthly_visit": 25000
           }
         },
         {
@@ -9677,7 +9677,7 @@
             "ram": 64,
             "ram_type": "DDR4",
             "storage": 960,
-            "monthly_traffic": 25000
+            "monthly_monthly_visit": 25000
           }
         },
         {
@@ -9741,7 +9741,7 @@
             "ram": 128,
             "ram_type": "DDR4",
             "storage": 960,
-            "monthly_traffic": 25000
+            "monthly_monthly_visit": 25000
           }
         },
         {
@@ -9805,7 +9805,7 @@
             "ram": 128,
             "ram_type": "DDR4",
             "storage": 1920,
-            "monthly_traffic": 25000
+            "monthly_monthly_visit": 25000
           }
         },
         {
@@ -9869,7 +9869,7 @@
             "ram": 64,
             "ram_type": "DDR4",
             "storage": 960,
-            "monthly_traffic": 5000
+            "monthly_monthly_visit": 5000
           }
         },
         {
@@ -9933,7 +9933,7 @@
             "ram": 256,
             "ram_type": "DDR4",
             "storage": 1920,
-            "monthly_traffic": 25000
+            "monthly_monthly_visit": 25000
           }
         },
         {
@@ -9997,7 +9997,7 @@
             "ram": 128,
             "ram_type": "DDR4",
             "storage": 1920,
-            "monthly_traffic": true
+            "monthly_monthly_visit": true
           }
         },
         {
@@ -10061,7 +10061,7 @@
             "ram": 128,
             "ram_type": "DDR3",
             "storage": 960,
-            "monthly_traffic": true
+            "monthly_monthly_visit": true
           }
         },
         {
@@ -10125,7 +10125,7 @@
             "ram": 128,
             "ram_type": "DDR4",
             "storage": 960,
-            "monthly_traffic": true
+            "monthly_monthly_visit": true
           }
         },
         {
@@ -10189,7 +10189,7 @@
             "ram": 32,
             "ram_type": "DDR4",
             "storage": 960,
-            "monthly_traffic": true
+            "monthly_monthly_visit": true
           }
         }
       ]
@@ -11526,8 +11526,8 @@
             "storage": 383,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -11571,8 +11571,8 @@
             "storage": 792,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -11617,8 +11617,8 @@
             "storage": 1700,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -11663,8 +11663,8 @@
             "storage": 3200,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -12354,7 +12354,7 @@
             "cpu_core": 4,
             "ram": 6,
             "storage": 500,
-            "monthly_traffic": 5000
+            "monthly_monthly_visit": 5000
           }
         },
         {
@@ -12453,7 +12453,7 @@
             "cpu_core": 4,
             "ram": 16,
             "storage": 1000,
-            "monthly_traffic": 10000
+            "monthly_monthly_visit": 10000
           }
         },
         {
@@ -12552,7 +12552,7 @@
             "cpu_core": 6,
             "ram": 24,
             "storage": 1000,
-            "monthly_traffic": 10000
+            "monthly_monthly_visit": 10000
           }
         },
         {
@@ -12651,7 +12651,7 @@
             "cpu_core": 8,
             "ram": 32,
             "storage": 1000,
-            "monthly_traffic": 15000
+            "monthly_monthly_visit": 15000
           }
         },
         {
@@ -12750,7 +12750,7 @@
             "cpu_core": 12,
             "ram": 48,
             "storage": 1500,
-            "monthly_traffic": 20000
+            "monthly_monthly_visit": 20000
           }
         },
         {
@@ -12849,7 +12849,7 @@
             "cpu_core": 16,
             "ram": 64,
             "storage": 2000,
-            "monthly_traffic": 40000
+            "monthly_monthly_visit": 40000
           }
         }
       ]
@@ -14390,11 +14390,11 @@
             "dedicated_storage": true,
             "bandwidth": true,
             "bandwidth_type": true,
-            "traffic_limit": null,
+            "monthly_visit_limit": null,
             "dedicated_ip": true,
             "ipv6": true,
             "security_updates": "Customer-managed",
-            "unlimited_websites": false,
+            "unlimited_website": false,
             "free_domain": false,
             "free_ssl": null,
             "cpanel": "DreamHost panel"
@@ -14453,11 +14453,11 @@
             "dedicated_storage": true,
             "bandwidth": true,
             "bandwidth_type": true,
-            "traffic_limit": null,
+            "monthly_visit_limit": null,
             "dedicated_ip": true,
             "ipv6": true,
             "security_updates": "Customer-managed",
-            "unlimited_websites": false,
+            "unlimited_website": false,
             "free_domain": false,
             "free_ssl": null,
             "cpanel": "DreamHost panel"
@@ -14516,11 +14516,11 @@
             "dedicated_storage": true,
             "bandwidth": true,
             "bandwidth_type": true,
-            "traffic_limit": null,
+            "monthly_visit_limit": null,
             "dedicated_ip": true,
             "ipv6": true,
             "security_updates": "Customer-managed",
-            "unlimited_websites": false,
+            "unlimited_website": false,
             "free_domain": false,
             "free_ssl": null,
             "cpanel": "DreamHost panel"
@@ -14579,11 +14579,11 @@
             "dedicated_storage": true,
             "bandwidth": true,
             "bandwidth_type": true,
-            "traffic_limit": null,
+            "monthly_visit_limit": null,
             "dedicated_ip": true,
             "ipv6": true,
             "security_updates": "Customer-managed",
-            "unlimited_websites": false,
+            "unlimited_website": false,
             "free_domain": false,
             "free_ssl": null,
             "cpanel": "DreamHost panel"
@@ -14649,7 +14649,7 @@
             "storage": 80,
             "storage_type": "NVMe SSD",
             "bandwidth": true,
-            "websites": true,
+            "website": true,
             "cpanel_whm_compatible": true,
             "cpanel_whm_included": false,
             "ssl": true
@@ -14710,7 +14710,7 @@
             "storage": 160,
             "storage_type": "NVMe SSD",
             "bandwidth": true,
-            "websites": true,
+            "website": true,
             "cpanel_whm_compatible": true,
             "cpanel_whm_included": false,
             "ssl": true
@@ -14771,7 +14771,7 @@
             "storage": 320,
             "storage_type": "NVMe SSD",
             "bandwidth": true,
-            "websites": true,
+            "website": true,
             "cpanel_whm_compatible": true,
             "cpanel_whm_included": false,
             "ssl": true
@@ -14832,7 +14832,7 @@
             "storage": 640,
             "storage_type": "NVMe SSD",
             "bandwidth": true,
-            "websites": true,
+            "website": true,
             "cpanel_whm_compatible": true,
             "cpanel_whm_included": false,
             "ssl": true
@@ -18435,7 +18435,7 @@
             "bandwidth": 3000,
             "unmetered_inbound_bandwidth": true,
             "dedicated_ip": true,
-            "cpanel_available": true,
+            "cpanel": true,
             "control_panel_included": false
           }
         },
@@ -18478,7 +18478,7 @@
             "bandwidth": 5000,
             "unmetered_inbound_bandwidth": true,
             "dedicated_ip": true,
-            "cpanel_available": true,
+            "cpanel": true,
             "control_panel_included": false
           }
         },
@@ -18521,7 +18521,7 @@
             "bandwidth": 7000,
             "unmetered_inbound_bandwidth": true,
             "dedicated_ip": true,
-            "cpanel_available": true,
+            "cpanel": true,
             "control_panel_included": false
           }
         }
@@ -19969,7 +19969,7 @@
             "ram_type": "DDR4 ECC",
             "storage": 120,
             "storage_type": "NVMe on Ceph",
-            "traffic_tb_per_month": 50,
+            "monthly_visit_tb_per_month": 50,
             "dedicated_ips": 1,
             "ipv6_subnet": "/64 available on request"
           },
@@ -20000,7 +20000,7 @@
             "ram_type": "DDR4 ECC",
             "storage": 240,
             "storage_type": "NVMe on Ceph",
-            "traffic_tb_per_month": 50,
+            "monthly_visit_tb_per_month": 50,
             "dedicated_ips": 1,
             "ipv6_subnet": "/64 available on request"
           },
@@ -20031,7 +20031,7 @@
             "ram_type": "DDR4 ECC",
             "storage": 360,
             "storage_type": "NVMe on Ceph",
-            "traffic_tb_per_month": 50,
+            "monthly_visit_tb_per_month": 50,
             "dedicated_ips": 1,
             "ipv6_subnet": "/64 available on request"
           },
@@ -20062,7 +20062,7 @@
             "ram_type": "DDR4 ECC",
             "storage": 480,
             "storage_type": "NVMe on Ceph",
-            "traffic_tb_per_month": 50,
+            "monthly_visit_tb_per_month": 50,
             "dedicated_ips": 1,
             "ipv6_subnet": "/64 available on request"
           },
@@ -20093,7 +20093,7 @@
             "ram_type": "DDR4 ECC",
             "storage": 720,
             "storage_type": "NVMe on Ceph",
-            "traffic_tb_per_month": 50,
+            "monthly_visit_tb_per_month": 50,
             "dedicated_ips": 1,
             "ipv6_subnet": "/64 available on request"
           },
@@ -20124,7 +20124,7 @@
             "ram_type": "DDR4 ECC",
             "storage": 960,
             "storage_type": "NVMe on Ceph",
-            "traffic_tb_per_month": 50,
+            "monthly_visit_tb_per_month": 50,
             "dedicated_ips": 1,
             "ipv6_subnet": "/64 available on request"
           },
@@ -20458,7 +20458,7 @@
             "ram_type": "DDR4",
             "storage": 15,
             "storage_type": "NVMe",
-            "monthly_traffic": 1000
+            "monthly_monthly_visit": 1000
           }
         },
         {
@@ -20524,7 +20524,7 @@
             "ram_type": "DDR4",
             "storage": 15,
             "storage_type": "NVMe",
-            "monthly_traffic": 1000
+            "monthly_monthly_visit": 1000
           }
         },
         {
@@ -20590,7 +20590,7 @@
             "ram_type": "DDR4",
             "storage": 35,
             "storage_type": "NVMe",
-            "monthly_traffic": 2000
+            "monthly_monthly_visit": 2000
           }
         },
         {
@@ -20655,7 +20655,7 @@
             "ram": 5,
             "ram_type": "DDR4",
             "storage": "NVMe",
-            "monthly_traffic": 2000
+            "monthly_monthly_visit": 2000
           }
         },
         {
@@ -20721,7 +20721,7 @@
             "ram_type": "DDR4",
             "storage": 70,
             "storage_type": "NVMe",
-            "monthly_traffic": 4000
+            "monthly_monthly_visit": 4000
           }
         },
         {
@@ -20786,7 +20786,7 @@
             "ram": 10,
             "ram_type": "DDR4",
             "storage": "NVMe",
-            "monthly_traffic": 4000
+            "monthly_monthly_visit": 4000
           }
         },
         {
@@ -20852,7 +20852,7 @@
             "ram_type": "DDR4",
             "storage": 100,
             "storage_type": "NVMe",
-            "monthly_traffic": 6000
+            "monthly_monthly_visit": 6000
           }
         },
         {
@@ -20918,7 +20918,7 @@
             "ram_type": "DDR4",
             "storage": 100,
             "storage_type": "NVMe",
-            "monthly_traffic": 6000
+            "monthly_monthly_visit": 6000
           }
         },
         {
@@ -20984,7 +20984,7 @@
             "ram_type": "DDR4",
             "storage": 140,
             "storage_type": "NVMe",
-            "monthly_traffic": 8000
+            "monthly_monthly_visit": 8000
           }
         },
         {
@@ -21050,7 +21050,7 @@
             "ram_type": "DDR4",
             "storage": 140,
             "storage_type": "NVMe",
-            "monthly_traffic": 8000
+            "monthly_monthly_visit": 8000
           }
         },
         {
@@ -21116,7 +21116,7 @@
             "ram_type": "DDR4",
             "storage": 210,
             "storage_type": "NVMe",
-            "monthly_traffic": 12000
+            "monthly_monthly_visit": 12000
           }
         },
         {
@@ -21182,7 +21182,7 @@
             "ram_type": "DDR4",
             "storage": 210,
             "storage_type": "NVMe",
-            "monthly_traffic": 12000
+            "monthly_monthly_visit": 12000
           }
         },
         {
@@ -21248,7 +21248,7 @@
             "ram_type": "DDR4",
             "storage": 280,
             "storage_type": "NVMe",
-            "monthly_traffic": 16000
+            "monthly_monthly_visit": 16000
           }
         },
         {
@@ -21314,7 +21314,7 @@
             "ram_type": "DDR4",
             "storage": 280,
             "storage_type": "NVMe",
-            "monthly_traffic": 16000
+            "monthly_monthly_visit": 16000
           }
         },
         {
@@ -21380,7 +21380,7 @@
             "ram_type": "DDR4",
             "storage": 420,
             "storage_type": "NVMe",
-            "monthly_traffic": 24000
+            "monthly_monthly_visit": 24000
           }
         },
         {
@@ -21446,7 +21446,7 @@
             "ram_type": "DDR4",
             "storage": 420,
             "storage_type": "NVMe",
-            "monthly_traffic": 24000
+            "monthly_monthly_visit": 24000
           }
         }
       ]
@@ -21495,8 +21495,8 @@
             "storage": 383,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -21540,8 +21540,8 @@
             "storage": 792,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -21586,8 +21586,8 @@
             "storage": 1700,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -21632,8 +21632,8 @@
             "storage": 3200,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -22049,7 +22049,7 @@
             "ram_type": "DDR5 ECC",
             "storage": 2000,
             "bandwidth_tb": null,
-            "traffic": true,
+            "monthly_visit": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
             "cpanel": "Plesk included or optional"
@@ -22079,7 +22079,7 @@
             "ram": 128,
             "ram_type": "DDR5 ECC",
             "storage": 2000,
-            "traffic": true,
+            "monthly_visit": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
             "cpanel": "Plesk included or optional"
@@ -22110,7 +22110,7 @@
             "ram_type": "DDR4 ECC",
             "storage": 2000,
             "storage_options": "2x1TB or 2x2TB NVMe SSD",
-            "traffic": true,
+            "monthly_visit": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
             "cpanel": "Plesk included or optional"
@@ -22140,7 +22140,7 @@
             "ram": 128,
             "ram_type": "DDR4 ECC",
             "storage": 4000,
-            "traffic": true,
+            "monthly_visit": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
             "cpanel": "Plesk included or optional"
@@ -22170,7 +22170,7 @@
             "ram": 256,
             "ram_type": "DDR4 ECC",
             "storage": 4000,
-            "traffic": true,
+            "monthly_visit": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
             "cpanel": "Plesk included or optional"
@@ -22200,7 +22200,7 @@
             "ram": 64,
             "ram_type": "DDR4 ECC",
             "storage": 2000,
-            "traffic": true,
+            "monthly_visit": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
             "cpanel": "Plesk included or optional"
@@ -22230,7 +22230,7 @@
             "ram": 128,
             "ram_type": "DDR4 ECC",
             "storage": 2000,
-            "traffic": true,
+            "monthly_visit": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
             "cpanel": "Plesk included or optional"
@@ -22282,8 +22282,8 @@
             "storage": 383,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -22327,8 +22327,8 @@
             "storage": 792,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -22373,8 +22373,8 @@
             "storage": 1700,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -22419,8 +22419,8 @@
             "storage": 3200,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -23470,8 +23470,8 @@
             "dedicated_storage": true,
             "bandwidth": true,
             "bandwidth_type": true,
-            "websites": true,
-            "unlimited_websites": true,
+            "website": true,
+            "unlimited_website": true,
             "web_server_options": [
               "Apache",
               "Nginx"
@@ -23488,7 +23488,7 @@
             "backup": true,
             "cpanel": true,
             "website_management_panel": true,
-            "traffic_analytics": true,
+            "monthly_visit_analytics": true,
             "cpu_usage_monitoring": true,
             "free_domain": true,
             "free_domain_years": 1,
@@ -23549,8 +23549,8 @@
             "dedicated_storage": true,
             "bandwidth": true,
             "bandwidth_type": true,
-            "websites": true,
-            "unlimited_websites": true,
+            "website": true,
+            "unlimited_website": true,
             "web_server_options": [
               "Apache",
               "Nginx"
@@ -23567,7 +23567,7 @@
             "backup": true,
             "cpanel": true,
             "website_management_panel": true,
-            "traffic_analytics": true,
+            "monthly_visit_analytics": true,
             "cpu_usage_monitoring": true,
             "free_domain": true,
             "free_domain_years": 1,
@@ -23628,8 +23628,8 @@
             "dedicated_storage": true,
             "bandwidth": true,
             "bandwidth_type": true,
-            "websites": true,
-            "unlimited_websites": true,
+            "website": true,
+            "unlimited_website": true,
             "web_server_options": [
               "Apache",
               "Nginx"
@@ -23646,7 +23646,7 @@
             "backup": true,
             "cpanel": true,
             "website_management_panel": true,
-            "traffic_analytics": true,
+            "monthly_visit_analytics": true,
             "cpu_usage_monitoring": true,
             "free_domain": true,
             "free_domain_years": 1,
@@ -23707,8 +23707,8 @@
             "dedicated_storage": true,
             "bandwidth": true,
             "bandwidth_type": true,
-            "websites": true,
-            "unlimited_websites": true,
+            "website": true,
+            "unlimited_website": true,
             "web_server_options": [
               "Apache",
               "Nginx"
@@ -23725,7 +23725,7 @@
             "backup": true,
             "cpanel": true,
             "website_management_panel": true,
-            "traffic_analytics": true,
+            "monthly_visit_analytics": true,
             "cpu_usage_monitoring": true,
             "free_domain": true,
             "free_domain_years": 1,
@@ -25847,9 +25847,9 @@
             "storage_type": "SSD",
             "bandwidth": 3000,
             "unmetered_inbound_bandwidth": true,
-            "websites": true,
+            "website": true,
             "dedicated_ip": true,
-            "cpanel_available": true,
+            "cpanel": true,
             "security_alerts": true,
             "security_patches": true,
             "control_panel_updates": true,
@@ -25894,9 +25894,9 @@
             "storage_type": "SSD",
             "bandwidth": 5000,
             "unmetered_inbound_bandwidth": true,
-            "websites": true,
+            "website": true,
             "dedicated_ip": true,
-            "cpanel_available": true,
+            "cpanel": true,
             "security_alerts": true,
             "security_patches": true,
             "control_panel_updates": true,
@@ -25941,9 +25941,9 @@
             "storage_type": "SSD",
             "bandwidth": 7000,
             "unmetered_inbound_bandwidth": true,
-            "websites": true,
+            "website": true,
             "dedicated_ip": true,
-            "cpanel_available": true,
+            "cpanel": true,
             "security_alerts": true,
             "security_patches": true,
             "control_panel_updates": true,
@@ -25988,9 +25988,9 @@
             "storage_type": "SSD",
             "bandwidth": 8000,
             "unmetered_inbound_bandwidth": true,
-            "websites": true,
+            "website": true,
             "dedicated_ip": true,
-            "cpanel_available": true,
+            "cpanel": true,
             "security_alerts": true,
             "security_patches": true,
             "control_panel_updates": true,
@@ -28223,9 +28223,9 @@
             "storage_type": "SSD",
             "bandwidth": 3000,
             "unmetered_inbound_bandwidth": true,
-            "websites": true,
+            "website": true,
             "dedicated_ip": true,
-            "cpanel_available": true,
+            "cpanel": true,
             "security_alerts": true,
             "security_patches": true,
             "control_panel_updates": true,
@@ -28270,9 +28270,9 @@
             "storage_type": "SSD",
             "bandwidth": 5000,
             "unmetered_inbound_bandwidth": true,
-            "websites": true,
+            "website": true,
             "dedicated_ip": true,
-            "cpanel_available": true,
+            "cpanel": true,
             "security_alerts": true,
             "security_patches": true,
             "control_panel_updates": true,
@@ -28317,9 +28317,9 @@
             "storage_type": "SSD",
             "bandwidth": 7000,
             "unmetered_inbound_bandwidth": true,
-            "websites": true,
+            "website": true,
             "dedicated_ip": true,
-            "cpanel_available": true,
+            "cpanel": true,
             "security_alerts": true,
             "security_patches": true,
             "control_panel_updates": true,
@@ -28364,9 +28364,9 @@
             "storage_type": "SSD",
             "bandwidth": 8000,
             "unmetered_inbound_bandwidth": true,
-            "websites": true,
+            "website": true,
             "dedicated_ip": true,
-            "cpanel_available": true,
+            "cpanel": true,
             "security_alerts": true,
             "security_patches": true,
             "control_panel_updates": true,
@@ -30139,7 +30139,7 @@
             "bandwidth": true,
             "bandwidth_type": true,
             "client_accounts": 10,
-            "websites": true,
+            "website": true,
             "ram": 1,
             "ram_unit": "GB",
             "cpu_core": 1,
@@ -30219,7 +30219,7 @@
             "bandwidth": true,
             "bandwidth_type": true,
             "client_accounts": 50,
-            "websites": true,
+            "website": true,
             "ram": 1,
             "ram_unit": "GB",
             "cpu_core": 1,
@@ -30299,7 +30299,7 @@
             "bandwidth": true,
             "bandwidth_type": true,
             "client_accounts": 100,
-            "websites": true,
+            "website": true,
             "ram": 1,
             "ram_unit": "GB",
             "cpu_core": 1,
@@ -30378,7 +30378,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 50,
             "storage_unit": "GB",
             "storage_type": "NVMe SSD",
@@ -30441,7 +30441,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 80,
             "storage_unit": "GB",
             "storage_type": "NVMe SSD",
@@ -30504,7 +30504,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 110,
             "storage_unit": "GB",
             "storage_type": "NVMe SSD",
@@ -30567,7 +30567,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 200,
             "storage_unit": "GB",
             "storage_type": "NVMe SSD",
@@ -30643,7 +30643,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 60,
             "storage_type": "NVMe",
             "bandwidth": 3000,
@@ -30710,7 +30710,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 40,
             "storage_type": "NVMe",
             "bandwidth": 3000,
@@ -30777,7 +30777,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 120,
             "storage_type": "NVMe",
             "bandwidth": 6000,
@@ -30844,7 +30844,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 60,
             "storage_type": "NVMe",
             "bandwidth": 6000,
@@ -30911,7 +30911,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 160,
             "storage_type": "NVMe",
             "bandwidth": 9000,
@@ -30978,7 +30978,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 90,
             "storage_type": "NVMe",
             "bandwidth": 9000,
@@ -31045,7 +31045,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 250,
             "storage_type": "NVMe",
             "bandwidth": 12000,
@@ -31112,7 +31112,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 100,
             "storage_type": "NVMe",
             "bandwidth": 12000,
@@ -31164,7 +31164,7 @@
             "storage_type": "NVMe",
             "bandwidth": true,
             "reseller_accounts": 15,
-            "websites_per_account": true,
+            "website_per_account": true,
             "cpu_per_account": 1,
             "ram": 2,
             "cpanel": "cPanel",
@@ -31205,7 +31205,7 @@
             "storage_type": "NVMe",
             "bandwidth": true,
             "reseller_accounts": 30,
-            "websites_per_account": true,
+            "website_per_account": true,
             "cpu_per_account": 1,
             "ram": 2,
             "cpanel": "cPanel",
@@ -31246,7 +31246,7 @@
             "storage_type": "NVMe",
             "bandwidth": true,
             "reseller_accounts": 60,
-            "websites_per_account": true,
+            "website_per_account": true,
             "cpu_per_account": 1,
             "ram": 2,
             "cpanel": "cPanel",
@@ -31287,7 +31287,7 @@
             "storage_type": "NVMe",
             "bandwidth": true,
             "reseller_accounts": 30,
-            "websites_per_account": true,
+            "website_per_account": true,
             "cpu_per_account": null,
             "ram": 2,
             "cpanel": "Enhance",
@@ -31328,7 +31328,7 @@
             "storage_type": "NVMe",
             "bandwidth": true,
             "reseller_accounts": 80,
-            "websites_per_account": true,
+            "website_per_account": true,
             "cpu_per_account": null,
             "ram": 2,
             "cpanel": "Enhance",
@@ -31369,7 +31369,7 @@
             "storage_type": "NVMe",
             "bandwidth": true,
             "reseller_accounts": 120,
-            "websites_per_account": true,
+            "website_per_account": true,
             "cpu_per_account": null,
             "ram": 2,
             "cpanel": "Enhance",
@@ -31452,7 +31452,7 @@
           ],
           "features": {
             "cpanel": "cPanel/WHM",
-            "websites": true,
+            "website": true,
             "cpanel_accounts": 20,
             "storage": 50,
             "storage_type": "NVMe",
@@ -31534,7 +31534,7 @@
           ],
           "features": {
             "cpanel": "cPanel/WHM",
-            "websites": true,
+            "website": true,
             "cpanel_accounts": 40,
             "storage": 100,
             "storage_type": "NVMe",
@@ -31616,7 +31616,7 @@
           ],
           "features": {
             "cpanel": "cPanel/WHM",
-            "websites": true,
+            "website": true,
             "cpanel_accounts": 60,
             "storage": 150,
             "storage_type": "NVMe",
@@ -31698,7 +31698,7 @@
           ],
           "features": {
             "cpanel": "cPanel/WHM",
-            "websites": true,
+            "website": true,
             "cpanel_accounts": 100,
             "storage": 200,
             "storage_type": "NVMe",
@@ -31780,7 +31780,7 @@
           ],
           "features": {
             "cpanel": "cPanel/WHM",
-            "websites": true,
+            "website": true,
             "cpanel_accounts": 150,
             "storage": 250,
             "storage_type": "NVMe",
@@ -32094,7 +32094,7 @@
             "storage": 80,
             "storage_type": "Disk",
             "bandwidth": 500,
-            "websites": true,
+            "website": true,
             "client_accounts": true,
             "cpanel": "DirectAdmin",
             "weekly_backups": true,
@@ -32120,7 +32120,7 @@
             "storage": 120,
             "storage_type": "Disk",
             "bandwidth": 700,
-            "websites": true,
+            "website": true,
             "client_accounts": true,
             "cpanel": "DirectAdmin",
             "weekly_backups": true,
@@ -32146,7 +32146,7 @@
             "storage": 160,
             "storage_type": "Disk",
             "bandwidth": 1000,
-            "websites": true,
+            "website": true,
             "client_accounts": true,
             "cpanel": "DirectAdmin",
             "weekly_backups": true,
@@ -32172,7 +32172,7 @@
             "storage": 200,
             "storage_type": "Disk",
             "bandwidth": 1300,
-            "websites": true,
+            "website": true,
             "client_accounts": true,
             "cpanel": "DirectAdmin",
             "weekly_backups": true,
@@ -32198,7 +32198,7 @@
             "storage": 280,
             "storage_type": "Disk",
             "bandwidth": 2000,
-            "websites": true,
+            "website": true,
             "client_accounts": true,
             "cpanel": "DirectAdmin",
             "weekly_backups": true,
@@ -32224,7 +32224,7 @@
             "storage": 80,
             "storage_type": "Disk",
             "bandwidth": 500,
-            "websites": true,
+            "website": true,
             "client_accounts": 20,
             "cpanel": "cPanel",
             "weekly_backups": true,
@@ -32250,7 +32250,7 @@
             "storage": 120,
             "storage_type": "Disk",
             "bandwidth": 700,
-            "websites": true,
+            "website": true,
             "client_accounts": 30,
             "cpanel": "cPanel",
             "weekly_backups": true,
@@ -32276,7 +32276,7 @@
             "storage": 160,
             "storage_type": "Disk",
             "bandwidth": 1000,
-            "websites": true,
+            "website": true,
             "client_accounts": 40,
             "cpanel": "cPanel",
             "weekly_backups": true,
@@ -32302,7 +32302,7 @@
             "storage": 200,
             "storage_type": "Disk",
             "bandwidth": 1300,
-            "websites": true,
+            "website": true,
             "client_accounts": 50,
             "cpanel": "cPanel",
             "weekly_backups": true,
@@ -32328,7 +32328,7 @@
             "storage": 280,
             "storage_type": "Disk",
             "bandwidth": 2000,
-            "websites": true,
+            "website": true,
             "client_accounts": 60,
             "cpanel": "cPanel",
             "weekly_backups": true,
@@ -32384,7 +32384,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 50,
             "storage_type": "GB",
             "bandwidth": true,
@@ -32444,7 +32444,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 100,
             "storage_type": "GB",
             "bandwidth": true,
@@ -33123,7 +33123,7 @@
             }
           ],
           "features": {
-            "websites": 25,
+            "website": 25,
             "storage": 25,
             "storage_type": "NVMe",
             "bandwidth": true,
@@ -33212,7 +33212,7 @@
             }
           ],
           "features": {
-            "websites": 50,
+            "website": 50,
             "storage": 100,
             "storage_type": "NVMe",
             "bandwidth": true,
@@ -33301,7 +33301,7 @@
             }
           ],
           "features": {
-            "websites": 100,
+            "website": 100,
             "storage": 300,
             "storage_type": "NVMe",
             "bandwidth": true,
@@ -34296,7 +34296,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 50,
             "storage_type": "NVMe SSD",
             "bandwidth": true,
@@ -34365,7 +34365,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 100,
             "storage_type": "NVMe SSD",
             "bandwidth": true,
@@ -34434,7 +34434,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 150,
             "storage_type": "NVMe SSD",
             "bandwidth": true,
@@ -34503,7 +34503,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 200,
             "storage_type": "NVMe SSD",
             "bandwidth": true,
@@ -34570,7 +34570,7 @@
           ],
           "features": {
             "cpanel_accounts": 20,
-            "websites": true,
+            "website": true,
             "storage": 512,
             "storage_type": "NVMe",
             "bandwidth": true,
@@ -34631,7 +34631,7 @@
           ],
           "features": {
             "cpanel_accounts": 50,
-            "websites": true,
+            "website": true,
             "storage": 1024,
             "storage_type": "NVMe",
             "bandwidth": true,
@@ -34692,7 +34692,7 @@
           ],
           "features": {
             "cpanel_accounts": 150,
-            "websites": true,
+            "website": true,
             "storage": true,
             "storage_type": "NVMe",
             "bandwidth": true,
@@ -34753,7 +34753,7 @@
           ],
           "features": {
             "cpanel_accounts": 300,
-            "websites": true,
+            "website": true,
             "storage": true,
             "storage_type": "NVMe",
             "bandwidth": true,
@@ -34826,7 +34826,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 75,
             "storage_type": "NVMe",
             "cpanel_accounts": 30,
@@ -34899,7 +34899,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 120,
             "storage_type": "NVMe",
             "cpanel_accounts": 40,
@@ -34972,7 +34972,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 160,
             "storage_type": "NVMe",
             "cpanel_accounts": 55,
@@ -35045,7 +35045,7 @@
             }
           ],
           "features": {
-            "websites": true,
+            "website": true,
             "storage": 220,
             "storage_type": "NVMe",
             "cpanel_accounts": 100,
@@ -35730,7 +35730,7 @@
             "control_panel_accounts": 20,
             "storage": 50,
             "storage_type": "SSD",
-            "websites": true,
+            "website": true,
             "ram": 2,
             "cpu_per_account": 2,
             "backup": true
@@ -35776,7 +35776,7 @@
             "control_panel_accounts": 60,
             "storage": 150,
             "storage_type": "SSD",
-            "websites": true,
+            "website": true,
             "ram": 2,
             "cpu_per_account": 2,
             "backup": true
@@ -35822,7 +35822,7 @@
             "control_panel_accounts": 150,
             "storage": 320,
             "storage_type": "SSD",
-            "websites": true,
+            "website": true,
             "ram": 2,
             "cpu_per_account": 2,
             "backup": true
@@ -35866,7 +35866,7 @@
             "control_panel_accounts": 300,
             "storage": 500,
             "storage_type": "SSD",
-            "websites": true,
+            "website": true,
             "ram": 4,
             "cpu_per_account": 2,
             "backup": true
@@ -36326,7 +36326,7 @@
             ],
             "features": {
               "free_domain": true,
-              "websites": true,
+              "website": true,
               "storage": 50,
               "bandwidth": true,
               "cpu_core": 1,
@@ -36411,7 +36411,7 @@
             ],
             "features": {
               "free_domain": true,
-              "websites": true,
+              "website": true,
               "storage": 100,
               "bandwidth": true,
               "cpu_core": 2,
@@ -36496,7 +36496,7 @@
             ],
             "features": {
               "free_domain": true,
-              "websites": true,
+              "website": true,
               "storage": true,
               "bandwidth": true,
               "cpu_core": 3,
@@ -36714,7 +36714,7 @@
               "storage_unit": "GB",
               "bandwidth": 500,
               "bandwidth_type": "GB",
-              "websites": 1,
+              "website": 1,
               "ram": 500,
               "ram_unit": "MB",
               "cpu_core": 1,
@@ -36774,7 +36774,7 @@
             "features": {
               "bandwidth": true,
               "bandwidth_type": true,
-              "websites": 1,
+              "website": 1,
               "ram": 2,
               "ram_unit": "GB",
               "cpu_core": 1,
@@ -36834,7 +36834,7 @@
             "features": {
               "bandwidth": true,
               "bandwidth_type": true,
-              "websites": true,
+              "website": true,
               "ram": 2,
               "ram_unit": "GB",
               "cpu_core": 1,
@@ -36894,7 +36894,7 @@
             "features": {
               "bandwidth": true,
               "bandwidth_type": true,
-              "websites": true,
+              "website": true,
               "ram": 5,
               "ram_unit": "GB",
               "cpu_core": 2,
@@ -36957,7 +36957,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 15,
               "storage_unit": "GB",
               "storage_type": "NVMe SSD",
@@ -37015,7 +37015,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 30,
               "storage_unit": "GB",
               "storage_type": "NVMe SSD",
@@ -37073,7 +37073,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 40,
               "storage_unit": "GB",
               "storage_type": "NVMe SSD",
@@ -37160,7 +37160,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "ram": 1,
               "cpu_core": 1,
@@ -37237,7 +37237,7 @@
               }
             ],
             "features": {
-              "websites": 3,
+              "website": 3,
               "storage": 20,
               "ram": 2,
               "cpu_core": 1,
@@ -37314,7 +37314,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 50,
               "ram": 3,
               "cpu_core": 2,
@@ -37391,7 +37391,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 100,
               "ram": 4,
               "cpu_core": 4,
@@ -37442,7 +37442,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 20,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
@@ -37500,7 +37500,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 35,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
@@ -37558,7 +37558,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 50,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
@@ -37629,7 +37629,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe",
               "bandwidth": 20,
@@ -37692,7 +37692,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 20,
               "storage_type": "NVMe",
               "bandwidth": 35,
@@ -37755,7 +37755,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 30,
               "storage_type": "NVMe",
               "bandwidth": 65,
@@ -37818,7 +37818,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 40,
               "storage_type": "NVMe",
               "bandwidth": 95,
@@ -37910,7 +37910,7 @@
             ],
             "type": "webhosting",
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 25,
               "storage_type": "NVMe SSD",
               "cpu_core": 1,
@@ -37987,7 +37987,7 @@
             ],
             "type": "webhosting",
             "features": {
-              "websites": 5,
+              "website": 5,
               "storage": 100,
               "storage_type": "NVMe SSD",
               "cpu_core": 2,
@@ -38064,7 +38064,7 @@
             ],
             "type": "webhosting",
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 200,
               "storage_type": "NVMe SSD",
               "cpu_core": 4,
@@ -38141,7 +38141,7 @@
             ],
             "type": "webhosting",
             "features": {
-              "websites": true,
+              "website": true,
               "storage": true,
               "storage_type": "NVMe SSD",
               "cpu_core": 8,
@@ -38215,7 +38215,7 @@
               }
             ],
             "features": {
-              "websites": 25,
+              "website": 25,
               "monthly_visits": 40000,
               "monthly_visits_are_estimates": true,
               "storage": 25,
@@ -38237,8 +38237,8 @@
               "moneyback": 30,
               "free_handcrafted_starter_website": true,
               "free_automated_wordpress_transfer": true,
-              "traffic_dashboard": true,
-              "traffic_analytics": true,
+              "monthly_visit_dashboard": true,
+              "monthly_visit_analytics": true,
               "website_control_panel": true,
               "free_cdn": false,
               "website_management_services_included": false
@@ -38300,7 +38300,7 @@
               }
             ],
             "features": {
-              "websites": 50,
+              "website": 50,
               "monthly_visits": 200000,
               "monthly_visits_are_estimates": true,
               "storage": 50,
@@ -38321,8 +38321,8 @@
               "moneyback": 30,
               "free_handcrafted_starter_website": true,
               "free_automated_wordpress_transfer": true,
-              "traffic_dashboard": true,
-              "traffic_analytics": true,
+              "monthly_visit_dashboard": true,
+              "monthly_visit_analytics": true,
               "website_control_panel": true,
               "free_cdn": false,
               "website_management_services_included": false
@@ -38384,7 +38384,7 @@
               }
             ],
             "features": {
-              "websites": 100,
+              "website": 100,
               "monthly_visits": 400000,
               "monthly_visits_are_estimates": true,
               "storage": 100,
@@ -38405,8 +38405,8 @@
               "moneyback": 30,
               "free_handcrafted_starter_website": true,
               "free_automated_wordpress_transfer": true,
-              "traffic_dashboard": true,
-              "traffic_analytics": true,
+              "monthly_visit_dashboard": true,
+              "monthly_visit_analytics": true,
               "website_control_panel": true,
               "free_cdn": false,
               "website_management_services_included": false
@@ -38481,7 +38481,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 50,
               "storage_type": "SSD",
               "backups": false,
@@ -38557,7 +38557,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 100,
               "storage_type": "SSD",
               "backup": true,
@@ -38633,7 +38633,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": true,
               "storage_type": "SSD",
               "backup": true,
@@ -38709,7 +38709,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 50,
               "storage_type": "SSD",
               "cpanel": "Plesk",
@@ -38787,7 +38787,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 100,
               "storage_type": "SSD",
               "cpanel": "Plesk",
@@ -38865,7 +38865,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": true,
               "storage_type": "SSD",
               "cpanel": "Plesk",
@@ -38934,7 +38934,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 30,
               "storage_type": "NVMe SSD",
               "ram": 1,
@@ -38999,7 +38999,7 @@
               }
             ],
             "features": {
-              "websites": 100,
+              "website": 100,
               "storage": 50,
               "storage_type": "NVMe SSD",
               "ram": 2,
@@ -39064,7 +39064,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 100,
               "storage_type": "NVMe SSD",
               "ram": 2,
@@ -39121,7 +39121,7 @@
               "storage": 10,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
-              "websites": 1,
+              "website": 1,
               "cpanel": [
                 "SPanel",
                 "cPanel"
@@ -39172,7 +39172,7 @@
               "storage": 50,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
-              "websites": true,
+              "website": true,
               "cpanel": [
                 "SPanel",
                 "cPanel"
@@ -39224,7 +39224,7 @@
               "storage": 100,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
-              "websites": true,
+              "website": true,
               "cpanel": [
                 "SPanel",
                 "cPanel"
@@ -39286,7 +39286,7 @@
             "features": {
               "storage": true,
               "bandwidth": true,
-              "websites": true,
+              "website": true,
               "cpanel": "DirectAdmin",
               "web_server": "LiteSpeed",
               "storage_type": "RAID-10",
@@ -39533,7 +39533,7 @@
               "storage": 100,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
-              "websites": true,
+              "website": true,
               "cpu_priority": "Basic 1X",
               "free_domain": true,
               "free_domain_duration": 12,
@@ -39593,7 +39593,7 @@
               "storage": 200,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
-              "websites": true,
+              "website": true,
               "cpu_priority": "Enhanced 3X",
               "free_domain": true,
               "free_domain_duration": 12,
@@ -39653,7 +39653,7 @@
               "storage": 350,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
-              "websites": true,
+              "website": true,
               "cpu_priority": "High 5X",
               "free_domain": true,
               "free_domain_duration": 12,
@@ -39713,7 +39713,7 @@
               "storage": 500,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
-              "websites": true,
+              "website": true,
               "cpu_priority": "Maximum 10X",
               "free_domain": true,
               "free_domain_duration": 12,
@@ -39779,7 +39779,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "GB SSD",
               "bandwidth": true,
@@ -39845,7 +39845,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 50,
               "storage_type": "GB SSD",
               "bandwidth": true,
@@ -39911,7 +39911,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 100,
               "storage_type": "GB SSD",
               "bandwidth": true,
@@ -39978,7 +39978,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "storage": 25,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -40033,7 +40033,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 50,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -40088,7 +40088,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 100,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -40186,7 +40186,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "storage": 15,
               "storage_type": "NVMe",
               "free_managed_migration": true,
@@ -40273,7 +40273,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "storage": 50,
               "storage_type": "NVMe",
               "free_managed_migration": true,
@@ -40360,7 +40360,7 @@
               }
             ],
             "features": {
-              "websites": 50,
+              "website": 50,
               "storage": 100,
               "storage_type": "NVMe",
               "free_managed_migration": true,
@@ -40405,7 +40405,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "monthly_visits": 10000,
               "storage": 25,
               "storage_type": "NVMe RAID 1",
@@ -40452,7 +40452,7 @@
               }
             ],
             "features": {
-              "websites": 25,
+              "website": 25,
               "monthly_visits": 25000,
               "storage": 50,
               "storage_type": "NVMe RAID 1",
@@ -40507,7 +40507,7 @@
               }
             ],
             "features": {
-              "websites": 50,
+              "website": 50,
               "monthly_visits": 50000,
               "storage": 75,
               "storage_type": "NVMe RAID 1",
@@ -40563,7 +40563,7 @@
               }
             ],
             "features": {
-              "websites": 100,
+              "website": 100,
               "monthly_visits": 100000,
               "storage": 100,
               "storage_type": "NVMe RAID 1",
@@ -40624,7 +40624,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "cpu_core": 1,
               "ram": 1,
               "storage": 10,
@@ -40677,7 +40677,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "cpu_core": 2,
               "ram": 2,
               "storage": 25,
@@ -40730,7 +40730,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "cpu_core": 4,
               "ram": 4,
               "storage": true,
@@ -40783,7 +40783,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "cpu_core": 6,
               "ram": 6,
               "storage": true,
@@ -40865,7 +40865,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe",
               "ram": 1,
@@ -40948,7 +40948,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 30,
               "storage_type": "NVMe",
               "ram": 1,
@@ -41031,7 +41031,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 50,
               "storage_type": "NVMe",
               "ram": 2,
@@ -41114,7 +41114,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 100,
               "storage_type": "NVMe",
               "ram": 3,
@@ -41197,7 +41197,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 150,
               "storage_type": "NVMe",
               "ram": 4,
@@ -41280,7 +41280,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 200,
               "storage_type": "NVMe",
               "ram": 8,
@@ -41336,7 +41336,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
@@ -41381,7 +41381,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "storage": 25,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
@@ -41426,7 +41426,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": true,
               "storage_type": "Premium NVMe",
               "bandwidth": true,
@@ -41471,7 +41471,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": true,
               "storage_type": "Premium NVMe",
               "bandwidth": true,
@@ -41516,7 +41516,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": true,
               "storage_type": "Premium NVMe",
               "bandwidth": true,
@@ -41561,7 +41561,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": true,
               "storage_type": "Premium NVMe",
               "bandwidth": true,
@@ -41608,7 +41608,7 @@
             ],
             "introductory_price_gbp": 1,
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_unit": "GB",
               "bandwidth": 50,
@@ -41647,7 +41647,7 @@
             ],
             "introductory_price_gbp": 1,
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_unit": "GB",
               "bandwidth": 100,
@@ -41686,7 +41686,7 @@
             ],
             "introductory_price_gbp": 1,
             "features": {
-              "websites": 3,
+              "website": 3,
               "storage": 20,
               "storage_unit": "GB",
               "bandwidth": 200,
@@ -41725,7 +41725,7 @@
             ],
             "introductory_price_gbp": 1,
             "features": {
-              "websites": 10,
+              "website": 10,
               "storage": 40,
               "storage_unit": "GB",
               "bandwidth": 300,
@@ -41764,7 +41764,7 @@
             ],
             "introductory_price_gbp": 1,
             "features": {
-              "websites": 25,
+              "website": 25,
               "storage": 50,
               "storage_unit": "GB",
               "bandwidth": 500,
@@ -41803,7 +41803,7 @@
             ],
             "introductory_price_gbp": 1,
             "features": {
-              "websites": 50,
+              "website": 50,
               "storage": 100,
               "storage_unit": "GB",
               "bandwidth": 1000,
@@ -41869,7 +41869,7 @@
               "storage": 10,
               "storage_type": "SSD",
               "bandwidth": true,
-              "websites": true,
+              "website": true,
               "cpanel": "cPanel",
               "backup": true,
               "free_ssl": true
@@ -41926,7 +41926,7 @@
               "storage": 20,
               "storage_type": "SSD",
               "bandwidth": true,
-              "websites": true,
+              "website": true,
               "cpanel": "cPanel",
               "backup": true,
               "free_ssl": true
@@ -41983,7 +41983,7 @@
               "storage": 30,
               "storage_type": "SSD",
               "bandwidth": true,
-              "websites": true,
+              "website": true,
               "cpanel": "cPanel",
               "backup": true,
               "free_ssl": true
@@ -42026,7 +42026,7 @@
               }
             ],
             "features": {
-              "websites": 2,
+              "website": 2,
               "storage": 20,
               "storage_type": "NVMe",
               "ram": 2,
@@ -42069,7 +42069,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "storage": 40,
               "storage_type": "NVMe",
               "ram": 4,
@@ -42112,7 +42112,7 @@
               }
             ],
             "features": {
-              "websites": 50,
+              "website": 50,
               "storage": 75,
               "storage_type": "NVMe",
               "ram": 8,
@@ -42156,7 +42156,7 @@
               }
             ],
             "features": {
-              "websites": 100,
+              "website": 100,
               "storage": 125,
               "storage_type": "NVMe",
               "ram": 16,
@@ -42197,7 +42197,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 100,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -42232,7 +42232,7 @@
               }
             ],
             "features": {
-              "websites": 3,
+              "website": 3,
               "storage": 250,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -42269,7 +42269,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "storage": 350,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -42306,7 +42306,7 @@
               }
             ],
             "features": {
-              "websites": 100,
+              "website": 100,
               "storage": 500,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -42348,7 +42348,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 25,
               "ssl": true,
               "bandwidth": 50,
@@ -42379,7 +42379,7 @@
               }
             ],
             "features": {
-              "websites": 2,
+              "website": 2,
               "storage": 50,
               "ssl": true,
               "bandwidth": 100,
@@ -42410,7 +42410,7 @@
               }
             ],
             "features": {
-              "websites": 3,
+              "website": 3,
               "storage": 75,
               "ssl": true,
               "bandwidth": 150,
@@ -42441,7 +42441,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "storage": 100,
               "ssl": true,
               "bandwidth": 300,
@@ -42503,7 +42503,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 50,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
@@ -42572,7 +42572,7 @@
               }
             ],
             "features": {
-              "websites": 3,
+              "website": 3,
               "storage": 150,
               "ram": 4,
               "cpu_core": 2,
@@ -42641,7 +42641,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": true,
               "storage_type": "NVMe SSD",
               "ram": 4,
@@ -42722,7 +42722,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 20,
               "storage_type": "NVMe SSD",
               "bandwidth": 200,
@@ -42789,7 +42789,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "storage": 25,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
@@ -42858,7 +42858,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "storage": 50,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
@@ -42927,7 +42927,7 @@
               }
             ],
             "features": {
-              "websites": 20,
+              "website": 20,
               "storage": 100,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
@@ -42994,7 +42994,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 4,
               "storage_type": "NVMe",
               "cpu_core": 1,
@@ -43058,7 +43058,7 @@
               }
             ],
             "features": {
-              "websites": 3,
+              "website": 3,
               "storage": 10,
               "storage_type": "NVMe",
               "cpu_core": 2,
@@ -43122,7 +43122,7 @@
               }
             ],
             "features": {
-              "websites": 25,
+              "website": 25,
               "storage": 50,
               "storage_type": "NVMe",
               "cpu_core": 3,
@@ -43192,7 +43192,7 @@
               }
             ],
             "features": {
-              "websites": 120,
+              "website": 120,
               "storage": 200,
               "storage_type": "NVMe",
               "cpu_core": 4,
@@ -43256,7 +43256,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 300,
               "storage_type": "NVMe",
               "cpu_core": 8,
@@ -43339,7 +43339,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -43456,7 +43456,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 25,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -43577,7 +43577,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "storage": 50,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -43699,7 +43699,7 @@
               }
             ],
             "features": {
-              "websites": 25,
+              "website": 25,
               "storage": 75,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -43744,7 +43744,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -43784,7 +43784,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 20,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -43824,7 +43824,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": true,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -43913,7 +43913,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 1,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -43995,7 +43995,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -44077,7 +44077,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "storage": 50,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -44161,7 +44161,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": true,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -44226,7 +44226,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 25,
               "storage_type": "NVMe",
               "cpu_core": 1,
@@ -44288,7 +44288,7 @@
               }
             ],
             "features": {
-              "websites": 15,
+              "website": 15,
               "storage": 50,
               "storage_type": "NVMe",
               "cpu_core": 2,
@@ -44350,7 +44350,7 @@
               }
             ],
             "features": {
-              "websites": 60,
+              "website": 60,
               "storage": 120,
               "storage_type": "NVMe",
               "cpu_core": 3,
@@ -44424,7 +44424,7 @@
               }
             ],
             "features": {
-              "websites": 120,
+              "website": 120,
               "storage": 200,
               "storage_type": "NVMe",
               "cpu_core": 4,
@@ -44503,7 +44503,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 15,
               "ssl": true,
               "cpu_core": 2,
@@ -44567,7 +44567,7 @@
               }
             ],
             "features": {
-              "websites": 2,
+              "website": 2,
               "storage": 30,
               "ssl": true,
               "cpu_core": 2,
@@ -44631,7 +44631,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "storage": 50,
               "ssl": true,
               "cpu_core": 4,
@@ -44695,7 +44695,7 @@
               }
             ],
             "features": {
-              "websites": 50,
+              "website": 50,
               "storage": 100,
               "ssl": true,
               "cpu_core": 4,
@@ -45282,7 +45282,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 2,
               "bandwidth": true,
               "ssl": "Free Let's Encrypt SSL",
@@ -45342,7 +45342,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "storage": 10,
               "bandwidth": true,
               "ssl": "Free Let's Encrypt SSL",
@@ -45402,7 +45402,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 20,
               "bandwidth": true,
               "ssl": "Free Let's Encrypt SSL",
@@ -45465,7 +45465,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "free_domain": true,
               "free_domain_duration": "1 year",
@@ -45507,7 +45507,7 @@
               }
             ],
             "features": {
-              "websites": 25,
+              "website": 25,
               "storage": 50,
               "free_domain": true,
               "free_domain_duration": "1 year",
@@ -45549,7 +45549,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 75,
               "free_domain": true,
               "free_domain_duration": "1 year",
@@ -45595,7 +45595,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 100,
               "free_domain": true,
               "free_domain_duration": "1 year",
@@ -45666,7 +45666,7 @@
               }
             ],
             "features": {
-              "websites": 3,
+              "website": 3,
               "ram": 1,
               "cpu_core": 2,
               "bandwidth": 20,
@@ -45726,7 +45726,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "ram": 1,
               "storage": 120,
               "cpu_core": 3,
@@ -45786,7 +45786,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "ram": 2,
               "storage": true,
               "cpu_core": 4,
@@ -45865,7 +45865,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 5,
               "storage_type": "NVMe SSD",
               "web_server": "LiteSpeed",
@@ -45937,7 +45937,7 @@
               }
             ],
             "features": {
-              "websites": 3,
+              "website": 3,
               "storage": 10,
               "storage_type": "NVMe SSD",
               "web_server": "LiteSpeed",
@@ -46009,7 +46009,7 @@
               }
             ],
             "features": {
-              "websites": 25,
+              "website": 25,
               "storage": 50,
               "storage_type": "NVMe SSD",
               "web_server": "LiteSpeed",
@@ -46081,7 +46081,7 @@
               }
             ],
             "features": {
-              "websites": 50,
+              "website": 50,
               "storage": 100,
               "storage_type": "NVMe SSD",
               "web_server": "LiteSpeed",
@@ -46158,7 +46158,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "web_space_gb": 15,
               "monthly_visitors": true,
               "free_domain_registration": true,
@@ -46231,7 +46231,7 @@
               }
             ],
             "features": {
-              "websites": 2,
+              "website": 2,
               "web_space_gb": 30,
               "monthly_visitors": true,
               "free_domain_registration": true,
@@ -46304,7 +46304,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "web_space_gb": 50,
               "monthly_visitors": true,
               "free_domain_registration": true,
@@ -46377,7 +46377,7 @@
               }
             ],
             "features": {
-              "websites": 100,
+              "website": 100,
               "web_space_gb": 100,
               "monthly_visitors": true,
               "free_domain_registration": true,
@@ -46449,7 +46449,7 @@
             "features": {
               "storage": 10,
               "storage_type": "SSD",
-              "websites": 5,
+              "website": 5,
               "ram": 2
             }
           },
@@ -46511,7 +46511,7 @@
             "features": {
               "storage": 20,
               "storage_type": "SSD",
-              "websites": 20,
+              "website": 20,
               "ram": 2.5
             }
           },
@@ -46573,7 +46573,7 @@
             "features": {
               "storage": 30,
               "storage_type": "SSD",
-              "websites": 40,
+              "website": 40,
               "ram": 3
             }
           },
@@ -46635,7 +46635,7 @@
             "features": {
               "storage": 50,
               "storage_type": "SSD",
-              "websites": true,
+              "website": true,
               "ram": 4
             }
           }
@@ -47150,7 +47150,7 @@
                 "cPanel",
                 "DirectAdmin"
               ],
-              "unlimited_websites": true,
+              "unlimited_website": true,
               "unlimited_email_accounts": true,
               "dedicated_resources": true,
               "free_ssl": true
@@ -47217,7 +47217,7 @@
                 "cPanel",
                 "DirectAdmin"
               ],
-              "unlimited_websites": true,
+              "unlimited_website": true,
               "unlimited_email_accounts": true,
               "dedicated_resources": true,
               "free_ssl": true
@@ -47284,7 +47284,7 @@
                 "cPanel",
                 "DirectAdmin"
               ],
-              "unlimited_websites": true,
+              "unlimited_website": true,
               "unlimited_email_accounts": true,
               "dedicated_resources": true,
               "free_ssl": true
@@ -47347,7 +47347,7 @@
               "bandwidth": true,
               "cpanel": "Plesk",
               "security_updates": true,
-              "unlimited_websites": true,
+              "unlimited_website": true,
               "unlimited_email_accounts": true,
               "backup": true,
               "free_ssl": true
@@ -47410,7 +47410,7 @@
               "bandwidth": true,
               "cpanel": "Plesk",
               "security_updates": true,
-              "unlimited_websites": true,
+              "unlimited_website": true,
               "unlimited_email_accounts": true,
               "backup": true,
               "free_ssl": true
@@ -47473,7 +47473,7 @@
               "bandwidth": true,
               "cpanel": "Plesk",
               "security_updates": true,
-              "unlimited_websites": true,
+              "unlimited_website": true,
               "unlimited_email_accounts": true,
               "backup": true,
               "free_ssl": true
@@ -48865,7 +48865,7 @@
               "bandwidth": 3000,
               "unmetered_inbound_bandwidth": true,
               "dedicated_ip": true,
-              "cpanel_available": true,
+              "cpanel": true,
               "control_panel_included": false
             }
           },
@@ -48908,7 +48908,7 @@
               "bandwidth": 5000,
               "unmetered_inbound_bandwidth": true,
               "dedicated_ip": true,
-              "cpanel_available": true,
+              "cpanel": true,
               "control_panel_included": false
             }
           },
@@ -48951,7 +48951,7 @@
               "bandwidth": 7000,
               "unmetered_inbound_bandwidth": true,
               "dedicated_ip": true,
-              "cpanel_available": true,
+              "cpanel": true,
               "control_panel_included": false
             }
           }
@@ -50267,7 +50267,7 @@
               "ram": 2.5,
               "storage": 15,
               "storage_type": "NVMe",
-              "monthly_traffic": 1000
+              "monthly_monthly_visit": 1000
             }
           },
           {
@@ -50332,7 +50332,7 @@
               "ram": 5,
               "storage": 35,
               "storage_type": "NVMe",
-              "monthly_traffic": 2000,
+              "monthly_monthly_visit": 2000,
               "free_trial_days": 3
             }
           },
@@ -50398,7 +50398,7 @@
               "ram": 10,
               "storage": 70,
               "storage_type": "NVMe",
-              "monthly_traffic": 4000,
+              "monthly_monthly_visit": 4000,
               "free_trial_days": 3
             }
           },
@@ -50464,7 +50464,7 @@
               "ram": 15,
               "storage": 100,
               "storage_type": "NVMe",
-              "monthly_traffic": 6000,
+              "monthly_monthly_visit": 6000,
               "free_trial_days": 3
             }
           },
@@ -50530,7 +50530,7 @@
               "ram": 20,
               "storage": 140,
               "storage_type": "NVMe",
-              "monthly_traffic": 8000
+              "monthly_monthly_visit": 8000
             }
           },
           {
@@ -50595,7 +50595,7 @@
               "ram": 30,
               "storage": 210,
               "storage_type": "NVMe",
-              "monthly_traffic": 12000
+              "monthly_monthly_visit": 12000
             }
           },
           {
@@ -50660,7 +50660,7 @@
               "ram": 40,
               "storage": 280,
               "storage_type": "NVMe",
-              "monthly_traffic": 16000
+              "monthly_monthly_visit": 16000
             }
           },
           {
@@ -50725,7 +50725,7 @@
               "ram": 60,
               "storage": 420,
               "storage_type": "NVMe",
-              "monthly_traffic": 24000
+              "monthly_monthly_visit": 24000
             }
           }
         ]
@@ -50799,10 +50799,10 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 5,
               "bandwidth": 25,
-              "traffic": true,
+              "monthly_visit": true,
               "cpu_core": null,
               "ram": null,
               "security": true,
@@ -50876,10 +50876,10 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 10,
               "bandwidth": 50,
-              "traffic": true,
+              "monthly_visit": true,
               "cpu_core": null,
               "ram": null,
               "security": true,
@@ -50953,10 +50953,10 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 20,
               "bandwidth": 100,
-              "traffic": true,
+              "monthly_visit": true,
               "cpu_core": null,
               "ram": null,
               "security": true,
@@ -51030,10 +51030,10 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 40,
               "bandwidth": 300,
-              "traffic": true,
+              "monthly_visit": true,
               "cpu_core": null,
               "ram": null,
               "security": true,
@@ -51279,7 +51279,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 15,
               "storage_unit": "GB",
               "storage_type": "NVMe SSD",
@@ -51339,7 +51339,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 30,
               "storage_unit": "GB",
               "storage_type": "NVMe SSD",
@@ -51399,7 +51399,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 40,
               "storage_unit": "GB",
               "storage_type": "NVMe SSD",
@@ -51488,7 +51488,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "SSD",
               "ram": 1,
@@ -51570,7 +51570,7 @@
               }
             ],
             "features": {
-              "websites": 3,
+              "website": 3,
               "storage": 20,
               "storage_type": "SSD",
               "ram": 2,
@@ -51653,7 +51653,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 50,
               "storage_type": "NVMe",
               "ram": 3,
@@ -51736,7 +51736,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 100,
               "storage_type": "NVMe",
               "ram": 4,
@@ -51793,7 +51793,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 20,
               "storage_type": "NVMe",
               "monthly_visits": 25000,
@@ -51840,7 +51840,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 35,
               "storage_type": "NVMe",
               "monthly_visits": 50000,
@@ -51887,7 +51887,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 50,
               "storage_type": "NVMe",
               "monthly_visits": 100000,
@@ -51947,7 +51947,7 @@
             ],
             "type": "wordpress",
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe SSD",
               "bandwidth": 20,
@@ -52000,7 +52000,7 @@
             ],
             "type": "wordpress",
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 20,
               "storage_type": "NVMe SSD",
               "bandwidth": 35,
@@ -52053,7 +52053,7 @@
             ],
             "type": "wordpress",
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 30,
               "storage_type": "NVMe SSD",
               "bandwidth": 65,
@@ -52106,7 +52106,7 @@
             ],
             "type": "wordpress",
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 40,
               "storage_type": "NVMe SSD",
               "bandwidth": 95,
@@ -52188,7 +52188,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 30,
               "storage_type": "NVMe SSD",
               "bandwidth": 100,
@@ -52265,7 +52265,7 @@
               }
             ],
             "features": {
-              "websites": 3,
+              "website": 3,
               "storage": 80,
               "storage_type": "NVMe SSD",
               "bandwidth": 400,
@@ -52342,7 +52342,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "storage": 200,
               "storage_type": "NVMe SSD",
               "bandwidth": 800,
@@ -52419,7 +52419,7 @@
               }
             ],
             "features": {
-              "websites": 20,
+              "website": 20,
               "storage": 400,
               "storage_type": "NVMe SSD",
               "bandwidth": 1500,
@@ -52496,7 +52496,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 25,
               "cpu_core": 1,
               "website_staging": false,
@@ -52571,7 +52571,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "storage": 100,
               "cpu_core": 2,
               "website_staging": true,
@@ -52646,7 +52646,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 200,
               "cpu_core": 4,
               "website_staging": true,
@@ -52721,7 +52721,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": true,
               "cpu_core": 8,
               "website_staging": true,
@@ -52796,7 +52796,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 30,
               "free_domain_registration_or_transfer": true,
               "ssl": "Standard SSL",
@@ -52867,7 +52867,7 @@
               }
             ],
             "features": {
-              "websites": 25,
+              "website": 25,
               "monthly_visits": 40000,
               "storage": 25,
               "storage_type": "NVMe SSD",
@@ -52943,7 +52943,7 @@
               }
             ],
             "features": {
-              "websites": 50,
+              "website": 50,
               "monthly_visits": 200000,
               "storage": 50,
               "storage_type": "NVMe SSD",
@@ -53019,7 +53019,7 @@
               }
             ],
             "features": {
-              "websites": 100,
+              "website": 100,
               "monthly_visits": 400000,
               "storage": 100,
               "storage_type": "NVMe SSD",
@@ -53095,7 +53095,7 @@
               }
             ],
             "features": {
-              "websites": 25,
+              "website": 25,
               "monthly_visits": 40000,
               "storage": 25,
               "storage_type": "NVMe SSD",
@@ -53171,7 +53171,7 @@
               }
             ],
             "features": {
-              "websites": 50,
+              "website": 50,
               "monthly_visits": 200000,
               "storage": 50,
               "storage_type": "NVMe SSD",
@@ -53247,7 +53247,7 @@
               }
             ],
             "features": {
-              "websites": 100,
+              "website": 100,
               "monthly_visits": 400000,
               "storage": 100,
               "storage_type": "NVMe SSD",
@@ -53336,7 +53336,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 50,
               "storage_type": "SSD",
               "cpanel": "cPanel",
@@ -53417,7 +53417,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 100,
               "storage_type": "SSD",
               "cpanel": "cPanel",
@@ -53498,7 +53498,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": true,
               "storage_type": "SSD",
               "cpanel": "cPanel",
@@ -53570,7 +53570,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 30,
               "storage_type": "NVMe SSD",
               "ram": 1,
@@ -53640,7 +53640,7 @@
               }
             ],
             "features": {
-              "websites": 100,
+              "website": 100,
               "storage": 50,
               "storage_type": "NVMe SSD",
               "ram": 2,
@@ -53710,7 +53710,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 100,
               "storage_type": "NVMe SSD",
               "ram": 2,
@@ -53966,7 +53966,7 @@
               "ram": true,
               "storage": 10,
               "storage_type": "NVMe SSD",
-              "websites": 1,
+              "website": 1,
               "cpanel": [
                 "SPanel",
                 "cPanel"
@@ -54015,7 +54015,7 @@
               "ram": true,
               "storage": 50,
               "storage_type": "NVMe SSD",
-              "websites": true,
+              "website": true,
               "cpanel": [
                 "SPanel",
                 "cPanel"
@@ -54065,7 +54065,7 @@
               "ram": true,
               "storage": 100,
               "storage_type": "NVMe SSD",
-              "websites": true,
+              "website": true,
               "cpanel": [
                 "SPanel",
                 "cPanel"
@@ -54124,7 +54124,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 25,
               "storage_unit": "GB",
               "storage_type": "SSD",
@@ -54187,7 +54187,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 50,
               "storage_unit": "GB",
               "storage_type": "SSD",
@@ -54250,7 +54250,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 75,
               "storage_unit": "GB",
               "storage_type": "SSD",
@@ -54322,7 +54322,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "GB Premium Google SSD",
               "bandwidth": true,
@@ -54382,7 +54382,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 50,
               "storage_type": "GB Premium Google SSD",
               "bandwidth": true,
@@ -54442,7 +54442,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 100,
               "storage_type": "GB Premium Google SSD",
               "bandwidth": true,
@@ -54504,7 +54504,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "storage": 25,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -54559,7 +54559,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 50,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -54614,7 +54614,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 100,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -54975,7 +54975,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "monthly_visits": 10000,
               "cpu_core": 1,
               "ram": 1,
@@ -55019,7 +55019,7 @@
               }
             ],
             "features": {
-              "websites": 7,
+              "website": 7,
               "monthly_visits": 25000,
               "cpu_core": 2,
               "ram": 2,
@@ -55071,7 +55071,7 @@
               }
             ],
             "features": {
-              "websites": 50,
+              "website": 50,
               "monthly_visits": 50000,
               "cpu_core": 3,
               "ram": 3,
@@ -55125,7 +55125,7 @@
               }
             ],
             "features": {
-              "websites": 100,
+              "website": 100,
               "monthly_visits": 100000,
               "cpu_core": 4,
               "ram": 4,
@@ -55184,7 +55184,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "cpu_core": 2,
               "ram": 4,
               "storage": 50,
@@ -55242,7 +55242,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "cpu_core": 4,
               "ram": 4,
               "storage": 100,
@@ -55300,7 +55300,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "cpu_core": 6,
               "ram": 6,
               "storage": 150,
@@ -55387,7 +55387,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe",
               "ram": 1,
@@ -55477,7 +55477,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 30,
               "storage_type": "NVMe",
               "ram": 1,
@@ -55567,7 +55567,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 50,
               "storage_type": "NVMe",
               "ram": 2,
@@ -55630,7 +55630,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "monthly_visits": 20000,
               "storage": 5,
               "storage_type": "NVMe SSD",
@@ -55671,7 +55671,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "monthly_visits": 50000,
               "storage": 10,
               "storage_type": "NVMe SSD",
@@ -55714,7 +55714,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "monthly_visits": 50000,
               "storage": 50,
               "storage_type": "NVMe SSD",
@@ -55759,7 +55759,7 @@
             ],
             "introductory_price_gbp": 1,
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_unit": "GB",
               "bandwidth": 50,
@@ -55799,7 +55799,7 @@
             ],
             "introductory_price_gbp": 1,
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_unit": "GB",
               "bandwidth": 100,
@@ -55839,7 +55839,7 @@
             ],
             "introductory_price_gbp": 1,
             "features": {
-              "websites": 3,
+              "website": 3,
               "storage": 20,
               "storage_unit": "GB",
               "bandwidth": 200,
@@ -55879,7 +55879,7 @@
             ],
             "introductory_price_gbp": 1,
             "features": {
-              "websites": 10,
+              "website": 10,
               "storage": 40,
               "storage_unit": "GB",
               "bandwidth": 300,
@@ -55919,7 +55919,7 @@
             ],
             "introductory_price_gbp": 1,
             "features": {
-              "websites": 25,
+              "website": 25,
               "storage": 50,
               "storage_unit": "GB",
               "bandwidth": 500,
@@ -55959,7 +55959,7 @@
             ],
             "introductory_price_gbp": 1,
             "features": {
-              "websites": 50,
+              "website": 50,
               "storage": 100,
               "storage_unit": "GB",
               "bandwidth": 1000,
@@ -56146,7 +56146,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 5,
               "storage_type": "NVMe",
               "ram": 1,
@@ -56205,7 +56205,7 @@
               }
             ],
             "features": {
-              "websites": 2,
+              "website": 2,
               "storage": 10,
               "storage_type": "NVMe",
               "ram": 2,
@@ -56264,7 +56264,7 @@
               }
             ],
             "features": {
-              "websites": 4,
+              "website": 4,
               "storage": 25,
               "storage_type": "NVMe",
               "ram": 3,
@@ -56324,7 +56324,7 @@
               }
             ],
             "features": {
-              "websites": 6,
+              "website": 6,
               "storage": 50,
               "storage_type": "NVMe",
               "ram": 4,
@@ -56365,7 +56365,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -56401,7 +56401,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 25,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -56438,7 +56438,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "storage": 50,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -56480,7 +56480,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 25,
               "ssl": true,
               "backup": true,
@@ -56512,7 +56512,7 @@
               }
             ],
             "features": {
-              "websites": 2,
+              "website": 2,
               "storage": 50,
               "ssl": true,
               "backup": true,
@@ -56544,7 +56544,7 @@
               }
             ],
             "features": {
-              "websites": 3,
+              "website": 3,
               "storage": 100,
               "ssl": true,
               "backup": true,
@@ -56607,7 +56607,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
               "cpanel": "cPanel",
@@ -56675,7 +56675,7 @@
               }
             ],
             "features": {
-              "websites": null,
+              "website": null,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
               "cpanel": "cPanel",
@@ -56743,7 +56743,7 @@
               }
             ],
             "features": {
-              "websites": null,
+              "website": null,
               "storage_type": "NVMe SSD",
               "bandwidth": true,
               "cpanel": "cPanel",
@@ -56822,7 +56822,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe SSD",
               "cpu_core": 1,
@@ -56890,7 +56890,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "storage": 25,
               "storage_type": "NVMe SSD",
               "cpu_core": 1,
@@ -56958,7 +56958,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "storage": 50,
               "storage_type": "NVMe SSD",
               "cpu_core": 1,
@@ -57026,7 +57026,7 @@
               }
             ],
             "features": {
-              "websites": 25,
+              "website": 25,
               "storage": 75,
               "storage_type": "NVMe SSD",
               "cpu_core": 2,
@@ -57091,7 +57091,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe",
               "cpu_core": 2,
@@ -57154,7 +57154,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "storage": 100,
               "storage_type": "NVMe",
               "cpu_core": 4,
@@ -57223,7 +57223,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 250,
               "storage_type": "NVMe",
               "cpu_core": 8,
@@ -57265,7 +57265,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "monthly_visitors": 50000,
               "storage": 20,
               "waf": true,
@@ -57299,7 +57299,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "monthly_visitors": 50000,
               "storage": 40,
               "waf": true,
@@ -57333,7 +57333,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "monthly_visitors": 250000,
               "storage": 40,
               "waf": true,
@@ -57367,7 +57367,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "monthly_visitors": 250000,
               "storage": 80,
               "waf": true,
@@ -57401,7 +57401,7 @@
               }
             ],
             "features": {
-              "websites": 25,
+              "website": 25,
               "monthly_visitors": 625000,
               "storage": 100,
               "waf": true,
@@ -57435,7 +57435,7 @@
               }
             ],
             "features": {
-              "websites": 25,
+              "website": 25,
               "monthly_visitors": 625000,
               "storage": 200,
               "waf": true,
@@ -57469,7 +57469,7 @@
               }
             ],
             "features": {
-              "websites": 50,
+              "website": 50,
               "monthly_visitors": 1250000,
               "storage": 200,
               "waf": true,
@@ -57503,7 +57503,7 @@
               }
             ],
             "features": {
-              "websites": 50,
+              "website": 50,
               "monthly_visitors": 1250000,
               "storage": 400,
               "waf": true,
@@ -57537,7 +57537,7 @@
               }
             ],
             "features": {
-              "websites": 100,
+              "website": 100,
               "monthly_visitors": 2500000,
               "storage": 400,
               "waf": true,
@@ -57571,7 +57571,7 @@
               }
             ],
             "features": {
-              "websites": 100,
+              "website": 100,
               "monthly_visitors": 2500000,
               "storage": 800,
               "waf": true,
@@ -57605,7 +57605,7 @@
               }
             ],
             "features": {
-              "websites": 250,
+              "website": 250,
               "monthly_visitors": 6250000,
               "storage": 1000,
               "waf": true,
@@ -57639,7 +57639,7 @@
               }
             ],
             "features": {
-              "websites": 250,
+              "website": 250,
               "monthly_visitors": 6250000,
               "storage": 2000,
               "waf": true,
@@ -57673,7 +57673,7 @@
               }
             ],
             "features": {
-              "websites": 500,
+              "website": 500,
               "monthly_visitors": 12500000,
               "storage": 2000,
               "waf": true,
@@ -57707,7 +57707,7 @@
               }
             ],
             "features": {
-              "websites": 500,
+              "website": 500,
               "monthly_visitors": 12500000,
               "storage": 4000,
               "waf": true,
@@ -57828,7 +57828,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe",
               "storage_upgrades": true,
@@ -57945,7 +57945,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 20,
               "storage_type": "NVMe",
               "storage_upgrades": true,
@@ -58063,7 +58063,7 @@
               }
             ],
             "features": {
-              "websites": 3,
+              "website": 3,
               "storage": 30,
               "storage_type": "NVMe",
               "storage_upgrades": true,
@@ -58105,7 +58105,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "estimated_monthly_visitors": 75000,
               "bandwidth": 15,
               "storage": 15,
@@ -58143,7 +58143,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "estimated_monthly_visitors": 125000,
               "bandwidth": 25,
               "storage": 25,
@@ -58181,7 +58181,7 @@
               }
             ],
             "features": {
-              "websites": 2,
+              "website": 2,
               "estimated_monthly_visitors": 200000,
               "bandwidth": 40,
               "storage": 30,
@@ -58219,7 +58219,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "estimated_monthly_visitors": 350000,
               "bandwidth": 65,
               "storage": 40,
@@ -58257,7 +58257,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "estimated_monthly_visitors": 650000,
               "bandwidth": 125,
               "storage": 50,
@@ -58295,7 +58295,7 @@
               }
             ],
             "features": {
-              "websites": 20,
+              "website": 20,
               "estimated_monthly_visitors": 1500000,
               "bandwidth": 275,
               "storage": 60,
@@ -58338,7 +58338,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -58379,7 +58379,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 20,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -58420,7 +58420,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": true,
               "storage_type": "SSD",
               "bandwidth": true,
@@ -58510,7 +58510,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 1,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -58591,7 +58591,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -58672,7 +58672,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "storage": 50,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -58755,7 +58755,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": true,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -58819,7 +58819,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 25,
               "storage_type": "NVMe",
               "cpu_core": 1,
@@ -58881,7 +58881,7 @@
               }
             ],
             "features": {
-              "websites": 15,
+              "website": 15,
               "storage": 50,
               "storage_type": "NVMe",
               "cpu_core": 2,
@@ -58943,7 +58943,7 @@
               }
             ],
             "features": {
-              "websites": 60,
+              "website": 60,
               "storage": 120,
               "storage_type": "NVMe",
               "cpu_core": 3,
@@ -59017,7 +59017,7 @@
               }
             ],
             "features": {
-              "websites": 120,
+              "website": 120,
               "storage": 200,
               "storage_type": "NVMe",
               "cpu_core": 4,
@@ -59096,7 +59096,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 5,
               "bandwidth": 25,
               "unlimited_php_workers": true,
@@ -59161,7 +59161,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "bandwidth": 50,
               "unlimited_php_workers": true,
@@ -59226,7 +59226,7 @@
               }
             ],
             "features": {
-              "websites": 3,
+              "website": 3,
               "storage": 20,
               "bandwidth": 100,
               "unlimited_php_workers": true,
@@ -59291,7 +59291,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "storage": 40,
               "bandwidth": 300,
               "unlimited_php_workers": true,
@@ -59369,7 +59369,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 1,
               "ram": 1,
               "bandwidth": true,
@@ -59443,7 +59443,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 100,
               "ram": 1,
               "bandwidth": true,
@@ -59517,7 +59517,7 @@
               }
             ],
             "features": {
-              "websites": 6,
+              "website": 6,
               "storage": 200,
               "ram": 2,
               "bandwidth": true,
@@ -59591,7 +59591,7 @@
               }
             ],
             "features": {
-              "websites": 15,
+              "website": 15,
               "storage": true,
               "ram": 4,
               "bandwidth": true,
@@ -59644,7 +59644,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -59692,7 +59692,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "storage": 20,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -59740,7 +59740,7 @@
               }
             ],
             "features": {
-              "websites": 20,
+              "website": 20,
               "storage": 40,
               "storage_type": "NVMe",
               "bandwidth": true,
@@ -59788,7 +59788,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe",
               "free_domain_first_year": true,
@@ -59828,7 +59828,7 @@
               }
             ],
             "features": {
-              "websites": 25,
+              "website": 25,
               "storage": 50,
               "storage_type": "NVMe",
               "free_domain_first_year": true,
@@ -59868,7 +59868,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 75,
               "storage_type": "NVMe",
               "free_domain_first_year": true,
@@ -59908,7 +59908,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 100,
               "storage_type": "NVMe",
               "cpu_core": 5,
@@ -59987,7 +59987,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 5,
               "storage_type": "NVMe",
               "bandwidth": 25,
@@ -60058,7 +60058,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 5,
               "storage_type": "NVMe",
               "bandwidth": 25,
@@ -60129,7 +60129,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe",
               "bandwidth": 50,
@@ -60213,7 +60213,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 10,
               "storage_type": "NVMe SSD",
               "ram": 2,
@@ -60286,7 +60286,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "storage": 25,
               "storage_type": "NVMe SSD",
               "ram": 2,
@@ -60359,7 +60359,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "storage": 50,
               "storage_type": "NVMe SSD",
               "ram": 4,
@@ -60432,7 +60432,7 @@
               }
             ],
             "features": {
-              "websites": 15,
+              "website": 15,
               "storage": 100,
               "storage_type": "NVMe SSD",
               "ram": 4,
@@ -60462,7 +60462,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 30,
               "storage_type": "NVMe SSD",
               "storage_includes": [
@@ -60494,7 +60494,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 35,
               "storage_type": "NVMe SSD",
               "storage_includes": [
@@ -60526,7 +60526,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 45,
               "storage_type": "NVMe SSD",
               "storage_includes": [
@@ -60559,7 +60559,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "storage": 55,
               "storage_type": "NVMe SSD",
               "storage_includes": [
@@ -60645,7 +60645,7 @@
               }
             ],
             "features": {
-              "websites": 1,
+              "website": 1,
               "web_space_gb": 15,
               "monthly_visitors": true,
               "free_domain_registration": true,
@@ -60718,7 +60718,7 @@
               }
             ],
             "features": {
-              "websites": 2,
+              "website": 2,
               "web_space_gb": 30,
               "monthly_visitors": true,
               "free_domain_registration": true,
@@ -60791,7 +60791,7 @@
               }
             ],
             "features": {
-              "websites": 10,
+              "website": 10,
               "web_space_gb": 50,
               "monthly_visitors": true,
               "free_domain_registration": true,
@@ -60864,7 +60864,7 @@
               }
             ],
             "features": {
-              "websites": 100,
+              "website": 100,
               "web_space_gb": 100,
               "monthly_visitors": true,
               "free_domain_registration": true,
@@ -60935,7 +60935,7 @@
               }
             ],
             "features": {
-              "websites": 5,
+              "website": 5,
               "storage": 10,
               "ram": 2
             }
@@ -60997,7 +60997,7 @@
               }
             ],
             "features": {
-              "websites": 20,
+              "website": 20,
               "storage": 20,
               "ram": 2.5
             }
@@ -61059,7 +61059,7 @@
               }
             ],
             "features": {
-              "websites": 40,
+              "website": 40,
               "storage": 30,
               "ram": 3
             }
@@ -61121,7 +61121,7 @@
               }
             ],
             "features": {
-              "websites": true,
+              "website": true,
               "storage": 50,
               "ram": 4
             }

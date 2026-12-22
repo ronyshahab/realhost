@@ -2151,7 +2151,7 @@
             "website": true,
             "account": true,
             "cpanel": "DirectAdmin",
-            "weekly_backups": true,
+            "backup": 7, 
             "ssl": true
           }
         },
@@ -2177,7 +2177,7 @@
             "website": true,
             "account": true,
             "cpanel": "DirectAdmin",
-            "weekly_backups": true,
+            "backup": 7, 
             "ssl": true
           }
         },
@@ -2203,7 +2203,7 @@
             "website": true,
             "account": true,
             "cpanel": "DirectAdmin",
-            "weekly_backups": true,
+            "backup": 7, 
             "ssl": true
           }
         },
@@ -2229,7 +2229,7 @@
             "website": true,
             "account": true,
             "cpanel": "DirectAdmin",
-            "weekly_backups": true,
+            "backup": 7, 
             "ssl": true
           }
         },
@@ -2255,7 +2255,7 @@
             "website": true,
             "account": true,
             "cpanel": "DirectAdmin",
-            "weekly_backups": true,
+            "backup": 7, 
             "ssl": true
           }
         },
@@ -2281,7 +2281,7 @@
             "website": true,
             "account": 20,
             "cpanel": "cPanel",
-            "weekly_backups": true,
+            "backup": 7, 
             "ssl": true
           }
         },
@@ -2307,7 +2307,7 @@
             "website": true,
             "account": 30,
             "cpanel": "cPanel",
-            "weekly_backups": true,
+            "backup": 7, 
             "ssl": true
           }
         },
@@ -2333,7 +2333,7 @@
             "website": true,
             "account": 40,
             "cpanel": "cPanel",
-            "weekly_backups": true,
+            "backup": 7, 
             "ssl": true
           }
         },
@@ -2359,7 +2359,7 @@
             "website": true,
             "account": 50,
             "cpanel": "cPanel",
-            "weekly_backups": true,
+            "backup": 7, 
             "ssl": true
           }
         },
@@ -2385,7 +2385,7 @@
             "website": true,
             "account": 60,
             "cpanel": "cPanel",
-            "weekly_backups": true,
+            "backup": 7, 
             "ssl": true
           }
         }
@@ -4072,7 +4072,6 @@
           ],
           "features": {
             "reseller_type": "Linux",
-            "cpanel": "cPanel",
             "reseller_cpanel": "WHM",
             "whm": true,
             "cpanel": true,
@@ -4164,7 +4163,6 @@
           ],
           "features": {
             "reseller_type": "Linux",
-            "cpanel": "cPanel",
             "reseller_cpanel": "WHM",
             "whm": true,
             "cpanel": true,
@@ -4256,7 +4254,6 @@
           ],
           "features": {
             "reseller_type": "Linux",
-            "cpanel": "cPanel",
             "reseller_cpanel": "WHM",
             "whm": true,
             "cpanel": true,
@@ -4887,7 +4884,7 @@
             "daily_malware_scan": true,
             "backup": true,
             "free_backup_restore": true,
-            "security_updates": true,
+            "security": true,
             "white_label": true
           }
         },
@@ -4960,7 +4957,7 @@
             "daily_malware_scan": true,
             "backup": true,
             "free_backup_restore": true,
-            "security_updates": true,
+            "security": true,
             "white_label": true
           }
         },
@@ -5033,7 +5030,7 @@
             "daily_malware_scan": true,
             "backup": true,
             "free_backup_restore": true,
-            "security_updates": true,
+            "security": true,
             "white_label": true
           }
         },
@@ -5106,7 +5103,7 @@
             "daily_malware_scan": true,
             "backup": true,
             "free_backup_restore": true,
-            "security_updates": true,
+            "security": true,
             "white_label": true
           }
         }

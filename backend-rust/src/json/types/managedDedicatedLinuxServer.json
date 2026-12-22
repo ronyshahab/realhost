@@ -594,7 +594,7 @@
             "ram": 64,
             "ram_type": "DDR5 ECC",
             "storage": 2000,
-            "traffic": true,
+            "monthly_visit": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
             "cpanel": "Plesk included or optional"
@@ -624,7 +624,7 @@
             "ram": 128,
             "ram_type": "DDR5 ECC",
             "storage": 2000,
-            "traffic": true,
+            "monthly_visit": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
             "cpanel": "Plesk included or optional"
@@ -655,7 +655,7 @@
             "ram_type": "DDR4 ECC",
             "storage": 2000,
             "storage_options": "2x1TB or 2x2TB NVMe SSD",
-            "traffic": true,
+            "monthly_visit": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
             "cpanel": "Plesk included or optional"
@@ -685,7 +685,7 @@
             "ram": 128,
             "ram_type": "DDR4 ECC",
             "storage": 4000,
-            "traffic": true,
+            "monthly_visit": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
             "cpanel": "Plesk included or optional"
@@ -715,7 +715,7 @@
             "ram": 256,
             "ram_type": "DDR4 ECC",
             "storage": 4000,
-            "traffic": true,
+            "monthly_visit": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
             "cpanel": "Plesk included or optional"
@@ -745,7 +745,7 @@
             "ram": 64,
             "ram_type": "DDR4 ECC",
             "storage": 2000,
-            "traffic": true,
+            "monthly_visit": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
             "cpanel": "Plesk included or optional"
@@ -775,7 +775,7 @@
             "ram": 128,
             "ram_type": "DDR4 ECC",
             "storage": 2000,
-            "traffic": true,
+            "monthly_visit": true,
             "dedicated_ipv4": 1,
             "ipv6_subnet": "/64 configurable",
             "cpanel": "Plesk included or optional"

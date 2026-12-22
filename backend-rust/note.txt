@@ -188,3 +188,8 @@ monthly_visit
 
 
 priority cost tha but overkill product recommend hua
+
+
+
+
+fast priority main only retain the plans that fulfill the least requirements

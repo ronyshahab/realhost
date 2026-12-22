@@ -3801,7 +3801,7 @@
             "storage": 383,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
+            "website": true,
             "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
@@ -3846,7 +3846,7 @@
             "storage": 792,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
+            "website": true,
             "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
@@ -3892,7 +3892,7 @@
             "storage": 1700,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
+            "website": true,
             "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
@@ -3938,7 +3938,7 @@
             "storage": 3200,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
+            "website": true,
             "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
@@ -4911,7 +4911,7 @@
             "ram": 128,
             "ram_type": "DDR3",
             "storage": 960,
-            "monthly_traffic": 25000
+            "monthly_monthly_visit": 25000
           }
         },
         {
@@ -4975,7 +4975,7 @@
             "ram": 32,
             "ram_type": "DDR4",
             "storage": 960,
-            "monthly_traffic": 25000
+            "monthly_monthly_visit": 25000
           }
         },
         {
@@ -5039,7 +5039,7 @@
             "ram": 64,
             "ram_type": "DDR4",
             "storage": 960,
-            "monthly_traffic": 25000
+            "monthly_monthly_visit": 25000
           }
         },
         {
@@ -5103,7 +5103,7 @@
             "ram": 128,
             "ram_type": "DDR4",
             "storage": 960,
-            "monthly_traffic": 25000
+            "monthly_monthly_visit": 25000
           }
         },
         {
@@ -5167,7 +5167,7 @@
             "ram": 128,
             "ram_type": "DDR4",
             "storage": 1920,
-            "monthly_traffic": 25000
+            "monthly_monthly_visit": 25000
           }
         },
         {
@@ -5231,7 +5231,7 @@
             "ram": 64,
             "ram_type": "DDR4",
             "storage": 960,
-            "monthly_traffic": 5000
+            "monthly_monthly_visit": 5000
           }
         },
         {
@@ -5295,7 +5295,7 @@
             "ram": 256,
             "ram_type": "DDR4",
             "storage": 1920,
-            "monthly_traffic": 25000
+            "monthly_monthly_visit": 25000
           }
         },
         {
@@ -5359,7 +5359,7 @@
             "ram": 128,
             "ram_type": "DDR4",
             "storage": 1920,
-            "monthly_traffic": true
+            "monthly_monthly_visit": true
           }
         },
         {
@@ -5423,7 +5423,7 @@
             "ram": 128,
             "ram_type": "DDR3",
             "storage": 960,
-            "monthly_traffic": true
+            "monthly_monthly_visit": true
           }
         },
         {
@@ -5487,7 +5487,7 @@
             "ram": 128,
             "ram_type": "DDR4",
             "storage": 960,
-            "monthly_traffic": true
+            "monthly_monthly_visit": true
           }
         },
         {
@@ -5551,7 +5551,7 @@
             "ram": 32,
             "ram_type": "DDR4",
             "storage": 960,
-            "monthly_traffic": true
+            "monthly_monthly_visit": true
           }
         }
       ]

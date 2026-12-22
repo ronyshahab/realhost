@@ -60,7 +60,6 @@
             "bandwidth": 1000,
             "bandwidth_type": "GB/month",
             "dedicated_ip": 1,
-            "dedicated_ip": true,
             "access_level": "root",
             "money_back": 30,
             "backups": null,
@@ -129,7 +128,6 @@
             "bandwidth": 1000,
             "bandwidth_type": "GB/month",
             "dedicated_ip": 1,
-            "dedicated_ip": true,
             "access_level": "root",
             "money_back": 30,
             "backups": null,
@@ -202,7 +200,6 @@
             "bandwidth": 3000,
             "bandwidth_type": "GB/month",
             "dedicated_ip": 2,
-            "dedicated_ip": true,
             "access_level": "root_or_reseller",
             "money_back": 30,
             "backups": null,
@@ -274,7 +271,6 @@
             "bandwidth": 6000,
             "bandwidth_type": "GB/month",
             "dedicated_ip": 2,
-            "dedicated_ip": true,
             "access_level": "root_or_reseller",
             "money_back": 30,
             "cpanels": [
@@ -345,7 +341,6 @@
             "bandwidth": 10000,
             "bandwidth_type": "GB/month",
             "dedicated_ip": 2,
-            "dedicated_ip": true,
             "access_level": "root_or_reseller",
             "money_back": 30,
             "backups": null,
@@ -827,7 +822,6 @@
             "bandwidth": 4000,
             "dedicated_ip": 1,
             "ipv6_addresses": 1,
-            "dedicated_ip": true,
             "free_domain_years": 1,
             "moneyback": 30
           }
@@ -889,7 +883,6 @@
             "bandwidth": 8000,
             "dedicated_ip": 1,
             "ipv6_addresses": 1,
-            "dedicated_ip": true,
             "free_domain_years": 1,
             "moneyback": 30
           }
@@ -951,7 +944,6 @@
             "bandwidth": 16000,
             "dedicated_ip": 1,
             "ipv6_addresses": 1,
-            "dedicated_ip": true,
             "free_domain_years": 1,
             "moneyback": 30
           }
@@ -1013,7 +1005,6 @@
             "bandwidth": 32000,
             "dedicated_ip": 1,
             "ipv6_addresses": 1,
-            "dedicated_ip": true,
             "free_domain_years": 1,
             "moneyback": 30
           }
@@ -1526,18 +1517,17 @@
           "features": {
             "cpu_model": "AMD EPYC",
             "cpu_core": 2,
-            "cpu_core": 2,
             "ram": 4,
             "storage": 75,
             "storage_type": "NVMe SSD",
             "dedicated_storage": true,
             "bandwidth": true,
             "bandwidth_type": true,
-            "traffic_limit": null,
+            "monthly_visit_limit": null,
             "dedicated_ip": true,
             "ipv6": true,
-            "security_updates": "Customer-managed",
-            "unlimited_websites": false,
+            "security": false,
+            "unlimited_website": false,
             "free_domain": false,
             "free_ssl": null,
             "cpanel": "DreamHost panel"
@@ -1595,11 +1585,11 @@
             "dedicated_storage": true,
             "bandwidth": true,
             "bandwidth_type": true,
-            "traffic_limit": null,
+            "monthly_visit_limit": null,
             "dedicated_ip": true,
             "ipv6": true,
-            "security_updates": "Customer-managed",
-            "unlimited_websites": false,
+            "security": false,
+            "unlimited_website": false,
             "free_domain": false,
             "free_ssl": null,
             "cpanel": "DreamHost panel"
@@ -1657,11 +1647,11 @@
             "dedicated_storage": true,
             "bandwidth": true,
             "bandwidth_type": true,
-            "traffic_limit": null,
+            "monthly_visit_limit": null,
             "dedicated_ip": true,
             "ipv6": true,
-            "security_updates": "Customer-managed",
-            "unlimited_websites": false,
+            "security": false,
+            "unlimited_website": false,
             "free_domain": false,
             "free_ssl": null,
             "cpanel": "DreamHost panel"
@@ -1719,11 +1709,11 @@
             "dedicated_storage": true,
             "bandwidth": true,
             "bandwidth_type": true,
-            "traffic_limit": null,
+            "monthly_visit_limit": null,
             "dedicated_ip": true,
             "ipv6": true,
-            "security_updates": "Customer-managed",
-            "unlimited_websites": false,
+            "security": false,
+            "unlimited_website": false,
             "free_domain": false,
             "free_ssl": null,
             "cpanel": "DreamHost panel"
@@ -1789,7 +1779,7 @@
             "storage": 80,
             "storage_type": "NVMe SSD",
             "bandwidth": true,
-            "websites": true,
+            "website": true,
             "cpanel_whm_compatible": true,
             "cpanel_whm_included": false,
             "ssl": true
@@ -1850,7 +1840,7 @@
             "storage": 160,
             "storage_type": "NVMe SSD",
             "bandwidth": true,
-            "websites": true,
+            "website": true,
             "cpanel_whm_compatible": true,
             "cpanel_whm_included": false,
             "ssl": true
@@ -1911,7 +1901,7 @@
             "storage": 320,
             "storage_type": "NVMe SSD",
             "bandwidth": true,
-            "websites": true,
+            "website": true,
             "cpanel_whm_compatible": true,
             "cpanel_whm_included": false,
             "ssl": true
@@ -1972,7 +1962,7 @@
             "storage": 640,
             "storage_type": "NVMe SSD",
             "bandwidth": true,
-            "websites": true,
+            "website": true,
             "cpanel_whm_compatible": true,
             "cpanel_whm_included": false,
             "ssl": true
@@ -5575,7 +5565,7 @@
             "bandwidth": 3000,
             "unmetered_inbound_bandwidth": true,
             "dedicated_ip": true,
-            "cpanel_available": true,
+            "cpanel": true,
             "cpanel_included": false
           }
         },
@@ -5618,7 +5608,7 @@
             "bandwidth": 5000,
             "unmetered_inbound_bandwidth": true,
             "dedicated_ip": true,
-            "cpanel_available": true,
+            "cpanel": true,
             "cpanel_included": false
           }
         },
@@ -5661,7 +5651,7 @@
             "bandwidth": 7000,
             "unmetered_inbound_bandwidth": true,
             "dedicated_ip": true,
-            "cpanel_available": true,
+            "cpanel": true,
             "cpanel_included": false
           }
         }
@@ -6549,8 +6539,7 @@
             "storage": 80,
             "storage_type": "Storage type as displayed (NVMe mentioned elsewhere on page)",
             "bandwidth": true,
-            "weekly_backups": true,
-            "cpanel": "cPanel optional"
+"backup": 7,            "cpanel": "cPanel optional"
           }
         },
         {
@@ -6615,8 +6604,7 @@
             "ram": 8,
             "storage": 160,
             "bandwidth": true,
-            "weekly_backups": true,
-            "cpanel": "cPanel optional"
+"backup": 7,            "cpanel": "cPanel optional"
           }
         },
         {
@@ -6681,8 +6669,7 @@
             "ram": 16,
             "storage": 320,
             "bandwidth": true,
-            "weekly_backups": true,
-            "cpanel": "cPanel optional"
+"backup": 7,            "cpanel": "cPanel optional"
           }
         }
       ]
@@ -7073,7 +7060,7 @@
             "ram_type": "DDR4 ECC",
             "storage": 120,
             "storage_type": "NVMe on Ceph",
-            "monthly_traffic": 50000,
+            "monthly_monthly_visit": 50000,
             "dedicated_ips": 1,
             "ipv6_subnet": "/64 available on request"
           }
@@ -7100,7 +7087,7 @@
             "ram_type": "DDR4 ECC",
             "storage": 240,
             "storage_type": "NVMe on Ceph",
-            "monthly_traffic": 50000,
+            "monthly_monthly_visit": 50000,
             "dedicated_ips": 1,
             "ipv6_subnet": "/64 available on request"
           }
@@ -7127,7 +7114,7 @@
             "ram_type": "DDR4 ECC",
             "storage": 360,
             "storage_type": "NVMe on Ceph",
-            "monthly_traffic": 50000,
+            "monthly_monthly_visit": 50000,
             "dedicated_ips": 1,
             "ipv6_subnet": "/64 available on request"
           }
@@ -7154,7 +7141,7 @@
             "ram_type": "DDR4 ECC",
             "storage": 480,
             "storage_type": "NVMe on Ceph",
-            "monthly_traffic": 50000,
+            "monthly_monthly_visit": 50000,
             "dedicated_ips": 1,
             "ipv6_subnet": "/64 available on request"
           }
@@ -7181,7 +7168,7 @@
             "ram_type": "DDR4 ECC",
             "storage": 720,
             "storage_type": "NVMe on Ceph",
-            "monthly_traffic": 50000,
+            "monthly_monthly_visit": 50000,
             "dedicated_ips": 1,
             "ipv6_subnet": "/64 available on request"
           }
@@ -7208,7 +7195,7 @@
             "ram_type": "DDR4 ECC",
             "storage": 960,
             "storage_type": "NVMe on Ceph",
-            "monthly_traffic": 50000,
+            "monthly_monthly_visit": 50000,
             "dedicated_ips": 1,
             "ipv6_subnet": "/64 available on request"
           }
@@ -7541,7 +7528,7 @@
             "ram_type": "DDR4",
             "storage": 15,
             "storage_type": "NVMe",
-            "monthly_traffic": 1000
+            "monthly_monthly_visit": 1000
           }
         },
         {
@@ -7607,7 +7594,7 @@
             "ram_type": "DDR4",
             "storage": 15,
             "storage_type": "NVMe",
-            "monthly_traffic": 1000
+            "monthly_monthly_visit": 1000
           }
         },
         {
@@ -7673,7 +7660,7 @@
             "ram_type": "DDR4",
             "storage": 35,
             "storage_type": "NVMe",
-            "monthly_traffic": 2000
+            "monthly_monthly_visit": 2000
           }
         },
         {
@@ -7738,7 +7725,7 @@
             "ram": 5,
             "ram_type": "DDR4",
             "storage": "NVMe",
-            "monthly_traffic": 2000
+            "monthly_monthly_visit": 2000
           }
         },
         {
@@ -7804,7 +7791,7 @@
             "ram_type": "DDR4",
             "storage": 70,
             "storage_type": "NVMe",
-            "monthly_traffic": 4000
+            "monthly_monthly_visit": 4000
           }
         },
         {
@@ -7869,7 +7856,7 @@
             "ram": 10,
             "ram_type": "DDR4",
             "storage": "NVMe",
-            "monthly_traffic": 4000
+            "monthly_monthly_visit": 4000
           }
         },
         {
@@ -7935,7 +7922,7 @@
             "ram_type": "DDR4",
             "storage": 100,
             "storage_type": "NVMe",
-            "monthly_traffic": 6000
+            "monthly_monthly_visit": 6000
           }
         },
         {
@@ -8001,7 +7988,7 @@
             "ram_type": "DDR4",
             "storage": 100,
             "storage_type": "NVMe",
-            "monthly_traffic": 6000
+            "monthly_monthly_visit": 6000
           }
         },
         {
@@ -8067,7 +8054,7 @@
             "ram_type": "DDR4",
             "storage": 140,
             "storage_type": "NVMe",
-            "monthly_traffic": 8000
+            "monthly_monthly_visit": 8000
           }
         },
         {
@@ -8133,7 +8120,7 @@
             "ram_type": "DDR4",
             "storage": 140,
             "storage_type": "NVMe",
-            "monthly_traffic": 8000
+            "monthly_monthly_visit": 8000
           }
         },
         {
@@ -8199,7 +8186,7 @@
             "ram_type": "DDR4",
             "storage": 210,
             "storage_type": "NVMe",
-            "monthly_traffic": 12000
+            "monthly_monthly_visit": 12000
           }
         },
         {
@@ -8265,7 +8252,7 @@
             "ram_type": "DDR4",
             "storage": 210,
             "storage_type": "NVMe",
-            "monthly_traffic": 12000
+            "monthly_monthly_visit": 12000
           }
         },
         {
@@ -8331,7 +8318,7 @@
             "ram_type": "DDR4",
             "storage": 280,
             "storage_type": "NVMe",
-            "monthly_traffic": 16000
+            "monthly_monthly_visit": 16000
           }
         },
         {
@@ -8397,7 +8384,7 @@
             "ram_type": "DDR4",
             "storage": 280,
             "storage_type": "NVMe",
-            "monthly_traffic": 16000
+            "monthly_monthly_visit": 16000
           }
         },
         {
@@ -8463,7 +8450,7 @@
             "ram_type": "DDR4",
             "storage": 420,
             "storage_type": "NVMe",
-            "monthly_traffic": 24000
+            "monthly_monthly_visit": 24000
           }
         },
         {
@@ -8529,7 +8516,7 @@
             "ram_type": "DDR4",
             "storage": 420,
             "storage_type": "NVMe",
-            "monthly_traffic": 24000
+            "monthly_monthly_visit": 24000
           }
         }
       ]

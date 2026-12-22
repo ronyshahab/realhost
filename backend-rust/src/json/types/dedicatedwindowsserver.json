@@ -1269,8 +1269,8 @@
             "storage": 383,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -1314,8 +1314,8 @@
             "storage": 792,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -1360,8 +1360,8 @@
             "storage": 1700,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -1406,8 +1406,8 @@
             "storage": 3200,
             "storage_type": "SSD",
             "bandwidth": 10000,
-            "websites": true,
-            "cpanel_available": true,
+            "website": true,
+            "cpanel": true,
             "dedicated_ip": true,
             "remote_management": true
           }
@@ -2097,7 +2097,7 @@
             "cpu_core": 4,
             "ram": 6,
             "storage": 500,
-            "monthly_traffic": 5000
+            "monthly_monthly_visit": 5000
           }
         },
         {
@@ -2196,7 +2196,7 @@
             "cpu_core": 4,
             "ram": 16,
             "storage": 1000,
-            "monthly_traffic": 10000
+            "monthly_monthly_visit": 10000
           }
         },
         {
@@ -2295,7 +2295,7 @@
             "cpu_core": 6,
             "ram": 24,
             "storage": 1000,
-            "monthly_traffic": 10000
+            "monthly_monthly_visit": 10000
           }
         },
         {
@@ -2394,7 +2394,7 @@
             "cpu_core": 8,
             "ram": 32,
             "storage": 1000,
-            "monthly_traffic": 15000
+            "monthly_monthly_visit": 15000
           }
         },
         {
@@ -2493,7 +2493,7 @@
             "cpu_core": 12,
             "ram": 48,
             "storage": 1500,
-            "monthly_traffic": 20000
+            "monthly_monthly_visit": 20000
           }
         },
         {
@@ -2592,7 +2592,7 @@
             "cpu_core": 16,
             "ram": 64,
             "storage": 2000,
-            "monthly_traffic": 40000
+            "monthly_monthly_visit": 40000
           }
         }
       ]

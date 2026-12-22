@@ -76,7 +76,7 @@
               "cpanel": true,
               "free_ssl": true,
               "backup": 7,
-              "traffic": true,
+              "monthly_visit": true,
               "free_domain":true
             },
             "addons": {
@@ -163,7 +163,7 @@
               "cpanel": true,
               "free_ssl": true,
               "backup": 7,
-              "traffic": true
+              "monthly_visit": true
             },
             "addons": {
               "backup": {
@@ -249,7 +249,7 @@
               "cpanel": true,
               "free_ssl": true,
               "backup": 7,
-              "traffic": true
+              "monthly_visit": true
             },
             "addons": {
               "backup": {
@@ -335,7 +335,7 @@
               "cpanel": true,
               "free_ssl": true,
               "backup": true,
-              "traffic": true
+              "monthly_visit": true
             }
           }
         ]
@@ -550,7 +550,7 @@
               "cpu_core": 1,
               "cpu_unit": "core",
               "cpu_allocation": "100%",
-              "monthly_visitors_estimate": 170000,
+              "monthly_visit": 170000,
               "cpanel": "cPanel",
               "webalizer": true,
               "backup": true,
@@ -610,7 +610,7 @@
               "cpu_core": 1,
               "cpu_unit": "core",
               "cpu_allocation": "100%",
-              "monthly_visitors_estimate": 300000,
+              "monthly_visit": 300000,
               "cpanel": "cPanel",
               "webalizer": true,
               "backup": true,
@@ -670,7 +670,7 @@
               "cpu_core": 1,
               "cpu_unit": "core",
               "cpu_allocation": "100%",
-              "monthly_visitors_estimate": 300000,
+              "monthly_visit": 300000,
               "cpanel": "cPanel",
               "webalizer": true,
               "backup": true,
@@ -730,7 +730,7 @@
               "cpu_core": 2,
               "cpu_unit": "cores",
               "cpu_allocation": "100%",
-              "monthly_visitors_estimate": 300000,
+              "monthly_visit": 300000,
               "cpanel": "cPanel",
               "webalizer": true,
               "backup": true,
@@ -797,7 +797,6 @@
               "ram": 2,
               "ram_unit": "GB",
               "backup": 7,
-              "backup": true,
               "free_ssl": true,
               "money_back_days": 45,
               "web_server_cache": "static files",
@@ -855,7 +854,6 @@
               "ram": 4,
               "ram_unit": "GB",
               "backup": 14,
-              "backup": true,
               "free_ssl": true,
               "money_back_days": 45,
               "web_server_cache": "static files",
@@ -913,7 +911,6 @@
               "ram": 6,
               "ram_unit": "GB",
               "backup": 21,
-              "backup": true,
               "free_ssl": true,
               "money_back_days": 45,
               "web_server_cache": "static and dynamic files",
@@ -2067,8 +2064,8 @@
               "moneyback": 30,
               "free_handcrafted_starter_website": true,
               "free_automated_wordpress_transfer": true,
-              "traffic_dashboard": true,
-              "traffic_analytics": true,
+              "monthly_visit_dashboard": true,
+              "monthly_visit_analytics": true,
               "website_cpanel": true,
               "free_cdn": false,
               "website_management_services_included": false
@@ -2151,8 +2148,8 @@
               "moneyback": 30,
               "free_handcrafted_starter_website": true,
               "free_automated_wordpress_transfer": true,
-              "traffic_dashboard": true,
-              "traffic_analytics": true,
+              "monthly_visit_dashboard": true,
+              "monthly_visit_analytics": true,
               "website_cpanel": true,
               "free_cdn": false,
               "website_management_services_included": false
@@ -2235,8 +2232,8 @@
               "moneyback": 30,
               "free_handcrafted_starter_website": true,
               "free_automated_wordpress_transfer": true,
-              "traffic_dashboard": true,
-              "traffic_analytics": true,
+              "monthly_visit_dashboard": true,
+              "monthly_visit_analytics": true,
               "website_cpanel": true,
               "free_cdn": false,
               "website_management_services_included": false
@@ -3457,7 +3454,7 @@
               "web_server": "LiteSpeed",
               "storage_type": "RAID-10",
               "ram_caching": true,
-              "weekly_backup": true,
+              "backup": 7,
               "free_ssl": true,
               "cron_jobs": true,
               "webmail": true,
@@ -4583,8 +4580,8 @@
               "cpanel": "cPanel",
               "free_domain": false,
               "free_ssl": true,
-              "security_shield": true,
-              "weekly_backup": true,
+              "security": true,
+              "backup": 7,
               "moneyback": 30
             }
           },
@@ -4630,8 +4627,8 @@
               "cpanel": "cPanel",
               "free_domain": false,
               "free_ssl": true,
-              "security_shield": true,
-              "weekly_backup": true,
+              "security": true,
+              "backup": 7,
               "moneyback": 30
             }
           },
@@ -4686,8 +4683,8 @@
               "free_domain": true,
               "free_ssl": true,
               "security_suite": true,
-              "security_shield": true,
-              "weekly_backup": true,
+              "security": true,
+              "backup": 7,
               "moneyback": 30
             }
           },
@@ -4742,8 +4739,8 @@
               "free_domain": true,
               "free_ssl": true,
               "security_suite": true,
-              "security_shield": true,
-              "weekly_backup": true,
+              "security": true,
+              "backup": 7,
               "moneyback": 30
             }
           }
@@ -7633,7 +7630,6 @@
               "free_domain_months": 12,
               "cpanel_email": true,
               "free_ssl": true,
-              "free_ssl": true,
               "backup": true,
               "free_automated_migration": true,
               "moneyback": 30
@@ -7753,7 +7749,6 @@
               "free_domain": true,
               "free_domain_months": 12,
               "cpanel_email": true,
-              "free_ssl": true,
               "unlimited_ssl": true,
               "free_ssl": true,
               "backup": true,
@@ -7875,7 +7870,6 @@
               "free_domain": true,
               "free_domain_months": 12,
               "cpanel_email": true,
-              "free_ssl": true,
               "unlimited_ssl": true,
               "free_ssl": true,
               "backup": true,
@@ -8091,7 +8085,7 @@
               "backup": false,
               "free_ssl": true,
               "cpanel": true,
-              "security_monitoring_24_7": true,
+              "security": true,
               "moneyback": 7
             }
           },
@@ -8173,7 +8167,7 @@
               "backup": true,
               "free_ssl": true,
               "cpanel": true,
-              "security_monitoring_24_7": true,
+              "security": true,
               "moneyback": 7
             }
           },
@@ -8257,7 +8251,7 @@
               "backup": true,
               "free_ssl": true,
               "cpanel": true,
-              "security_monitoring_24_7": true,
+              "security": true,
               "moneyback": 7
             }
           },
@@ -8341,7 +8335,7 @@
               "backup": true,
               "free_ssl": true,
               "cpanel": true,
-              "security_monitoring_24_7": true,
+              "security": true,
               "moneyback": 7
             }
           }
