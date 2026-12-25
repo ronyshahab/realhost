@@ -1,5 +1,5 @@
 use serde_json::{json, Value};
-use std::{collections::HashSet, error::Error, fs::File, io::{BufReader, BufWriter, Write}, path::PathBuf};
+use std::{collections::HashSet, error::Error, fs::File, io::{BufReader}, path::PathBuf};
 
 fn provider_file(kind: &str) -> Option<PathBuf> {
     let filename = match kind {
@@ -157,7 +157,6 @@ pub fn recommend(input: &Value, total_recommending_plan_count:usize) -> Result<V
             .unwrap_or("Unknown provider").trim();
 
         for plan in provider["plans"].as_array().unwrap() {
-            let matches_type = plan["type"].as_str() == Some(kind);
 
             let f = &plan["features"];
             let ram = capacity(f, &["ram", "ram_gb"]);

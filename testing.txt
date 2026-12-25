@@ -2,19 +2,19 @@
 ======================================================================
 INPUT:
 {
-    "type": "dedicatedlinuxserver",
-    "currency": "gbp",
+    "type": "managedwindowsvpsserver",
+    "currency": "inr",
     "priority": "fast",
     "tenure": 12,
-    "price": 424.62,
-    "ram": 16,
-    "storage": 5000,
-    "cpu_core": 32,
-    "bandwidth": 10000,
-    "backup": 1,
-    "moneyback": 15,
+    "price": 6770.94,
+    "ram": 32,
+    "storage": 500,
+    "cpu_core": 1,
+    "bandwidth": 2000,
+    "backup": 14,
+    "moneyback": 0,
     "free_ssl": true,
-    "security": false,
+    "security": true,
     "dedicated_ip": false
 }
 
@@ -23,290 +23,262 @@ OUTPUT Got:
 [
     {
         "rank": 1,
-        "provider_name": "HostPapa",
+        "provider_name": "Host.co.in",
         "plan": {
-            "plan_name": "Ignite",
-            "type": "dedicated",
+            "plan_name": "W6",
             "prices": [
                 {
                     "tenure": 1,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
+                    "price": 153.99,
+                    "price_inr": 15599.0
+                },
+                {
+                    "tenure": 6,
+                    "price": 123.19,
+                    "price_inr": 12479.0
                 },
                 {
                     "tenure": 12,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
-                },
-                {
-                    "tenure": 24,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
-                },
-                {
-                    "tenure": 36,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
+                    "price": 107.79,
+                    "price_inr": 10919.0
                 }
             ],
             "renewal_price": [
                 {
                     "tenure": 1,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
+                    "price": 153.99,
+                    "price_inr": 15599.0
+                },
+                {
+                    "tenure": 6,
+                    "price": 153.99,
+                    "price_inr": 15599.0
                 },
                 {
                     "tenure": 12,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
-                },
-                {
-                    "tenure": 24,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
-                },
-                {
-                    "tenure": 36,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
+                    "price": 153.99,
+                    "price_inr": 15599.0
                 }
             ],
             "features": {
-                "cpu_model": "Dual Intel Xeon Gold 6152",
-                "cpu_core": 44,
-                "cpu_threads": 88,
-                "cpu_frequency_ghz": 2.1,
-                "ram": 256,
-                "ram_type": "DDR4",
-                "storage": 3840,
-                "storage_type": "NVMe",
-                "storage_storage": 2,
-                "bandwidth": 40000,
-                "dedicated_ip": 1,
-                "moneyback": 30
+                "cpu_core": 10,
+                "ram": 32,
+                "ram_type": "DDR5",
+                "storage": 600,
+                "storage_type": "NVMe SSD",
+                "bandwidth": 5000,
+                "moneyback": 7
             }
         },
-        "score": 1.8399999999999999,
+        "score": 5.958762418750245,
         "bonus_points": 0,
-        "ranking_score": 1.8399999999999999,
+        "ranking_score": 5.958762418750245,
         "tenure": 12,
-        "currency": "gbp",
-        "monthly_price": 209.95,
-        "monthly_renewal_price": 209.95
+        "currency": "inr",
+        "monthly_price": 10919.0,
+        "monthly_renewal_price": 15599.0
     },
     {
         "rank": 2,
-        "provider_name": "DreamHost",
+        "provider_name": "Doteasy",
         "plan": {
-            "plan_name": "Standard 16 - 1920 GB SSD",
-            "type": "dedicated",
+            "plan_name": "Windows Pro",
+            "type": "vps",
+            "management_type": "managed",
+            "operating_system_family": "Windows",
             "prices": [
                 {
-                    "tenure": 3,
-                    "price": 224.99,
-                    "price_eur": 224.99,
-                    "price_gbp": 224.99
+                    "tenure": 1,
+                    "price": 243.61,
+                    "price_eur": 222.03,
+                    "price_gbp": 185.3,
+                    "price_inr": 22769.52
                 },
                 {
                     "tenure": 12,
-                    "price": 179.99,
-                    "price_eur": 179.99,
-                    "price_gbp": 179.99
+                    "price": 208.81,
+                    "price_eur": 190.31,
+                    "price_gbp": 158.83,
+                    "price_inr": 19516.73
+                },
+                {
+                    "tenure": 24,
+                    "price": 208.81,
+                    "price_eur": 190.31,
+                    "price_gbp": 158.83,
+                    "price_inr": 19516.73
+                },
+                {
+                    "tenure": 36,
+                    "price": 243.61,
+                    "price_eur": 222.03,
+                    "price_gbp": 185.3,
+                    "price_inr": 22769.52
                 }
             ],
             "renewal_price": [
                 {
-                    "tenure": 3,
-                    "price": 299,
-                    "price_eur": 299,
-                    "price_gbp": 299
+                    "tenure": 1,
+                    "price": 348.01,
+                    "price_eur": 317.18,
+                    "price_gbp": 264.72,
+                    "price_inr": 32527.88
                 },
                 {
                     "tenure": 12,
-                    "price": 249,
-                    "price_eur": 249,
-                    "price_gbp": 249
+                    "price": 348.01,
+                    "price_eur": 317.18,
+                    "price_gbp": 264.72,
+                    "price_inr": 32527.88
+                },
+                {
+                    "tenure": 24,
+                    "price": 348.01,
+                    "price_eur": 317.18,
+                    "price_gbp": 264.72,
+                    "price_inr": 32527.88
+                },
+                {
+                    "tenure": 36,
+                    "price": 348.01,
+                    "price_eur": 317.18,
+                    "price_gbp": 264.72,
+                    "price_inr": 32527.88
                 }
             ],
             "features": {
-                "cpu_core": true,
-                "cpu_threads": 12,
-                "ram": 16,
-                "storage": 1920,
-                "storage_type": "SSD",
-                "database": "MySQL",
-                "bandwidth": true,
-                "bandwidth_type": "uncapped",
-                "dedicated_ip": true,
-                "ipv6": true,
-                "cpanel": true,
-                "unlimited_domains": true,
-                "unlimited_subaccounts": true
+                "cpanel": "Plesk",
+                "cpu_core": 16,
+                "ram": 32,
+                "storage": 640,
+                "storage_type": "NVMe"
             }
         },
-        "score": 0.0,
+        "score": 3.4509080211068888,
         "bonus_points": 0,
-        "ranking_score": 0.0,
+        "ranking_score": 3.4509080211068888,
         "tenure": 12,
-        "currency": "gbp",
-        "monthly_price": 179.99,
-        "monthly_renewal_price": 249.0
+        "currency": "inr",
+        "monthly_price": 19516.73,
+        "monthly_renewal_price": 32527.88
     },
     {
         "rank": 3,
-        "provider_name": "eukhost",
+        "provider_name": "HostingRaja",
         "plan": {
-            "plan_name": "Enterprise 6426Y 32 Core",
-            "type": "dedicated_server",
+            "plan_name": "MANAGED WINDOWS VPS L",
+            "features": {
+                "cpu_core": 16,
+                "ram": 32,
+                "storage": 640,
+                "storage_type": "NVMe"
+            },
             "prices": [
                 {
-                    "tenure": 1,
-                    "price_gbp": 721.64
-                },
-                {
-                    "tenure": 3,
-                    "price_gbp": 701.9133
-                },
-                {
-                    "tenure": 6,
-                    "price_gbp": 682.1767
-                },
-                {
                     "tenure": 12,
-                    "price_gbp": 642.7083
+                    "price": 351.49,
+                    "price_inr": 33736.08,
+                    "price_eur": 324.64,
+                    "price_gbp": 270.87
+                },
+                {
+                    "tenure": 24,
+                    "price": 332.99,
+                    "price_inr": 31960.46,
+                    "price_eur": 307.56,
+                    "price_gbp": 256.61
+                },
+                {
+                    "tenure": 36,
+                    "price": 314.49,
+                    "price_inr": 30184.89,
+                    "price_eur": 290.47,
+                    "price_gbp": 242.35
                 }
             ],
             "renewal_price": [
                 {
-                    "tenure": 1,
-                    "price_gbp": 721.64
-                },
-                {
-                    "tenure": 3,
-                    "price_gbp": 701.9133
-                },
-                {
-                    "tenure": 6,
-                    "price_gbp": 682.1767
-                },
-                {
                     "tenure": 12,
-                    "price_gbp": 642.7083
+                    "price": 369.99,
+                    "price_inr": 35511.67,
+                    "price_eur": 341.73,
+                    "price_gbp": 285.12
+                },
+                {
+                    "tenure": 24,
+                    "price": 369.99,
+                    "price_inr": 35511.67,
+                    "price_eur": 341.73,
+                    "price_gbp": 285.12
+                },
+                {
+                    "tenure": 36,
+                    "price": 369.99,
+                    "price_inr": 35511.67,
+                    "price_eur": 341.73,
+                    "price_gbp": 285.12
                 }
-            ],
-            "features": {
-                "cpu_model": "2 x Intel Xeon 6426Y",
-                "cpu_core": 32,
-                "cpu_threads": 64,
-                "cpu_base_frequency_ghz": 2.5,
-                "cpu_turbo_frequency_ghz": 4.1,
-                "ram": 128,
-                "ram_type": "DDR5 ECC",
-                "storage": 1920,
-                "storage_type": "NVMe",
-                "storage_configuration": "2 x 1.92TB NVMe RAID 1",
-                "bandwidth": 10240,
-                "dedicated_ip": true,
-                "cpanel_options": [
-                    "cPanel",
-                    "Plesk",
-                    "None"
-                ]
-            }
+            ]
         },
-        "score": 0.0,
+        "score": 1.9648872037869956,
         "bonus_points": 0,
-        "ranking_score": 0.0,
+        "ranking_score": 1.9648872037869956,
         "tenure": 12,
-        "currency": "gbp",
-        "monthly_price": 642.7083,
-        "monthly_renewal_price": 642.7083
+        "currency": "inr",
+        "monthly_price": 33736.08,
+        "monthly_renewal_price": 35511.67
     },
     {
         "rank": 4,
-        "provider_name": "webhosting uk",
+        "provider_name": "MilesWeb",
         "plan": {
-            "plan_name": "Enterprise 6426Y 32 Core",
-            "type": "dedicated_server",
+            "plan_name": "VMW6",
             "prices": [
                 {
                     "tenure": 1,
-                    "price_gbp": 721.64
-                },
-                {
-                    "tenure": 3,
-                    "price_gbp": 701.9133
-                },
-                {
-                    "tenure": 6,
-                    "price_gbp": 682.1767
+                    "price_inr": 38999
                 },
                 {
                     "tenure": 12,
-                    "price_gbp": 642.7083
+                    "price_inr": 23999
+                },
+                {
+                    "tenure": 24,
+                    "price_inr": 19499
                 }
             ],
             "renewal_price": [
                 {
                     "tenure": 1,
-                    "price_gbp": 721.64
-                },
-                {
-                    "tenure": 3,
-                    "price_gbp": 701.9133
-                },
-                {
-                    "tenure": 6,
-                    "price_gbp": 682.1767
+                    "price_inr": 38999
                 },
                 {
                     "tenure": 12,
-                    "price_gbp": 642.7083
+                    "price_inr": 28799
+                },
+                {
+                    "tenure": 24,
+                    "price_inr": 26999
                 }
             ],
             "features": {
-                "cpu_model": "2 x Intel Xeon 6426Y",
-                "cpu_core": 32,
-                "cpu_threads": 64,
-                "cpu_base_frequency_ghz": 2.5,
-                "cpu_turbo_frequency_ghz": 4.1,
-                "ram": 128,
-                "ram_type": "DDR5 ECC",
-                "storage": 1920,
-                "storage_type": "NVMe",
-                "storage_configuration": "2 x 1.92TB NVMe RAID 1",
-                "bandwidth": 10240,
-                "dedicated_ip": true,
-                "cpanel_options": [
-                    "cPanel",
-                    "Plesk",
-                    "None"
-                ]
+                "cpu_core": 12,
+                "ram": 24,
+                "storage": 500,
+                "storage_type": "SSD NVMe",
+                "bandwidth": 12000,
+                "dedicated_ip": 1,
+                "ssl": true,
+                "moneyback": 30
             }
         },
         "score": 0.0,
         "bonus_points": 0,
         "ranking_score": 0.0,
         "tenure": 12,
-        "currency": "gbp",
-        "monthly_price": 642.7083,
-        "monthly_renewal_price": 642.7083
+        "currency": "inr",
+        "monthly_price": 23999.0,
+        "monthly_renewal_price": 28799.0
     }
 ]
 ======================================================================

@@ -1,11 +1,5 @@
-mod api;
-mod recommendation;
-mod recommendation_priority;
-mod models;
 mod recommendation3;
 mod overpaying;
-
-use api::api::{get_plans, get_recommendation};
 
 use recommendation3::recommend;
 use overpaying::get_overpaying_score;
@@ -16,12 +10,22 @@ use axum::{
     routing::{get, post},
     Router,
 };
-
+use std::fs;
 use serde_json::Value;
 use tower_http::cors::{Any, CorsLayer};
 
 async fn home() -> &'static str {
     "RealHost backend is running!"
+}
+
+pub async fn get_plans() -> Json<Value> {
+    let data = fs::read_to_string("src/json/output.json")
+        .expect("Failed to read output.json");
+
+    let plans: Value = serde_json::from_str(&data)
+        .expect("Failed to parse output.json");
+
+    Json(plans)
 }
 
 async fn get_recommendation3(
@@ -43,7 +47,6 @@ async fn main() {
     let app = Router::new()
         .route("/", get(home))
         .route("/api/get_plans", get(get_plans))
-        .route("/api/get_recommendation", post(get_recommendation))
         .route("/api/get_recommendation3", post(get_recommendation3))
         .route("/api/get_overpaying_score", post(get_overpaying_score))
         .layer(cors);

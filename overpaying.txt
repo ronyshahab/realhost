@@ -2,51 +2,47 @@
 ======================================================================
 INPUT:
 {
-    "type": "dedicatedlinuxserver",
-    "currency": "gbp",
+    "type": "managedwindowsvpsserver",
+    "currency": "inr",
     "priority": "fast",
     "tenure": 12,
-    "price": 424.62,
-    "ram": 16,
-    "storage": 5000,
-    "cpu_core": 32,
-    "bandwidth": 10000,
-    "backup": 1,
-    "moneyback": 15,
+    "price": 6770.94,
+    "ram": 32,
+    "storage": 500,
+    "cpu_core": 1,
+    "bandwidth": 2000,
+    "backup": 14,
+    "moneyback": 0,
     "free_ssl": true,
-    "security": false,
+    "security": true,
     "dedicated_ip": false
 }
 
 STATUS: 200
 OUTPUT Got:
 {
-    "user_score": 8.3,
-    "best_plan_score": 16.4,
+    "user_score": 8.61,
+    "best_plan_score": 10.7,
     "breakdown": {
         "ram": {
             "user": 1.0,
-            "best": 5.0
+            "best": 1.0
         },
         "cpu": {
             "user": 1.0,
-            "best": 1.38
+            "best": 5.0
         },
         "storage": {
-            "user": 1.3,
-            "best": 1.0
+            "user": 1.0,
+            "best": 1.2
         },
         "bandwidth": {
             "user": 1.0,
-            "best": 4.0
-        },
-        "refund_days": {
-            "user": 1.0,
-            "best": 2.0
+            "best": 2.5
         },
         "price": {
-            "user": 1.0,
-            "best": 2.02
+            "user": 1.61,
+            "best": 1.0
         },
         "backup": {
             "user": 1.0,
@@ -54,10 +50,10 @@ OUTPUT Got:
         },
         "dedicated_ip": {
             "user": 0.0,
-            "best": 1.0
+            "best": 0.0
         },
         "security": {
-            "user": 0.0,
+            "user": 1.0,
             "best": 0.0
         },
         "ssl": {
@@ -67,92 +63,60 @@ OUTPUT Got:
     },
     "best_plan": {
         "rank": 1,
-        "provider_name": "HostPapa",
+        "provider_name": "Host.co.in",
         "plan": {
-            "plan_name": "Ignite",
-            "type": "dedicated",
+            "plan_name": "W6",
             "prices": [
                 {
                     "tenure": 1,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
+                    "price": 153.99,
+                    "price_inr": 15599.0
+                },
+                {
+                    "tenure": 6,
+                    "price": 123.19,
+                    "price_inr": 12479.0
                 },
                 {
                     "tenure": 12,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
-                },
-                {
-                    "tenure": 24,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
-                },
-                {
-                    "tenure": 36,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
+                    "price": 107.79,
+                    "price_inr": 10919.0
                 }
             ],
             "renewal_price": [
                 {
                     "tenure": 1,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
+                    "price": 153.99,
+                    "price_inr": 15599.0
+                },
+                {
+                    "tenure": 6,
+                    "price": 153.99,
+                    "price_inr": 15599.0
                 },
                 {
                     "tenure": 12,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
-                },
-                {
-                    "tenure": 24,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
-                },
-                {
-                    "tenure": 36,
-                    "price": 269.95,
-                    "price_inr": 22999.95,
-                    "price_gbp": 209.95,
-                    "price_eur": 269.95
+                    "price": 153.99,
+                    "price_inr": 15599.0
                 }
             ],
             "features": {
-                "cpu_model": "Dual Intel Xeon Gold 6152",
-                "cpu_core": 44,
-                "cpu_threads": 88,
-                "cpu_frequency_ghz": 2.1,
-                "ram": 256,
-                "ram_type": "DDR4",
-                "storage": 3840,
-                "storage_type": "NVMe",
-                "storage_storage": 2,
-                "bandwidth": 40000,
-                "dedicated_ip": 1,
-                "moneyback": 30
+                "cpu_core": 10,
+                "ram": 32,
+                "ram_type": "DDR5",
+                "storage": 600,
+                "storage_type": "NVMe SSD",
+                "bandwidth": 5000,
+                "moneyback": 7
             }
         },
-        "score": 1.8399999999999999,
+        "score": 5.958762418750245,
         "bonus_points": 0,
-        "ranking_score": 1.8399999999999999,
+        "ranking_score": 5.958762418750245,
         "tenure": 12,
-        "currency": "gbp",
-        "monthly_price": 209.95,
-        "monthly_renewal_price": 209.95
+        "currency": "inr",
+        "monthly_price": 10919.0,
+        "monthly_renewal_price": 15599.0
     }
 }
 ======================================================================

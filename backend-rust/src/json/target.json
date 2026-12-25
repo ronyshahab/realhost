@@ -1,5 +1,0 @@
-[{
-        "provider": "TMDHosting",
-        "url": "https://www.tmdhosting.com/shared-hosting.html",
-        "output_file": "./scrape/html/TMDHosting.html"
-    }]
