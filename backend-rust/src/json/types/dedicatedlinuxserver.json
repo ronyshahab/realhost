@@ -1816,7 +1816,7 @@
           "features": {
             "cpu_core": true,
             "cpu_threads": 12,
-            "ram": true,
+            "ram": 16,
             "storage": 1920,
             "storage_type": "SSD",
             "database": "MySQL",

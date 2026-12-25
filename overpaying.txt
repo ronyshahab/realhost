@@ -1,0 +1,158 @@
+
+======================================================================
+INPUT:
+{
+    "type": "dedicatedlinuxserver",
+    "currency": "gbp",
+    "priority": "fast",
+    "tenure": 12,
+    "price": 424.62,
+    "ram": 16,
+    "storage": 5000,
+    "cpu_core": 32,
+    "bandwidth": 10000,
+    "backup": 1,
+    "moneyback": 15,
+    "free_ssl": true,
+    "security": false,
+    "dedicated_ip": false
+}
+
+STATUS: 200
+OUTPUT Got:
+{
+    "user_score": 8.3,
+    "best_plan_score": 16.4,
+    "breakdown": {
+        "ram": {
+            "user": 1.0,
+            "best": 5.0
+        },
+        "cpu": {
+            "user": 1.0,
+            "best": 1.38
+        },
+        "storage": {
+            "user": 1.3,
+            "best": 1.0
+        },
+        "bandwidth": {
+            "user": 1.0,
+            "best": 4.0
+        },
+        "refund_days": {
+            "user": 1.0,
+            "best": 2.0
+        },
+        "price": {
+            "user": 1.0,
+            "best": 2.02
+        },
+        "backup": {
+            "user": 1.0,
+            "best": 0.0
+        },
+        "dedicated_ip": {
+            "user": 0.0,
+            "best": 1.0
+        },
+        "security": {
+            "user": 0.0,
+            "best": 0.0
+        },
+        "ssl": {
+            "user": 1.0,
+            "best": 0.0
+        }
+    },
+    "best_plan": {
+        "rank": 1,
+        "provider_name": "HostPapa",
+        "plan": {
+            "plan_name": "Ignite",
+            "type": "dedicated",
+            "prices": [
+                {
+                    "tenure": 1,
+                    "price": 269.95,
+                    "price_inr": 22999.95,
+                    "price_gbp": 209.95,
+                    "price_eur": 269.95
+                },
+                {
+                    "tenure": 12,
+                    "price": 269.95,
+                    "price_inr": 22999.95,
+                    "price_gbp": 209.95,
+                    "price_eur": 269.95
+                },
+                {
+                    "tenure": 24,
+                    "price": 269.95,
+                    "price_inr": 22999.95,
+                    "price_gbp": 209.95,
+                    "price_eur": 269.95
+                },
+                {
+                    "tenure": 36,
+                    "price": 269.95,
+                    "price_inr": 22999.95,
+                    "price_gbp": 209.95,
+                    "price_eur": 269.95
+                }
+            ],
+            "renewal_price": [
+                {
+                    "tenure": 1,
+                    "price": 269.95,
+                    "price_inr": 22999.95,
+                    "price_gbp": 209.95,
+                    "price_eur": 269.95
+                },
+                {
+                    "tenure": 12,
+                    "price": 269.95,
+                    "price_inr": 22999.95,
+                    "price_gbp": 209.95,
+                    "price_eur": 269.95
+                },
+                {
+                    "tenure": 24,
+                    "price": 269.95,
+                    "price_inr": 22999.95,
+                    "price_gbp": 209.95,
+                    "price_eur": 269.95
+                },
+                {
+                    "tenure": 36,
+                    "price": 269.95,
+                    "price_inr": 22999.95,
+                    "price_gbp": 209.95,
+                    "price_eur": 269.95
+                }
+            ],
+            "features": {
+                "cpu_model": "Dual Intel Xeon Gold 6152",
+                "cpu_core": 44,
+                "cpu_threads": 88,
+                "cpu_frequency_ghz": 2.1,
+                "ram": 256,
+                "ram_type": "DDR4",
+                "storage": 3840,
+                "storage_type": "NVMe",
+                "storage_storage": 2,
+                "bandwidth": 40000,
+                "dedicated_ip": 1,
+                "moneyback": 30
+            }
+        },
+        "score": 1.8399999999999999,
+        "bonus_points": 0,
+        "ranking_score": 1.8399999999999999,
+        "tenure": 12,
+        "currency": "gbp",
+        "monthly_price": 209.95,
+        "monthly_renewal_price": 209.95
+    }
+}
+======================================================================

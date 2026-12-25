@@ -3,10 +3,12 @@ mod recommendation;
 mod recommendation_priority;
 mod models;
 mod recommendation3;
+mod overpaying;
 
 use api::api::{get_plans, get_recommendation};
 
 use recommendation3::recommend;
+use overpaying::get_overpaying_score;
 
 use axum::{
     http::StatusCode,
@@ -25,7 +27,7 @@ async fn home() -> &'static str {
 async fn get_recommendation3(
     Json(input): Json<Value>,
 ) -> Result<Json<Vec<Value>>, (StatusCode, String)> {
-    let results = recommend(&input)
+    let results = recommend(&input, 4)
         .map_err(|err| (StatusCode::INTERNAL_SERVER_ERROR, err.to_string()))?;
 
     Ok(Json(results))
@@ -43,6 +45,7 @@ async fn main() {
         .route("/api/get_plans", get(get_plans))
         .route("/api/get_recommendation", post(get_recommendation))
         .route("/api/get_recommendation3", post(get_recommendation3))
+        .route("/api/get_overpaying_score", post(get_overpaying_score))
         .layer(cors);
 
     let listener = tokio::net::TcpListener::bind("127.0.0.1:8080")

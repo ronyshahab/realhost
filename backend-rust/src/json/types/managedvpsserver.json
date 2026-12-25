@@ -1033,7 +1033,7 @@
           "features": {
             "security": true,
             "cpu_core": 2,
-            "ram": true,
+            "ram": 2,
             "storage": 60,
             "storage_type": "NVMe SSD",
             "dedicated_storage": true,
@@ -1110,7 +1110,7 @@
           "features": {
             "security": true,
             "cpu_core": 2,
-            "ram": true,
+            "ram": 4,
             "storage": 120,
             "storage_type": "NVMe SSD",
             "dedicated_storage": true,
@@ -1187,7 +1187,7 @@
           "features": {
             "security": true,
             "cpu_core": 4,
-            "ram": true,
+            "ram": 8,
             "storage": 240,
             "storage_type": "NVMe SSD",
             "dedicated_storage": true,
@@ -1264,7 +1264,7 @@
           "features": {
             "security": true,
             "cpu_core": 6,
-            "ram": true,
+            "ram": 12,
             "storage": 360,
             "storage_type": "NVMe SSD",
             "dedicated_storage": true,

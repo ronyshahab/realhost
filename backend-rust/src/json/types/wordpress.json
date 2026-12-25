@@ -3229,8 +3229,8 @@
               }
             ],
             "features": {
-              "cpu_core": true,
-              "ram": true,
+              "cpu_core": null,
+              "ram": null,
               "storage": 10,
               "storage_type": "NVMe SSD",
               "website": 1,
@@ -3278,8 +3278,8 @@
               }
             ],
             "features": {
-              "cpu_core": true,
-              "ram": true,
+              "cpu_core": null,
+              "ram": null,
               "storage": 50,
               "storage_type": "NVMe SSD",
               "website": true,
@@ -3328,8 +3328,8 @@
               }
             ],
             "features": {
-              "cpu_core": true,
-              "ram": true,
+              "cpu_core": null,
+              "ram": null,
               "storage": 100,
               "storage_type": "NVMe SSD",
               "website": true,

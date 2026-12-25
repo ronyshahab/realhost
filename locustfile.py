@@ -184,42 +184,30 @@ class RealHostUser(HttpUser):
     def test_recommendation(self):
         
 
+
 #         payload = {
-#     "type": "managedwindowsvpsserver",
-#     "currency": "usd",
-#     "priority": "fast",
-#     "tenure": 1,
-#     "price": 37.94,
+#     "type": "webhosting",
+#     "currency": "gbp",
+#     "priority": "cost",
+#     "tenure": 48,
+#     "price": 24.96,
 #     "ram": 8,
-#     "storage": 500,
-#     "cpu_core": 8,
-#     "bandwidth": 1000,
-#     "backup_days": 30,
-#     "refund_days": 30,
-#     "free_ssl": False,
-#     "security": True,
-#     "dedicated_ip": True
+#     "storage": 50,
+#     "cpu_core": 6,
+#     "website": 1,
+#     "monthly_visit": 500000,
+#     "bandwidth": 100,
+#     "backup": 7,
+#     "moneyback": 30,
+#     "free_ssl": True,
+#     "security": False,
+#     "cpanel": False,
+#     "include_domain": False,
+#     "cdn": False
 # }
 
-        payload = {
-        "type": "managedvpsserver",
-        "currency": "gbp",
-        "priority": "fast",
-        "tenure": 48,
-        "price": 140.73,
-        "ram": 64,
-        "storage": 2000,
-        "cpu_core": 6,
-        "bandwidth": 10000,
-        "backup": 30,
-        "moneyback": 30,
-        "free_ssl": False,
-        "security": True,
-        "dedicated_ip": True
-    }
-
         
-        # payload = generate_payload()
+        payload = generate_payload()
 
         with self.client.post(
             "/api/get_recommendation3",
@@ -234,9 +222,42 @@ class RealHostUser(HttpUser):
 
                 file.write(f"\n\nSTATUS: {response.status_code}\n")
 
+                print("ERROR:", response.error if hasattr(response, "error") else None)
+
                 try:
                     output = response.json()
+                    file.write("OUTPUT Got:\n")
+                    file.write(json.dumps(output, indent=4, ensure_ascii=False))
+                except ValueError:
                     file.write("OUTPUT:\n")
+                    file.write(response.text)
+
+                file.write("\n" + "=" * 70 + "\n")
+            if response.status_code == 200:
+                response.success()
+            else:
+                response.failure(
+                    f"HTTP {response.status_code}: {response.text}"
+                )
+        
+        with self.client.post(
+            "/api/get_overpaying_score",
+            json=payload,
+            catch_response=True
+        ) as response:
+
+            with open("overpaying.txt", "w", encoding="utf-8") as file:
+                file.write("\n" + "=" * 70 + "\n")
+                file.write("INPUT:\n")
+                file.write(json.dumps(payload, indent=4, ensure_ascii=False))
+
+                file.write(f"\n\nSTATUS: {response.status_code}\n")
+
+                print("ERROR:", response.error if hasattr(response, "error") else None)
+
+                try:
+                    output = response.json()
+                    file.write("OUTPUT Got:\n")
                     file.write(json.dumps(output, indent=4, ensure_ascii=False))
                 except ValueError:
                     file.write("OUTPUT:\n")
