@@ -2,121 +2,23 @@
 ======================================================================
 INPUT:
 {
-    "type": "managedwindowsvpsserver",
-    "currency": "inr",
+    "type": "cloudhosting",
+    "currency": "eur",
     "priority": "fast",
-    "tenure": 12,
-    "price": 6770.94,
+    "tenure": 48,
+    "price": 41.38,
     "ram": 32,
-    "storage": 500,
-    "cpu_core": 1,
-    "bandwidth": 2000,
+    "storage": 2000,
+    "cpu_core": 6,
+    "bandwidth": 3000,
     "backup": 14,
     "moneyback": 0,
-    "free_ssl": true,
-    "security": true,
+    "free_ssl": false,
+    "security": false,
     "dedicated_ip": false
 }
 
-STATUS: 200
-OUTPUT Got:
-{
-    "user_score": 8.61,
-    "best_plan_score": 10.7,
-    "breakdown": {
-        "ram": {
-            "user": 1.0,
-            "best": 1.0
-        },
-        "cpu": {
-            "user": 1.0,
-            "best": 5.0
-        },
-        "storage": {
-            "user": 1.0,
-            "best": 1.2
-        },
-        "bandwidth": {
-            "user": 1.0,
-            "best": 2.5
-        },
-        "price": {
-            "user": 1.61,
-            "best": 1.0
-        },
-        "backup": {
-            "user": 1.0,
-            "best": 0.0
-        },
-        "dedicated_ip": {
-            "user": 0.0,
-            "best": 0.0
-        },
-        "security": {
-            "user": 1.0,
-            "best": 0.0
-        },
-        "ssl": {
-            "user": 1.0,
-            "best": 0.0
-        }
-    },
-    "best_plan": {
-        "rank": 1,
-        "provider_name": "Host.co.in",
-        "plan": {
-            "plan_name": "W6",
-            "prices": [
-                {
-                    "tenure": 1,
-                    "price": 153.99,
-                    "price_inr": 15599.0
-                },
-                {
-                    "tenure": 6,
-                    "price": 123.19,
-                    "price_inr": 12479.0
-                },
-                {
-                    "tenure": 12,
-                    "price": 107.79,
-                    "price_inr": 10919.0
-                }
-            ],
-            "renewal_price": [
-                {
-                    "tenure": 1,
-                    "price": 153.99,
-                    "price_inr": 15599.0
-                },
-                {
-                    "tenure": 6,
-                    "price": 153.99,
-                    "price_inr": 15599.0
-                },
-                {
-                    "tenure": 12,
-                    "price": 153.99,
-                    "price_inr": 15599.0
-                }
-            ],
-            "features": {
-                "cpu_core": 10,
-                "ram": 32,
-                "ram_type": "DDR5",
-                "storage": 600,
-                "storage_type": "NVMe SSD",
-                "bandwidth": 5000,
-                "moneyback": 7
-            }
-        },
-        "score": 5.958762418750245,
-        "bonus_points": 0,
-        "ranking_score": 5.958762418750245,
-        "tenure": 12,
-        "currency": "inr",
-        "monthly_price": 10919.0,
-        "monthly_renewal_price": 15599.0
-    }
-}
+STATUS: 429
+OUTPUT:
+Too Many Requests! Wait for 0s
 ======================================================================
